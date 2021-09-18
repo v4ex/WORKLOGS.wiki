@@ -7,4 +7,5 @@
 * https://github.com/sindresorhus/awesome-nodejs
 
 # HTTP Server
+* https://www.npmjs.com/package/http-server
 * https://www.npmjs.com/package/serve
