@@ -6,3 +6,5 @@
 * https://github.com/sindresorhus/awesome-npm
 * https://github.com/sindresorhus/awesome-nodejs
 
+# HTTP Server
+* https://www.npmjs.com/package/serve
