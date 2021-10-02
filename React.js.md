@@ -10,4 +10,5 @@
 
 # References
 * https://reactjs.org/
+* https://dev.to/t/react
 * https://medium.com/search?q=react
