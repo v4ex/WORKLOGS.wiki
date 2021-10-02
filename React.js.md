@@ -11,4 +11,5 @@
 # References
 * https://reactjs.org/
 * https://dev.to/t/react
-* https://medium.com/search?q=react
+* https://stackoverflow.com/questions/tagged/reactjs
+* https://medium.com/search?q=reactjs
