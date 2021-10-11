@@ -2,7 +2,7 @@ https://www.python.org/
 
 
 # Documents
-* https://docs.python.org/3.3/index.html
+* https://docs.python.org/
 
 
 # Packages
