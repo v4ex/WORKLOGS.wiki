@@ -13,6 +13,7 @@ https://www.python.org/
 * bokeh
 * matplotlib
 * numpy
+* openpyxl
 * pandas
 * requests
 
