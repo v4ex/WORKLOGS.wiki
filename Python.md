@@ -10,6 +10,7 @@ https://www.python.org/
 * https://github.com/vinta/awesome-python
 
 ## Jupyter Notebook
+* bokeh
 * matplotlib
 * numpy
 * pandas
