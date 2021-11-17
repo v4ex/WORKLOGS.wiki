@@ -18,3 +18,9 @@ https://www.python.org/
 * pandas
 * requests
 
+# Jupyter
+```
+$ jupyter notebook --notebook-dir={DIRECTORY_TO_BE_LOADED}
+$ jupyter lab --notebook-dir={DIRECTORY_TO_BE_LOADED}
+```
+
