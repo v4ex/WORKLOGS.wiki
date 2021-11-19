@@ -5,6 +5,12 @@
 * https://www.reddit.com/r/CloudFlare/
 
 
+# Cloudflare Pages
+
+## Deploy
+* https://blog.cloudflare.com/introducing-deploy-hooks-for-cloudflare-pages/
+
+
 # Cloudflare Workers
 * https://workers.cloudflare.com/
 
