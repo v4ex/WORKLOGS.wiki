@@ -6,6 +6,7 @@
 
 
 # Cloudflare Pages
+* https://developers.cloudflare.com/pages/
 
 ## Full stack application
 * https://blog.cloudflare.com/building-full-stack-with-pages/
