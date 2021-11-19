@@ -7,6 +7,9 @@
 
 # Cloudflare Pages
 
+## Full stack application
+* https://blog.cloudflare.com/building-full-stack-with-pages/
+
 ## Deploy
 * https://blog.cloudflare.com/introducing-deploy-hooks-for-cloudflare-pages/
 
