@@ -4,6 +4,10 @@
 * V4EX-UI Pagination `<Pagination />` <sub>[1.0.x](https://github.com/v4ex/V4EX-UI/issues/4) [CodePen](https://codepen.io/v4ex/pen/rNwbgRV)</sub>
 
 
+# React.js State Management
+* Redux
+
+
 # React.js UI
 
 ## Visual Primitives
@@ -15,7 +19,7 @@
 * https://developer.microsoft.com/en-us/fluentui#/
 
 
-# References
+# Resources
 * https://reactjs.org/
 * https://dev.to/t/react
 * https://stackoverflow.com/questions/tagged/reactjs
