@@ -12,3 +12,16 @@ https://en.wikipedia.org/wiki/Category:Mathematical_terminology
 
 # F
 * Factorial <sub>[1](https://en.wikipedia.org/wiki/Factorial)</sub> 阶乘 <sub>[1](https://baike.baidu.com/item/阶乘/4437932)</sub>
+
+
+# J
+* Justify
+
+
+# P
+* Partition <sub>[1](https://en.wikipedia.org/wiki/Partition_(number_theory))</sub>
+* Partition of a set <sub>[1](https://en.wikipedia.org/wiki/Partition_of_a_set)</sub>
+* Polynomial <sub>[1](https://en.wikipedia.org/wiki/Polynomial)</sub> 多项式
+
+
+
