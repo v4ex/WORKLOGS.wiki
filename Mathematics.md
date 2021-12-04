@@ -26,5 +26,6 @@ https://en.wikipedia.org/wiki/Category:Mathematical_terminology
 
 
 # S
+* Sampling <sub>[1](https://en.wikipedia.org/wiki/Sampling_(statistics))</sub>  抽样
 * Statistics <sub>[1](https://en.wikipedia.org/wiki/Statistics)</sub>  统计学
 * Surjection <sub>[1](https://en.wikipedia.org/wiki/Surjective_function)</sub>  满射 <sub>[1](https://baike.baidu.com/item/满射/9274829)</sub>
