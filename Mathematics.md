@@ -6,3 +6,4 @@ https://en.wikipedia.org/wiki/Category:Mathematical_terminology
 # C
 * Cardinality <sub>[1](https://en.wikipedia.org/wiki/Cardinality)</sub>
 * Coefficient <sub>[1](https://en.wikipedia.org/wiki/Coefficient)</sub> 系数 <sub>[1](https://baike.baidu.com/item/%E7%B3%BB%E6%95%B0/101536) [2](https://zh.wikipedia.org/wiki/%E7%B3%BB%E6%95%B0)</sub>
+* Cycle Index <sub>[1](https://en.wikipedia.org/wiki/Cycle_index)</sub>
