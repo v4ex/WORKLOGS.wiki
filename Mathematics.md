@@ -21,7 +21,7 @@ https://en.wikipedia.org/wiki/Category:Mathematical_terminology
 # P
 * Partition <sub>[1](https://en.wikipedia.org/wiki/Partition_(number_theory))</sub>
 * Partition of a set <sub>[1](https://en.wikipedia.org/wiki/Partition_of_a_set)</sub>
-* Pigeonhole principle <sub>[1](https://en.wikipedia.org/wiki/Pigeonhole_principle)<sub>  鸽笼原理
+* Pigeonhole principle <sub>[1](https://en.wikipedia.org/wiki/Pigeonhole_principle)</sub>  鸽笼原理
 * Polynomial <sub>[1](https://en.wikipedia.org/wiki/Polynomial)</sub>  多项式
 
 
