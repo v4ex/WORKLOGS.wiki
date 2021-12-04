@@ -1,4 +1,6 @@
-https://en.wikipedia.org/wiki/Category:Mathematical_terminology
+* https://en.wikipedia.org/wiki/Category:Mathematical_terminology
+* https://en.wikipedia.org/wiki/Glossary_of_graph_theory
+
 
 # B
 * Bijection <sub>[1](https://en.wikipedia.org/wiki/Bijection)</sub>  双射 <sub>[1](https://baike.baidu.com/item/双射)</sub>
@@ -12,6 +14,10 @@ https://en.wikipedia.org/wiki/Category:Mathematical_terminology
 
 # F
 * Factorial <sub>[1](https://en.wikipedia.org/wiki/Factorial)</sub>  阶乘 <sub>[1](https://baike.baidu.com/item/阶乘/4437932)</sub>
+
+
+# G
+* Graph theory <sub>[1](https://en.wikipedia.org/wiki/Graph_theory)</sub>
 
 
 # J
@@ -29,3 +35,7 @@ https://en.wikipedia.org/wiki/Category:Mathematical_terminology
 * Sampling <sub>[1](https://en.wikipedia.org/wiki/Sampling_(statistics))</sub>  抽样
 * Statistics <sub>[1](https://en.wikipedia.org/wiki/Statistics)</sub>  统计学
 * Surjection <sub>[1](https://en.wikipedia.org/wiki/Surjective_function)</sub>  满射 <sub>[1](https://baike.baidu.com/item/满射/9274829)</sub>
+
+
+# V
+* Vertex (graph theory) <sub>[1](https://en.wikipedia.org/wiki/Vertex_(graph_theory))</sub>
