@@ -21,8 +21,10 @@ https://en.wikipedia.org/wiki/Category:Mathematical_terminology
 # P
 * Partition <sub>[1](https://en.wikipedia.org/wiki/Partition_(number_theory))</sub>
 * Partition of a set <sub>[1](https://en.wikipedia.org/wiki/Partition_of_a_set)</sub>
+* Pigeonhole principle <sub>[1](https://en.wikipedia.org/wiki/Pigeonhole_principle)<sub>  鸽笼原理
 * Polynomial <sub>[1](https://en.wikipedia.org/wiki/Polynomial)</sub>  多项式
 
 
 # S
+* Statistics <sub>[1](https://en.wikipedia.org/wiki/Statistics)</sub>  统计学
 * Surjection <sub>[1](https://en.wikipedia.org/wiki/Surjective_function)</sub>  满射 <sub>[1](https://baike.baidu.com/item/满射/9274829)</sub>
