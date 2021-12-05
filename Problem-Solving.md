@@ -1,11 +1,10 @@
-https://en.wikipedia.org/wiki/Problem_solving
+* https://en.wikipedia.org/wiki/Problem_solving
+* https://en.wikipedia.org/wiki/Problem_finding
+* https://en.wikipedia.org/wiki/Problem_shaping
 
-# S
-* Shortest path problem <sub>[1](https://en.wikipedia.org/wiki/Shortest_path_problem)</sub>
-
-
-## Shortest path problem
-* https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
-* https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm
-* https://en.wikipedia.org/wiki/Shortest_Path_Faster_Algorithm
-* https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm
+# Common problems solving
+1. Identifying problems with my current situation
+2. Searching for information online
+3. Narrowed it down then considering a few
+4. Trying to figure out proper solution
+5. Apply final solution
