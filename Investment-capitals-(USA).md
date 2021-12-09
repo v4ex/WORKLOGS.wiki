@@ -1,4 +1,4 @@
-# Diretory
+# Directory
 
 ## A
 * https://aavin.com/
