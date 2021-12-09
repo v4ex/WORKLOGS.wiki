@@ -3,6 +3,7 @@
 ## A
 * https://aavin.com/
 * https://accretivellc.com/
+* https://aldinecapital.com/
 * https://argentumgroup.com/
 * https://argosycapital.com/
 * https://avantecap.com/
