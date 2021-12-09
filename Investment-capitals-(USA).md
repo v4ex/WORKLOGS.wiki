@@ -1,4 +1,6 @@
-# A
+# Diretory
+
+## A
 * https://aavin.com/
 * https://accretivellc.com/
 * https://argentumgroup.com/
@@ -6,5 +8,10 @@
 * https://avantecap.com/
 
 
-# C
+## C
 * https://chestnutp.com/
+
+
+# Resources
+* https://www.sba.gov/funding-programs/investment-capital
+* https://www.mycapital.com/searchinvestors.php
