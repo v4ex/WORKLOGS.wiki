@@ -4,6 +4,7 @@
 * https://aavin.com/
 * https://accretivellc.com/
 * https://aldinecapital.com/
+* https://americanexpress.com/us/business/american-express-ventures/
 * https://argentumgroup.com/
 * https://argosycapital.com/
 * https://avantecap.com/
