@@ -13,7 +13,8 @@
 
 ## A
 * https://aavin.com/
-* https://abbottcapital.com
+* https://abbottcapital.com/
+* https://aberdare.com/
 * https://accretivellc.com/
 * https://aldinecapital.com/
 * https://americanexpress.com/us/business/american-express-ventures/
