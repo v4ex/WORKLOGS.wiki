@@ -31,6 +31,10 @@
 * https://chestnutp.com/
 
 
+# P
+* https://pappas-capital.com/
+
+
 # Resources
 * https://www.sba.gov/funding-programs/investment-capital
 * https://www.mycapital.com/searchinvestors.php
