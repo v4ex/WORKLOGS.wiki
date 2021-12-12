@@ -93,6 +93,12 @@ Each member will provide one or more representatives. These representatives will
 The board of directors will decide major issues concerning the venture. Individual directors are appointed by agreement between all members. The board of directors and each individual director will have a primary duty to the best interest of the venture and not directly to any individual member. The board of directors may appoint one or more managers.
 
 
+## 11. Dissolving the joint venture
+You can end your join venture by vote, or the members can agree in advance that joint venture will end on a specified date (fixed term joint venture).
+* Majority vote
+* Unanimous vote
+
+
 # Sections in joint venture agreement
 
 # Resources
