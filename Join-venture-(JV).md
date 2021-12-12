@@ -164,6 +164,46 @@ You do not need to file your Joint Venture Agreement. Your Joint Venture Agreeme
 
 
 # Sections in joint venture agreement
+1. Formation
+2. Name
+3. Purpose
+4. Term
+5. Place of Business
+6. Business Management
+7. Management Duties
+8. Member Duties
+9. Capital Contributions
+10. Withdrawal of Capital
+11. Additional Capital
+12. Capital Accounts
+13. Interest on Capital
+14. Books of Account
+15. Booking and Venture Funds
+16. Member Meetings
+17. Amendments
+18. Admitting a new Member
+19. Dissociation of a Member
+20. Dissociation of the Joint Venture
+21. Liquidation
+22. Valuation of Interest
+23. Transfer of Member Interest
+24. Management Voting
+25. Force Majeure
+26. Duty of Loyalty
+27. Language
+28. Insurance
+29. Indemnification
+30. Liability
+31. Liability Insurance
+32. Covenant of Good Faith
+33. Joint Venture Property
+34. Jurisdiction
+35. Mediation and Arbitration
+36. Warranties
+37. Additional Clauses
+38. Definitions
+39. Miscellaneous
+
 
 # Resources
 * https://en.wikipedia.org/wiki/Joint_venture
