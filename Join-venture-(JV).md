@@ -44,6 +44,12 @@ For example: LLC
 * 5.2.1. On the occurrence of a specific event
 * 5.2.2. On a specific date
 
+
+## 6. Member details
+A member can be a person (individual), or a business entity such as corporation or a partnership.
+* Name
+* Address
+
 ### References
 * https://www.globalnegotiator.com/international-trade/dictionary/contractual-joint-venture/
 
