@@ -146,8 +146,21 @@ Mediation is a non-adversarial process where a neutral third party (mediator) he
 Arbitration is a method of alternative dispute resolution in which the disputing parties agree to abide by the decision of an arbitrator. The parties work together to select an arbitrator. When parties submit to arbitration, the decision of the arbitrator is final and binding.
 
 
-### 16. Additional clauses
+## 16. Additional clauses
 * 16.1. Do you want to include any additional terms or information?
+
+
+## 17. Signing details
+* 17.1. When will this agreement be signed?
+* 17.2. Will the signatures be witnessed?
+* 17.3. Do I need to file my Joint Venture Agreement?
+
+### 17.2. Will the signatures be witnessed?
+It is a good idea to have your signatures witnessed even though most documents and contracts do not require a witness for them to be legally valid.
+Many banks and other institutions have their own internal policies about signing requirements and may refuse to accept documents that are not witnessed regardless of the fact that the documents are legally valid. If you want to avoid bureaucratic hold-ups, it may be a good idea to have your document witnessed.
+
+### 17.3. Do I need to file my Joint Venture Agreement?
+You do not need to file your Joint Venture Agreement. Your Joint Venture Agreement is simply an agreement between the members.
 
 
 # Sections in joint venture agreement
