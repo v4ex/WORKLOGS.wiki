@@ -65,6 +65,22 @@ Capital contributions could include cash, resources, or services. Provide and ac
 * Describe the duties specific to each member. Some members may be providing research and management skills while other members may be providing only equipment or funding.
 
 
+## 9. Member meetings & voting
+
+### 9.1. What weight will be given to each member's vote?
+* Equal vote for each member
+* Proportional to each members' capital contributions
+
+### 9.2. When will regular meetings for members be held?
+* Weekly
+* Monthly
+* Quarterly
+* Annually
+* As required
+
+
+# Sections in joint venture agreement
+
 # Resources
 * https://en.wikipedia.org/wiki/Joint_venture
 * https://www.investopedia.com/terms/j/jointventure.asp
