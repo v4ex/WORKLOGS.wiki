@@ -29,12 +29,20 @@ For example: LLC
 
 
 ## 3. Business & address
-3.1. Venture name
-3.2. Venture address
+* 3.1. Venture name
+* 3.2. Venture address
 
 
 ## 4. Purpose
-What is 
+* 4.1. What is the purpose of this venture?
+
+
+## 5. Start and end date
+* 5.1. When will this venture start?
+
+### 5.2. When will this venture end?
+* 5.2.1. On the occurrence of a specific event
+* 5.2.2. On a specific date
 
 ### References
 * https://www.globalnegotiator.com/international-trade/dictionary/contractual-joint-venture/
