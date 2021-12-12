@@ -61,7 +61,7 @@ Capital contributions could include cash, resources, or services. Provide and ac
 * What is the total value of this member's contributions?
 
 
-## 8. Member Duties to be Performed
+## 8. Member duties to be performed
 * Describe the duties specific to each member. Some members may be providing research and management skills while other members may be providing only equipment or funding.
 
 
