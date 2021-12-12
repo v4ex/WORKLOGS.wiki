@@ -79,6 +79,16 @@ Capital contributions could include cash, resources, or services. Provide and ac
 * As required
 
 
+## 10. Business management
+
+### 10.1. Who will be responsible for the management of the venture?
+* 10.1.1. Management committee
+* 10.1.2. Board of Directors
+* 10.1.3. One or more managers
+
+#### 10.1.1. Management committee
+Each member will provide one or more representatives. These representatives will make up the management committee. Each representative will have the authority to bind their respective member in decisions relating to the venture. The management committee may appoint one or more business managers.
+
 # Sections in joint venture agreement
 
 # Resources
