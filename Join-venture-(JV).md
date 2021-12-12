@@ -61,6 +61,10 @@ Capital contributions could include cash, resources, or services. Provide and ac
 * What is the total value of this member's contributions?
 
 
+## 8. Member Duties to be Performed
+* Describe the duties specific to each member. Some members may be providing research and management skills while other members may be providing only equipment or funding.
+
+
 # Resources
 * https://en.wikipedia.org/wiki/Joint_venture
 * https://www.investopedia.com/terms/j/jointventure.asp
