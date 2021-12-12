@@ -145,6 +145,11 @@ Mediation is a non-adversarial process where a neutral third party (mediator) he
 ### 15.3. What is arbitration?
 Arbitration is a method of alternative dispute resolution in which the disputing parties agree to abide by the decision of an arbitrator. The parties work together to select an arbitrator. When parties submit to arbitration, the decision of the arbitrator is final and binding.
 
+
+### 16. Additional clauses
+* 16.1. Do you want to include any additional terms or information?
+
+
 # Sections in joint venture agreement
 
 # Resources
