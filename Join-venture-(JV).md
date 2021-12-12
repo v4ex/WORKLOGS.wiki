@@ -99,6 +99,23 @@ You can end your join venture by vote, or the members can agree in advance that 
 * Unanimous vote
 
 
+## 12. Sell or assign member interest
+* 12.1. Can a member sell their interest to a third party?
+
+
+## 13. Non-compete
+* 13.1. Are members allowed to participate in activities in competition with the venture?
+* 13.2. What is a non-compete clause?
+* 13.3. What are the limits of enforceability?
+
+### 13.2. What is a non-compete clause?
+A non-compete clause restricts the receiving party from starting a competing company or disclosing confidential information to competitors. It's important to note that it cannot prevent people from working for competitors.
+
+### 13.3. What are the limits of enforceability?
+If your restriction is broader or longer that the court feels is reasonable, a judge may strike the clause from the contract, or in some jurisdictions, may reduce the clause to be reasonable.
+However, you should not rely on a judge to rewrite your clause. You should ensure that your restriction is reasonable.
+
+
 # Sections in joint venture agreement
 
 # Resources
