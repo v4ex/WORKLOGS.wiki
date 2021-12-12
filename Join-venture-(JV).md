@@ -19,6 +19,9 @@ Select the location in which the joint venture will primarily do business. The l
 In a contractual joint venture there is no pooling of profits or losses. Each member maintains separate accounting records. Further, there maybe limited liability for each member provided the join venture is not deemed a partnership. There are no formal registration requirements.
 
 #### What is a joint venture in the form of a general partnership?
+A joint venture in the form of a general partnership may be needed where the parties to an agreement carry on a business in common with a view to profit and where profits and losses are shared. In this case, the individual members will have unlimited liability for the debts and liabilities of the partnership and the actions taken by other members on behalf of the partnership.
+
+The partnership form of joint venture is primarily used for real estate ventures. It is not used for business activities involving research or product development.
 
 
 # Resources
