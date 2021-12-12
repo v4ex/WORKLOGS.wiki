@@ -54,6 +54,13 @@ A member can be a person (individual), or a business entity such as corporation 
 * https://www.globalnegotiator.com/international-trade/dictionary/contractual-joint-venture/
 
 
+## 7. Member contributions
+Capital contributions could include cash, resources, or services. Provide and accurate description including quantities and amounts.
+* Member identity
+* Describe all contributions made by this member
+* What is the total value of this member's contributions?
+
+
 # Resources
 * https://en.wikipedia.org/wiki/Joint_venture
 * https://www.investopedia.com/terms/j/jointventure.asp
