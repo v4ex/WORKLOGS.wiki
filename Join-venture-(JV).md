@@ -116,6 +116,25 @@ If your restriction is broader or longer that the court feels is reasonable, a j
 However, you should not rely on a judge to rewrite your clause. You should ensure that your restriction is reasonable.
 
 
+## 14. Confidentiality
+* 14.1. Will matters relating to the venture be treated as confidential?
+* 14.2. What information is considered confidential?
+* 14.3. What are the duties of confidentiality?
+
+### 14.2. What information is considered confidential?
+Confidential information would include all information that is provided by one of the members to the joint venture that is not common knowledge or already in the public domain.
+Confidential information does NOT include the following:
+* Information that is already known in the industry
+* Information that becomes publicly known though no fault of the recipient
+* Information already rightfully in the possession of the recipient
+* Information created by the recipient through independent research
+* Information rightfully disclosed and obtained from a third party
+
+### 14.3. What are the duties of confidentiality?
+Duties of confidentiality are the obligations put on each of the members to not reveal any secret or proprietary information shared with the venture by any of the other members. These duties can extend beyond the formal end of this agreement.
+
+
+
 # Sections in joint venture agreement
 
 # Resources
