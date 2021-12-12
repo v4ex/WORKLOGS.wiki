@@ -9,6 +9,18 @@ A **Joint Venture Agreement** is an agreement between you and your partners that
 Select the location in which the joint venture will primarily do business. The laws of the location you select will be used to develop the agreement.
 
 
+## 2. Type of Joint Venture
+
+### What type of joint venture will be formed?
+* Contractual Joint Venture
+* General Partnership
+
+#### What is a 'contractual' joint venture?
+In a contractual joint venture there is no pooling of profits or losses. Each member maintains separate accounting records. Further, there maybe limited liability for each member provided the join venture is not deemed a partnership. There are no formal registration requirements.
+
+#### What is a joint venture in the form of a general partnership?
+
+
 # Resources
 * https://en.wikipedia.org/wiki/Joint_venture
 * https://www.investopedia.com/terms/j/jointventure.asp
