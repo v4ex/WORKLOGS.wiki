@@ -134,6 +134,16 @@ Confidential information does NOT include the following:
 Duties of confidentiality are the obligations put on each of the members to not reveal any secret or proprietary information shared with the venture by any of the other members. These duties can extend beyond the formal end of this agreement.
 
 
+## 15. Mediation and arbitration
+* 15.1. If there is a dispute, will mediation/arbitration be preferred instead of legal action?
+* 15.2. What is mediation?
+* 15.3. What is arbitration?
+
+### 15.2. What is mediation?
+Mediation is a non-adversarial process where a neutral third party (mediator) helps resolve a dispute. The mediator does not have the power to impose a decision on the parties. If a satisfactory resolution cannot be reached, then the parties may have to use an alternate method of dispute resolution, or possibly a lawsuit.
+
+### 15.3. What is arbitration?
+Arbitration is a method of alternative dispute resolution in which the disputing parties agree to abide by the decision of an arbitrator. The parties work together to select an arbitrator. When parties submit to arbitration, the decision of the arbitrator is final and binding.
 
 # Sections in joint venture agreement
 
