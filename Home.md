@@ -1,1 +1,1 @@
-Welcome to the WORKLOGS wiki!
+I wish you a good Wiki every time.
