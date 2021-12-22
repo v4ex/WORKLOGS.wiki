@@ -110,3 +110,6 @@ Customize handling of asynchronous events by combining event-processing operator
 ## 9. **Compression** <sub>[1](https://developer.apple.com/documentation/compression)</sub>
 Leverage common compression algorithms for lossless data compression.
 
+## 10. **Contacts** <sub>[1](https://developer.apple.com/documentation/contacts)</sub>
+Access the user's contacts and format and localize contact information.
+
