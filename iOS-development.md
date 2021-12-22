@@ -32,3 +32,5 @@ Attribute app-download campaigns that originate from the App Store, Apple News, 
 ## 7. **AdSupport** <sub>[1](https://developer.apple.com/documentation/adsupport)</sub>
 Provide apps with access to an advertising identifier.
 
+## 8. **App Clips** <sub>[1](https://developer.apple.com/documentation/app_clips)</sub>
+
