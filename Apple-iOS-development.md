@@ -47,6 +47,8 @@ A framework for performing multithreaded lossless compression of directories, fi
 ## 11. **Apple CryptoKit** <sub>[1](https://developer.apple.com/documentation/cryptokit)</sub>
 Perform cryptographic operations securely and efficiently.
 
+## 12. **ARKit** <sub>[1](https://developer.apple.com/documentation/arkit)</sub>
+Integrate iOS device camera and motion features to produce augmented reality experiences in your app or game.
 
 
 
