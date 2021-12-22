@@ -106,3 +106,7 @@ Store structured app and user data in iCloud containers that all users of your a
 
 ## 8. **Combine** <sub>[1](https://developer.apple.com/documentation/Combine)</sub>
 Customize handling of asynchronous events by combining event-processing operators.
+
+## 9. **Compression** <sub>[1](https://developer.apple.com/documentation/compression)</sub>
+Leverage common compression algorithms for lossless data compression.
+
