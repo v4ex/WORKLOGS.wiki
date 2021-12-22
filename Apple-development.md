@@ -46,3 +46,9 @@ Develop drivers for audio devices.
 
 ## 15. **Automator** <sub>[1](https://developer.apple.com/documentation/automator)</sub>
 Develop actions that the Automator app can load and run. View, edit, and run Automator workflows in your app.
+
+
+# B
+
+## 1. **BlockStorageDeviceDriverKit** <sub>[1](https://developer.apple.com/documentation/blockstoragedevicedriverkit)</sub>
+Develop drivers for custom storage devices that communicate with the driver using custom protocols.
