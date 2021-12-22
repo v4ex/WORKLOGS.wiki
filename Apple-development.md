@@ -61,3 +61,6 @@ Resources located in an app, framework, or plugin bundle.
 
 ## 1. **CKTool JS** <sub>[1](https://developer.apple.com/documentation/cktooljs)</sub>
 Manage your CloudKit containers and databases from JavaScript.
+
+## 2. **ClassKit Catalog API** <sub>[1](https://developer.apple.com/documentation/classkitcatalogapi)</sub>
+Declare the activities supported by your educational app through a web interface.
