@@ -29,4 +29,6 @@ Access users' contacts and display them in a graphical interface.
 ## 6. **AdServices** <sub>[1](https://developer.apple.com/documentation/ad_services)</sub>
 Attribute app-download campaigns that originate from the App Store, Apple News, or Stocks and iOS devices.
 
+## 7. **AdSupport** <sub>[1](https://developer.apple.com/documentation/adsupport)</sub>
+Provide apps with access to an advertising identifier.
 
