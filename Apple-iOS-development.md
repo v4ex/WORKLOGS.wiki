@@ -68,3 +68,8 @@ Enter single-app mode and prevent students from accessing specific system featur
 ## 18. **AVFAudio** <sub>[1](https://developer.apple.com/documentation/avfaudio)</sub>
 Play, record, and process audio; configure your app's system audio behavior.
 
+## 19. **AVFoundation** <sub>[1](https://developer.apple.com/documentation/avfoundation)</sub>
+Work with audiovisual assets, control device cameras, process audio, and configure system audio interactions.
+
+## 20. **AVKit** <sub>[1](https://developer.apple.com/documentation/avkit)</sub>
+Create user interfaces for media playback, complete with transport controls, chapter navigation, picture-in-picture support, and display subtitles and closed captions.
