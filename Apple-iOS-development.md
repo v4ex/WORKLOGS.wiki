@@ -98,3 +98,5 @@ Access network services and handle changes in network configurations. Build on a
 ## 5. **ClassKit** <sub>[1](https://developer.apple.com/documentation/classkit)</sub>
 Enable teachers to assign activities from your app's content and to view student progress.
 
+## 6. **ClockKit** <sub>[1](https://developer.apple.com/documentation/clockkit)</sub>
+Display app-specific data on the clock face.
