@@ -1,5 +1,5 @@
 # A
-## **Accelerate** <sub>[1](https://developer.apple.com/documentation/accelerate)</sub>
+## 1. **Accelerate** <sub>[1](https://developer.apple.com/documentation/accelerate)</sub>
 Make large-scale mathematical computations and image calculations, optimized for high performance and low energy consumption.
   * **BNNS** <sub>[1](https://developer.apple.com/documentation/accelerate/bnns)</sub> Subroutines for constructing and running neural networks for both training and inference.
   * **vImage** <sub>[1](https://developer.apple.com/documentation/accelerate/vimage)</sub> A wide range of image-processing functions, including Core Graphics and Core Video interoperation, format conversion, and image manipulation.
@@ -14,5 +14,8 @@ Not part of the Accelerate framework but closely related:
   * **Apple Archive** <sub>[1](https://developer.apple.com/documentation/applearchive)</sub> A framework for performing multithreaded lossless compression of directories, files, and data.
   * **Compression** <sub>[1](https://developer.apple.com/documentation/compression)</sub> Algorithms for lossless data compression that support LZFSE, LZ4, LZMA, and ZLIB.
 
-## **Accessibility** <sub>[1](https://developer.apple.com/documentation/accessibility)</sub>
+## 2. **Accessibility** <sub>[1](https://developer.apple.com/documentation/accessibility)</sub>
 Make your apps accessible to everyone who uses Apple devices.
+
+## 3. **Accounts** <sub>[1](https://developer.apple.com/documentation/accounts)</sub>
+Help users access and manage their external accounts from within your app, without requiring them to enter login credentials.
