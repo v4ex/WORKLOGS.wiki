@@ -62,6 +62,6 @@ Add sophisticated audio manipulation and processing capabilities to your app. Cr
 ## 16. **Authentication Services** <sub>[1](https://developer.apple.com/documentation/authenticationservices)</sub>
 Make it easy for users to log into apps and services.
 
-## 17. **Automatic Assessment Configuration** <sub>[1]()</sub>
+## 17. **Automatic Assessment Configuration** <sub>[1](https://developer.apple.com/documentation/automaticassessmentconfiguration)</sub>
 Enter single-app mode and prevent students from accessing specific system features while taking an exam.
 
