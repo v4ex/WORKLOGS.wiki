@@ -73,3 +73,7 @@ Work with audiovisual assets, control device cameras, process audio, and configu
 
 ## 20. **AVKit** <sub>[1](https://developer.apple.com/documentation/avkit)</sub>
 Create user interfaces for media playback, complete with transport controls, chapter navigation, picture-in-picture support, and display subtitles and closed captions.
+
+## 21. **Background Tasks** <sub>[1](https://developer.apple.com/documentation/backgroundtasks)</sub>
+Request the system to launch your app in the background to run tasks.
+
