@@ -64,3 +64,7 @@ Manage your CloudKit containers and databases from JavaScript.
 
 ## 2. **ClassKit Catalog API** <sub>[1](https://developer.apple.com/documentation/classkitcatalogapi)</sub>
 Declare the activities supported by your educational app through a web interface.
+
+## 3. **CloudKit JS** <sub>[1](https://developer.apple.com/documentation/cloudkitjs)</sub>
+Provide access from your web app to your CloudKit app's containers and databases.
+
