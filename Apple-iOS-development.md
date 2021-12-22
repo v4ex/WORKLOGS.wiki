@@ -88,3 +88,11 @@ Display the system-calling UI for your app's VoIP services, and coordinate your 
 
 ## 2. **CareKit** <sub>[1](https://developer.apple.com/documentation/carekit) [2](https://github.com/carekit-apple/CareKit) [3](https://www.researchandcare.org/)</sub>
 Create apps that help people better understand and manage their health.
+
+## 3. **CarPlay** <sub>[1](https://developer.apple.com/documentation/carplay)</sub>
+Integrate CarPlay in audio, communication, navigation, parking, EV-charging, and food-ordering apps.
+
+## 4. **CFNetwork** <sub>[1](https://developer.apple.com/documentation/cfnetwork)</sub>
+Access network services and handle changes in network configurations. Build on abstractions of network protocols to simplify tasks such as working with BSD sockets, administering HTTP and FTP servers, and managing Bonjour services.
+
+
