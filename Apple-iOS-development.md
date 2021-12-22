@@ -100,3 +100,7 @@ Enable teachers to assign activities from your app's content and to view student
 
 ## 6. **ClockKit** <sub>[1](https://developer.apple.com/documentation/clockkit)</sub>
 Display app-specific data on the clock face.
+
+## 7. **CloudKit** <sub>[1](https://developer.apple.com/documentation/cloudkit)</sub>
+Store structured app and user data in iCloud containers that all users of your app can share.
+
