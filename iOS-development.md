@@ -1,11 +1,12 @@
 # A
 * **Accelerate** <sub>[1](https://developer.apple.com/documentation/accelerate)</sub> Make large-scale mathematical computations and image calculations, optimized for high performance and low energy consumption.
-  - BNNS <sub>[1](https://developer.apple.com/documentation/accelerate/bnns)</sub> Subroutines for constructing and running neural networks for both training and inference.
-  - vImage <sub>[1](https://developer.apple.com/documentation/accelerate/vimage)</sub> A wide range of image-processing functions, including Core Graphics and Core Video interoperation, format conversion, and image manipulation.
-  - vDSP <sub>[1](https://developer.apple.com/documentation/accelerate/vdsp)</sub> Digital signal processing functions, including 1D and 2D fast Fourier transforms, biquadratic filtering, vector and matrix arithmetic, convolution, and type conversion.
-  - vForce <sub>[1](https://developer.apple.com/documentation/accelerate/veclib/vforce)</sub> Functions for performing arithmetic and transcendental functions on vectors.
-  - Sparse Solvers, BLAS, and LAPACK     Libraries for performing linear algebra on sparse and dense matrices.
-    * Sparse Solvers <sub>[1](https://developer.apple.com/documentation/accelerate/sparse_solvers)</sub> Solve systems of equations where the coefficient matrix is sparse.
+  - **BNNS** <sub>[1](https://developer.apple.com/documentation/accelerate/bnns)</sub> Subroutines for constructing and running neural networks for both training and inference.
+  - **vImage** <sub>[1](https://developer.apple.com/documentation/accelerate/vimage)</sub> A wide range of image-processing functions, including Core Graphics and Core Video interoperation, format conversion, and image manipulation.
+  - **vDSP** <sub>[1](https://developer.apple.com/documentation/accelerate/vdsp)</sub> Digital signal processing functions, including 1D and 2D fast Fourier transforms, biquadratic filtering, vector and matrix arithmetic, convolution, and type conversion.
+  - **vForce** <sub>[1](https://developer.apple.com/documentation/accelerate/veclib/vforce)</sub> Functions for performing arithmetic and transcendental functions on vectors.
+  - **Sparse Solvers, BLAS, and LAPACK** Libraries for performing linear algebra on sparse and dense matrices.
+    * **Sparse Solvers** <sub>[1](https://developer.apple.com/documentation/accelerate/sparse_solvers)</sub> Solve systems of equations where the coefficient matrix is sparse.
+    * **BLAS** <sub>[1](https://developer.apple.com/documentation/accelerate/blas)</sub> Perform common linear algebra operations with Apple's implementation of the Basic Linear Algebra Subprograms (BLAS).
   - Apple Archive
   - Compression
   - simd
