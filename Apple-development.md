@@ -68,3 +68,5 @@ Declare the activities supported by your educational app through a web interface
 ## 3. **CloudKit JS** <sub>[1](https://developer.apple.com/documentation/cloudkitjs)</sub>
 Provide access from your web app to your CloudKit app's containers and databases.
 
+## 4. **Collaboration** <sub>[1](https://developer.apple.com/documentation/collaboration)</sub>
+Find and access identities, that is users and groups. Display the Identity Picker, which lets users create and select identites.
