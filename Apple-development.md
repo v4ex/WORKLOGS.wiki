@@ -44,3 +44,5 @@ Perform common application tasks.
 ## 14. **AudioDriverKit** <sub>[1](https://developer.apple.com/documentation/audiodriverkit)</sub>
 Develop drivers for audio devices.
 
+## 15. **Automator** <sub>[1](https://developer.apple.com/documentation/automator)</sub>
+Develop actions that the Automator app can load and run. View, edit, and run Automator workflows in your app.
