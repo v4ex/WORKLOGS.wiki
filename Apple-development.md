@@ -17,4 +17,6 @@ Manage your customers' App Store transactions from your server.
 ## 5. **App Store Server Notifications** <sub>[1](https://developer.apple.com/documentation/appstoreservernotifications)</sub>
 monitor in-app purchase events in real time with server notifications from the App Store.
 
+## 6. **AppKit** <sub>[1](https://developer.apple.com/documentation/appkit)</sub>
+Construct and manage a graphical, event-driven user interface for your macOS app.
 
