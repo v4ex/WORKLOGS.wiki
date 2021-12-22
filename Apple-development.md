@@ -7,3 +7,6 @@ Create and manage OpenGL rendering contexts for use in macOS, and perform operat
 
 ## 2. **App Store Connect API** <sub>[1](https://developer.apple.com/documentation/appstoreconnectapi)</sub>
 Automate the tasks you perform on the Apple Developer website and in App Store Connect.
+
+## 3. **App Store Receipts** <sub>[1](https://developer.apple.com/documentation/appstorereceipts)</sub>
+Validate app and in-app purchase receipts with the App Store.
