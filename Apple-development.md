@@ -14,3 +14,7 @@ Validate app and in-app purchase receipts with the App Store.
 ## 4. **App Store Server API** <sub>[1](https://developer.apple.com/documentation/appstoreserverapi)</sub>
 Manage your customers' App Store transactions from your server.
 
+## 5. **App Store Server Notifications** <sub>[1](https://developer.apple.com/documentation/appstoreservernotifications)</sub>
+monitor in-app purchase events in real time with server notifications from the App Store.
+
+
