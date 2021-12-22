@@ -52,3 +52,6 @@ Develop actions that the Automator app can load and run. View, edit, and run Aut
 
 ## 1. **BlockStorageDeviceDriverKit** <sub>[1](https://developer.apple.com/documentation/blockstoragedevicedriverkit)</sub>
 Develop drivers for custom storage devices that communicate with the driver using custom protocols.
+
+## 2. **Bundle Resources** <sub>[1](https://developer.apple.com/documentation/bundleresources)</sub>
+Resources located in an app, framework, or plugin bundle.
