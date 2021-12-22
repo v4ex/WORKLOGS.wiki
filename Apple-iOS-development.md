@@ -59,4 +59,7 @@ Record or play audio, convert formats, parse audio streams, and configure your a
 ## 15. **Audio Unit** <sub>[1](https://developer.apple.com/documentation/audiounit)</sub>
 Add sophisticated audio manipulation and processing capabilities to your app. Create audio unit extensions that generate or modify audio in a host app.
 
+## 16. **Authentication Services** <sub>[1](https://developer.apple.com/documentation/authenticationservices)</sub>
+Make it easy for users to log into apps and services.
+
 
