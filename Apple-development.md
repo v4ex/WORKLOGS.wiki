@@ -41,3 +41,6 @@ Get the resources you need to create software for Macs with Apple silicon.
 ## 13. **Application Services** <sub>[1](https://developer.apple.com/documentation/applicationservices)</sub>
 Perform common application tasks.
 
+## 14. **AudioDriverKit** <sub>[1](https://developer.apple.com/documentation/audiodriverkit)</sub>
+Develop drivers for audio devices.
+
