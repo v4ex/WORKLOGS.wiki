@@ -37,3 +37,8 @@ Provide apps with access to an advertising identifier.
 
 ## 8. **App Clips** <sub>[1](https://developer.apple.com/documentation/app_clips)</sub>
 Provide users a shortcut to selected content and features of your app.
+
+## 9. **App Tracking Transparency** <sub>[1](https://developer.apple.com/documentation/apptrackingtransparency)</sub>
+Request user authorization to access app-related data for tracking the user or the device.
+
+
