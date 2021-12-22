@@ -95,4 +95,6 @@ Integrate CarPlay in audio, communication, navigation, parking, EV-charging, and
 ## 4. **CFNetwork** <sub>[1](https://developer.apple.com/documentation/cfnetwork)</sub>
 Access network services and handle changes in network configurations. Build on abstractions of network protocols to simplify tasks such as working with BSD sockets, administering HTTP and FTP servers, and managing Bonjour services.
 
+## 5. **ClassKit** <sub>[1](https://developer.apple.com/documentation/classkit)</sub>
+Enable teachers to assign activities from your app's content and to view student progress.
 
