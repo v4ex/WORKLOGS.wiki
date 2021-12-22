@@ -26,4 +26,9 @@ Integrate streaming music with catalog and personal content.
 ## 8. **App News** <sub>[1](https://developer.apple.com/documentation/apple_news)</sub>
 Design, create, and publish signature content for Apple News.
 
+## 9. **Apple Pay on the Web** <sub>[1](https://developer.apple.com/documentation/apple_pay_on_the_web)</sub>
+Support Apple Pay on your website with JavaScript-based APIs.
+
+## 10. **Apple Pay Web Merchant Registration API** <sub>[1](https://developer.apple.com/documentation/applepaywebmerchantregistrationapi)</sub>
+Manage merchant registration through your web platform.
 
