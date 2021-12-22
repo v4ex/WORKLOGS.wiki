@@ -7,7 +7,8 @@
   - **Sparse Solvers, BLAS, and LAPACK** Libraries for performing linear algebra on sparse and dense matrices.
     * **Sparse Solvers** <sub>[1](https://developer.apple.com/documentation/accelerate/sparse_solvers)</sub> Solve systems of equations where the coefficient matrix is sparse.
     * **BLAS** <sub>[1](https://developer.apple.com/documentation/accelerate/blas)</sub> Perform common linear algebra operations with Apple's implementation of the Basic Linear Algebra Subprograms (BLAS).
-  - Apple Archive
-  - Compression
-  - simd
+  - **simd** <sub>[1](https://developer.apple.com/documentation/accelerate/simd)</sub> A module for performing computations on small vectors and matrices.
+Not part of the Accelerate framework but closely related:
+  - **Apple Archive** <sub>[1](https://developer.apple.com/documentation/applearchive)</sub> A framework for performing multithreaded lossless compression of directories, files, and data.
+  - **Compression** <sub>[1](https://developer.apple.com/documentation/compression)</sub> Algorithms for lossless data compression that support LZFSE, LZ4, LZMA, and ZLIB.
 * **Accessibility** <sub>[1](https://developer.apple.com/documentation/accessibility)</sub> Make your apps accessible to everyone who uses Apple devices.
