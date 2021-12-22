@@ -26,4 +26,7 @@ Access the centralized database for storing uses' contacts.
 ## 5. ~**Address Book UI**~ <sub>[1](https://developer.apple.com/documentation/addressbookui)</sub>
 Access users' contacts and display them in a graphical interface.
 
+## 6. **AdServices** <sub>[1](https://developer.apple.com/documentation/ad_services)</sub>
+Attribute app-download campaigns that originate from the App Store, Apple News, or Stocks and iOS devices.
+
 
