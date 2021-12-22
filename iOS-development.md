@@ -1,2 +1,2 @@
 # A
-* Accelerate [1](https://developer.apple.com/documentation/accelerate) <sub>Make large-scale mathematical computations and image calculations, optimized for high performance and low energy consumption.</sub>
+* **Accelerate** <sub>[1](https://developer.apple.com/documentation/accelerate)</sub> Make large-scale mathematical computations and image calculations, optimized for high performance and low energy consumption.
