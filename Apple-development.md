@@ -32,3 +32,6 @@ Support Apple Pay on your website with JavaScript-based APIs.
 ## 10. **Apple Pay Web Merchant Registration API** <sub>[1](https://developer.apple.com/documentation/applepaywebmerchantregistrationapi)</sub>
 Manage merchant registration through your web platform.
 
+## 11. **Apple Search Ads** <sub>[1](https://developer.apple.com/documentation/apple_search_ads)</sub>
+Drive app discovery by creating and managing campaigns with the Apple Search Ads Campaign Management API.
+
