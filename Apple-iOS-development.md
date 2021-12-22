@@ -50,5 +50,13 @@ Perform cryptographic operations securely and efficiently.
 ## 12. **ARKit** <sub>[1](https://developer.apple.com/documentation/arkit)</sub>
 Integrate iOS device camera and motion features to produce augmented reality experiences in your app or game.
 
+## 13. ~**Assets Library**~ <sub>[1](https://developer.apple.com/documentation/assetslibrary)</sub>
+Access the assets in a user's media library.
+
+## 14. **Audio Toolbox** <sub>[1](https://developer.apple.com/documentation/audiotoolbox)</sub>
+Record or play audio, convert formats, parse audio streams, and configure your audio session.
+
+## 15. **Audio Unit** <sub>[1](https://developer.apple.com/documentation/audiounit)</sub>
+Add sophisticated audio manipulation and processing capabilities to your app. Create audio unit extensions that generate or modify audio in a host app.
 
 
