@@ -10,3 +10,7 @@ Automate the tasks you perform on the Apple Developer website and in App Store C
 
 ## 3. **App Store Receipts** <sub>[1](https://developer.apple.com/documentation/appstorereceipts)</sub>
 Validate app and in-app purchase receipts with the App Store.
+
+## 4. **App Store Server API** <sub>[1](https://developer.apple.com/documentation/appstoreserverapi)</sub>
+Manage your customers' App Store transactions from your server.
+
