@@ -65,3 +65,6 @@ Make it easy for users to log into apps and services.
 ## 17. **Automatic Assessment Configuration** <sub>[1](https://developer.apple.com/documentation/automaticassessmentconfiguration)</sub>
 Enter single-app mode and prevent students from accessing specific system features while taking an exam.
 
+## 18. **AVFAudio** <sub>[1](https://developer.apple.com/documentation/avfaudio)</sub>
+Play, record, and process audio; configure your app's system audio behavior.
+
