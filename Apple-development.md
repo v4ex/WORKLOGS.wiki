@@ -35,3 +35,5 @@ Manage merchant registration through your web platform.
 ## 11. **Apple Search Ads** <sub>[1](https://developer.apple.com/documentation/apple_search_ads)</sub>
 Drive app discovery by creating and managing campaigns with the Apple Search Ads Campaign Management API.
 
+## 12. **Apple Silicon** <sub>[1](https://developer.apple.com/documentation/apple-silicon)</sub>
+Get the resources you need to create software for Macs with Apple silicon.
