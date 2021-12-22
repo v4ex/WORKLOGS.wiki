@@ -41,4 +41,12 @@ Provide users a shortcut to selected content and features of your app.
 ## 9. **App Tracking Transparency** <sub>[1](https://developer.apple.com/documentation/apptrackingtransparency)</sub>
 Request user authorization to access app-related data for tracking the user or the device.
 
+## 10. **Apple Archive** <sub>[1](https://developer.apple.com/documentation/applearchive)</sub>
+A framework for performing multithreaded lossless compression of directories, files, and data.
+
+## 11. **Apple CryptoKit** <sub>[1](https://developer.apple.com/documentation/cryptokit)</sub>
+Perform cryptographic operations securely and efficiently.
+
+
+
 
