@@ -37,3 +37,7 @@ Drive app discovery by creating and managing campaigns with the Apple Search Ads
 
 ## 12. **Apple Silicon** <sub>[1](https://developer.apple.com/documentation/apple-silicon)</sub>
 Get the resources you need to create software for Macs with Apple silicon.
+
+## 13. **Application Services** <sub>[1](https://developer.apple.com/documentation/applicationservices)</sub>
+Perform common application tasks.
+
