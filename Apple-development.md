@@ -70,3 +70,6 @@ Provide access from your web app to your CloudKit app's containers and databases
 
 ## 4. **Collaboration** <sub>[1](https://developer.apple.com/documentation/collaboration)</sub>
 Find and access identities, that is users and groups. Display the Identity Picker, which lets users create and select identites.
+
+## 5. **ColorSync** <sub>[1](https://developer.apple.com/documentation/colorsync)</sub>
+Reproduce colors accurately across a range of input, output, and display devices.
