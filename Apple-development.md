@@ -20,3 +20,10 @@ monitor in-app purchase events in real time with server notifications from the A
 ## 6. **AppKit** <sub>[1](https://developer.apple.com/documentation/appkit)</sub>
 Construct and manage a graphical, event-driven user interface for your macOS app.
 
+## 7. **Apple Music API** <sub>[1](https://developer.apple.com/documentation/applemusicapi)</sub>
+Integrate streaming music with catalog and personal content.
+
+## 8. **App News** <sub>[1](https://developer.apple.com/documentation/apple_news)</sub>
+Design, create, and publish signature content for Apple News.
+
+
