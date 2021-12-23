@@ -176,4 +176,5 @@ Index your app so users can search the content from Spotlight and Safari.
 ## 31. **Core Telephony** <sub>[1](https://developer.apple.com/documentation/coretelephony)</sub>
 Access information about a user's cellular service provider, such as its unique identifier and whether the carrier allows VoIP.
 
-
+## 32. **Core Text** <sub>[1](https://developer.apple.com/documentation/coretext)</sub>
+Create text layouts, optimize font handling, and access font metrics and glyph data.
