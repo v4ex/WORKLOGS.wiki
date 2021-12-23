@@ -211,3 +211,7 @@ Reduce fraudulent use of your services by managing device state and asserting ap
 
 ## 6. **Dispatch** <sub>[1](https://developer.apple.com/documentation/dispatch)</sub>
 Execute code concurrently on multicore hardware by submitting work to dispatch queues managed by the system.
+
+## 7. **dnssd** <sub>[1](https://developer.apple.com/documentation/dnssd)</sub>
+Discover, publish, and resolve network services on a local area or wide area network.
+
