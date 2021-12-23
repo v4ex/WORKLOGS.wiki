@@ -203,3 +203,9 @@ Expose custom views and modifiers in the Xcode library.
 ## 3. **DeviceActivity** <sub>[1](https://developer.apple.com/documentation/DeviceActivity)</sub>
 Monitor device activity with your app extension while maintaining user privacy.
 
+## 4. **Device Management** <sub>[1](https://developer.apple.com/documentation/devicemanagement)</sub>
+Manage your organization's devices remotely.
+
+## 5. **Device Check** <sub>[1](https://developer.apple.com/documentation/devicecheck)</sub>
+Reduce fraudulent use of your services by managing device state and asserting app integrity.
+
