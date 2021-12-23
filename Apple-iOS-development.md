@@ -130,3 +130,6 @@ Use specialized data types to interact with audio streams, complex buffers, and 
 
 ## 16. **Core Bluetooth** <sub>[1](https://developer.apple.com/documentation/corebluetooth)</sub>
 Communicate with Bluetooth low energy and BR/EDR ("Classic") Devices.
+
+## 17. **Core Data** <sub>[1](https://developer.apple.com/documentation/coredata)</sub>
+Persist or cache data on a single device, or sync data to multiple devices with CloudKit.
