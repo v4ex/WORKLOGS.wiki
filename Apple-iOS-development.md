@@ -167,3 +167,7 @@ Process accelerometer, gyroscope, pedometer, and environment-related events.
 ## 28. **Core NFC** <sub>[1](https://developer.apple.com/documentation/corenfc)</sub>
 Detect NFC (Near Field Communication) tags, read messages that contain NDEF (NFC Data Exchange Format) data, and save data to writable tags.
 
+## 29. **Core Services** <sub>[1](https://developer.apple.com/documentation/coreservices)</sub>
+Access and manage key operating system services, such as launch and identity services.
+
+
