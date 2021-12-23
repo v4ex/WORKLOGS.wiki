@@ -98,10 +98,10 @@ Access network services and handle changes in network configurations. Build on a
 ## 5. **ClassKit** <sub>[1](https://developer.apple.com/documentation/classkit)</sub>
 Enable teachers to assign activities from your app's content and to view student progress.
 
-## 6. **ClockKit** <sub>[1](https://developer.apple.com/documentation/clockkit) [2](https://developer.apple.com/icloud/cloudkit/)</sub>
+## 6. **ClockKit** <sub>[1](https://developer.apple.com/documentation/clockkit)</sub>
 Display app-specific data on the clock face.
 
-## 7. **CloudKit** <sub>[1](https://developer.apple.com/documentation/cloudkit)</sub>
+## 7. **CloudKit** <sub>[1](https://developer.apple.com/documentation/cloudkit) [2](https://developer.apple.com/icloud/cloudkit/)</sub>
 Store structured app and user data in iCloud containers that all users of your app can share.
 
 ## 8. **Combine** <sub>[1](https://developer.apple.com/documentation/Combine)</sub>
