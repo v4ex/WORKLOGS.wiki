@@ -170,4 +170,8 @@ Detect NFC (Near Field Communication) tags, read messages that contain NDEF (NFC
 ## 29. **Core Services** <sub>[1](https://developer.apple.com/documentation/coreservices)</sub>
 Access and manage key operating system services, such as launch and identity services.
 
+## 30. **Core Spotlight** <sub>[1](https://developer.apple.com/documentation/corespotlight)</sub>
+Index your app so users can search the content from Spotlight and Safari.
+
+
 
