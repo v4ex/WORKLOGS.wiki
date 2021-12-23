@@ -128,5 +128,5 @@ Add user interfaces to audio units.
 ## 15. **Core Audio Types** <sub>[1](https://developer.apple.com/documentation/coreaudiotypes)</sub>
 Use specialized data types to interact with audio streams, complex buffers, and audiovisual timestamps.
 
-## 16. **Core Bluetooth** <sub>[1]()</sub>
+## 16. **Core Bluetooth** <sub>[1](https://developer.apple.com/documentation/corebluetooth)</sub>
 Communicate with Bluetooth low energy and BR/EDR ("Classic") Devices.
