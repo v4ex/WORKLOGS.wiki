@@ -116,4 +116,6 @@ Access the user's contacts and format and localize contact information.
 ## 11. **Contacts UI** <sub>[1](https://developer.apple.com/documentation/contactsui)</sub>
 Display information about users' contacts in a graphical interface.
 
+## 12. **Core Animation** <sub>[1](https://developer.apple.com/documentation/quartzcore)</sub>
+Render, compose, and animate visual elements.
 
