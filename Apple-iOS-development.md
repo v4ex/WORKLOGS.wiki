@@ -143,3 +143,5 @@ Harness the power of Quartz technology to perform lightweight 2D rendering with 
 ## 20. **Core Haptics** <sub>[1](https://developer.apple.com/documentation/corehaptics)</sub>
 Compose and play haptic patterns to customize your iOS app's haptic feedback.
 
+## 21. **Core Image** <sub>[1](https://developer.apple.com/documentation/coreimage) [2](https://developer.apple.com/library/archive/documentation/GraphicsImaging/Conceptual/CoreImaging/ci_intro/ci_intro.html)</sub>
+Use built-in or custom filters to process still and video images.
