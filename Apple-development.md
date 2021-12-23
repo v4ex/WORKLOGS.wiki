@@ -80,3 +80,9 @@ Find and access identities, that is users and groups. Display the Identity Picke
 
 ## 5. **ColorSync** <sub>[1](https://developer.apple.com/documentation/colorsync)</sub>
 Reproduce colors accurately across a range of input, output, and display devices.
+
+
+# D
+
+## **Disk Arbitration** <sub>[1](https://developer.apple.com/documentation/diskarbitration)</sub>
+Provide mechanisms to register and block disk mount or unmount events.
