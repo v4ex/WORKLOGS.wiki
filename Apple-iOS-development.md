@@ -182,3 +182,8 @@ Create text layouts, optimize font handling, and access font metrics and glyph d
 ## 33. **Core Video** <sub>[1](https://developer.apple.com/documentation/corevideo)</sub>
 Process digital video--including manipulation of individual frames--using a pipeline-based API and support for both Metal and OpenGL.
 
+## 34. **Core WLAN** <sub>[1](https://developer.apple.com/documentation/corewlan)</sub>
+Query AirPort interfaces and choose wireless networks.
+
+## 35. **Create ML** <sub>[1](https://developer.apple.com/documentation/createml)</sub>
+Create machine learning models for use in your app.
