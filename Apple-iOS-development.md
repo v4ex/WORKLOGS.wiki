@@ -119,3 +119,6 @@ Display information about users' contacts in a graphical interface.
 ## 12. **Core Animation** <sub>[1](https://developer.apple.com/documentation/quartzcore) [2](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreAnimation_guide/Introduction/Introduction.html)</sub>
 Render, compose, and animate visual elements.
 
+## 13. **Core Audio** <sub>[1](https://developer.apple.com/documentation/coreaudio)</sub>
+Use the Core Audio framework to interact with device's audio hardware.
+
