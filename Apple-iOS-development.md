@@ -178,3 +178,7 @@ Access information about a user's cellular service provider, such as its unique 
 
 ## 32. **Core Text** <sub>[1](https://developer.apple.com/documentation/coretext)</sub>
 Create text layouts, optimize font handling, and access font metrics and glyph data.
+
+## 33. **Core Video** <sub>[1](https://developer.apple.com/documentation/corevideo)</sub>
+Process digital video--including manipulation of individual frames--using a pipeline-based API and support for both Metal and OpenGL.
+
