@@ -155,3 +155,5 @@ Streamline access to users' location data through a standard, secure UI.
 ## 24. **Core Media** <sub>[1](https://developer.apple.com/documentation/coremedia)</sub>
 Represent time-based audio-visual assets with essential data types.
 
+## 25. **Core MIDI** <sub>[1](https://developer.apple.com/documentation/coremidi)</sub>
+Communicate with MIDI devices such as hardware keyboards and synthesizers.
