@@ -157,3 +157,6 @@ Represent time-based audio-visual assets with essential data types.
 
 ## 25. **Core MIDI** <sub>[1](https://developer.apple.com/documentation/coremidi)</sub>
 Communicate with MIDI devices such as hardware keyboards and synthesizers.
+
+## 26. **Core Motion** <sub>[1]()</sub>
+Process accelerometer, gyroscope, pedometer, and environment-related events.
