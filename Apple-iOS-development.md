@@ -149,5 +149,5 @@ Use built-in or custom filters to process still and video images.
 ## 22. **Core Location** <sub>[1](https://developer.apple.com/documentation/corelocation)</sub>
 Obtain the geographic location and orientation of a device.
 
-## 23. **CoreLocationUI** <sub>[1](https://developer.apple.com/documentation/corelocationui)</sub>
+## 23. **Core Location UI** <sub>[1](https://developer.apple.com/documentation/corelocationui)</sub>
 Streamline access to users' location data through a standard, secure UI.
