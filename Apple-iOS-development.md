@@ -190,3 +190,9 @@ Create machine learning models for use in your app.
 
 ## 36. **CryptoTokenKit** <sub>[1](https://developer.apple.com/documentation/cryptotokenkit)</sub>
 Access Security tokens and the cryptographic assets they store.
+
+
+# D
+
+## 1. **Darwin Notify** <sub>[1](https://developer.apple.com/documentation/darwinnotify)</sub>
+Send and receive Darwin notifications.
