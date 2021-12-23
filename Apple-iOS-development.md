@@ -139,3 +139,7 @@ Access low-level functions, primitive data types, and various collection types t
 
 ## 19. **Core Graphics** <sub>[1](https://developer.apple.com/documentation/coregraphics)</sub>
 Harness the power of Quartz technology to perform lightweight 2D rendering with high-fidelity output. Handle path-based drawing, antialiased rendering, gradients, images, color management, PDF documents, and more.
+
+## 20. **Core Haptics** <sub>[1](https://developer.apple.com/documentation/corehaptics)</sub>
+Compose and play haptic patterns to customize your iOS app's haptic feedback.
+
