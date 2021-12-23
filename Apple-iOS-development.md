@@ -163,3 +163,7 @@ Integrate machine learning models into your app.
 
 ## 27. **Core Motion** <sub>[1](https://developer.apple.com/documentation/coremotion)</sub>
 Process accelerometer, gyroscope, pedometer, and environment-related events.
+
+## 28. **Core NFC** <sub>[1](https://developer.apple.com/documentation/corenfc)</sub>
+Detect NFC (Near Field Communication) tags, read messages that contain NDEF data, and save data to writable tags.
+
