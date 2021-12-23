@@ -3,6 +3,7 @@
 * https://developer.apple.com/documentation
 * https://www.swift.org/
 * https://developer.apple.com/forums/
+* https://help.apple.com/app-store-connect/
 
 
 # A
