@@ -1,4 +1,8 @@
 * https://github.com/v4ex/WORKLOGS/wiki/Apple-iOS-development
+* https://developer.apple.com/
+* https://developer.apple.com/documentation
+* https://www.swift.org/
+
 
 # A
 
