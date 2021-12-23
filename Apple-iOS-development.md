@@ -113,3 +113,7 @@ Leverage common compression algorithms for lossless data compression.
 ## 10. **Contacts** <sub>[1](https://developer.apple.com/documentation/contacts)</sub>
 Access the user's contacts and format and localize contact information.
 
+## 11. **Contacts UI** <sub>[1](https://developer.apple.com/documentation/contactsui)</sub>
+Display information about users' contacts in a graphical interface.
+
+
