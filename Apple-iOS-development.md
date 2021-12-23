@@ -173,5 +173,7 @@ Access and manage key operating system services, such as launch and identity ser
 ## 30. **Core Spotlight** <sub>[1](https://developer.apple.com/documentation/corespotlight)</sub>
 Index your app so users can search the content from Spotlight and Safari.
 
+## 31. **Core Telephony** <sub>[1](https://developer.apple.com/documentation/coretelephony)</sub>
+Access information about a user's cellular service provider, such as its unique identifier and whether the carrier allows VoIP.
 
 
