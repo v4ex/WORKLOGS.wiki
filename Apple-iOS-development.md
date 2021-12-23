@@ -134,5 +134,6 @@ Communicate with Bluetooth low energy and BR/EDR ("Classic") Devices.
 ## 17. **Core Data** <sub>[1](https://developer.apple.com/documentation/coredata)</sub>
 Persist or cache data on a single device, or sync data to multiple devices with CloudKit.
 
-## 18. **Core Foundation** <sub>[1](https://developer.apple.com/documentation/corefoundation)</sub>
+## 18. **Core Foundation** <sub>[1](https://developer.apple.com/documentation/corefoundation) [2](https://developer.apple.com/library/archive/documentation/CoreFoundation/Conceptual/CFDesignConcepts/CFDesignConcepts.html)</sub>
 Access low-level functions, primitive data types, and various collection types that are bridged seamlessly with the Foundation framework.
+
