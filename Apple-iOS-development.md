@@ -122,3 +122,5 @@ Render, compose, and animate visual elements.
 ## 13. **Core Audio** <sub>[1](https://developer.apple.com/documentation/coreaudio)</sub>
 Use the Core Audio framework to interact with device's audio hardware.
 
+## 14. **Core Audio Kit** <sub>[1](https://developer.apple.com/documentation/coreaudiokit)</sub>
+Add user interfaces to audio units.
