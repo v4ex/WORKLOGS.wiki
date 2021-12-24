@@ -16,8 +16,9 @@
 
 ## @
 1. *@available* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID583)</sub>
-2. *@discardableResult*
-3. *@dynamicCallable*
+2. *@discardableResult* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID584)</sub>
+3. *@dynamicCallable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID603)</sub>
+4. *@dynamicMemberLookup* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID585)</sub>
 
 
 ## A
