@@ -14,6 +14,12 @@
 ## ?
 1. *?* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID330)</sub>
 
+## @
+1. *@available* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID583)</sub>
+2. *@discardableResult*
+3. *@dynamicCallable*
+
+
 ## A
 1. Array <sub>[1](https://developer.apple.com/documentation/swift/array)</sub>
 2. Attribute <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html)</sub>
@@ -68,6 +74,9 @@
 ## s
 1. *self* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
 2. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+
+## t
+1. *typealias*
 
 ## u
 1. *unowned* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#ID54)</sub>
