@@ -70,7 +70,8 @@
 1. *func*
 
 ## i
-1. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
+1. *import* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID354)</sub>
+2. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
 
 ## m
 1. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
