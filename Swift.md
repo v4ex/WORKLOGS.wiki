@@ -73,6 +73,9 @@
 1. *import* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID354)</sub>
 2. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
 
+# l
+1. *let* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#355)</sub>
+
 ## m
 1. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
 
@@ -89,6 +92,9 @@
 ## u
 1. *unowned* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#ID54)</sub>
 2. *unowned(unsafe)*
+
+## v
+1. *var* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID356)</sub>
 
 ## w
 1. *weak* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html$ID53)</sub>
