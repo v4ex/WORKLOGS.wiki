@@ -18,7 +18,8 @@
 
 
 ## I
-1. Instance Method
+1. *init* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
+2. Instance Method
 
 
 ## M
