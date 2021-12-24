@@ -97,6 +97,7 @@
 1. defer
 2. *deinit* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)</sub>
 3. *do-catch*
+4. *dynamic*
 
 ## e
 1. *enum*
@@ -104,7 +105,9 @@
 3. *extension-where*
 
 ## f
-1. *func*
+1. *final*
+2. *fileprivate*
+3. *func*
 
 ## g
 1. *get*
@@ -116,21 +119,30 @@
 3. *infix* operator
 4. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
 5. *init?()*
+6. *internal*
 
 # l
-1. *let* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#355)</sub>
+1. *lazy*
+2. *let* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#355)</sub>
 
 ## m
 1. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
 
+## o
+1. *open*
+2. *optional*
+
 ## p
-1. *prefix* operator
-2. *precedencegroup*
-3. *postfix* operator
-4. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html) [2](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID369)</sub>
+1. *postfix* operator
+2. *public*
+3. *prefix* operator
+4. *precedencegroup*
+5. *private*
+6. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html) [2](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID369)</sub>
 
 ## r
-1. *return*
+1. *required*
+2. *return*
 
 ## s
 1. *self* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
