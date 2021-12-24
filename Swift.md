@@ -26,6 +26,8 @@
 9. *@nonobjc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID588)</sub>
 10. *@NSApplicationMain* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID589)</sub>
 11. *@NSCopying* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID590)</sub>
+12. *@NSManaged* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID591)</sub>
+13. *@objc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID592)</sub>
 
 ## A
 1. Array <sub>[1](https://developer.apple.com/documentation/swift/array)</sub>
