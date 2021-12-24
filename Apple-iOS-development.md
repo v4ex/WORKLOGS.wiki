@@ -242,4 +242,6 @@ An extension other apps user to access files and folders managed by your app and
 ## 3. **File Provider UI** <sub>[1](https://developer.apple.com/documentation/fileproviderui)</sub>
 Add actions to the document browser's context menu.
 
+## 4. **Foundation** <sub>[1](https://developer.apple.com/documentation/foundation)</sub>
+Access essential data types, collections, and operating-system services to define the base layer of functionality for your app.
 
