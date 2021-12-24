@@ -100,17 +100,22 @@
 
 ## e
 1. *enum*
+2. *extension*
+3. *extension-where*
 
 ## f
 1. *func*
 
 ## g
-1. *guard*
+1. *get*
+2. *guard*
 
 ## i
 1. *import* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID354)</sub>
 2. *indirect*
-3. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
+3. *infix* operator
+4. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
+5. *init?()*
 
 # l
 1. *let* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#355)</sub>
@@ -119,15 +124,20 @@
 1. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
 
 ## p
-1. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html) [2](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID369)</sub>
+1. *prefix* operator
+2. *precedencegroup*
+3. *postfix* operator
+4. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html) [2](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID369)</sub>
 
 ## r
 1. *return*
 
 ## s
 1. *self* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
-2. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
-3. *struct*
+2. *set*
+3. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+4. *struct*
+5. *subscript*
 
 ## t
 1. *throw*
@@ -142,4 +152,5 @@
 
 ## w
 1. *weak* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html$ID53)</sub>
-2. *while*
+2. *where*
+3. *while*
