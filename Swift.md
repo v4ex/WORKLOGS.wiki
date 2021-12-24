@@ -35,7 +35,7 @@
 1. *init* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
 2. Initialization
 3. Initializer
-4. Implicitly Unwrapped Optional <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID334)</sub>
+4. 
 5. Instance Method
 
 
@@ -47,6 +47,7 @@
 
 # O
 1. Optional <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID330)</sub>
+  - Implicitly Unwrapped **Optional** <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID334)</sub>
 
 
 ## P
