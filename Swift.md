@@ -56,6 +56,7 @@
 
 ## U
 1. *unowned* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#ID54)</sub>
+2. *unowned(unsafe)*
 
 
 ## W
