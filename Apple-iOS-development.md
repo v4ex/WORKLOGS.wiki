@@ -229,3 +229,9 @@ Implement a COVID-19 exposure notification system that protects user privacy.
 
 ## 4. **External Accessory** <sub>[1]()</sub>
 Communicate with accessories that connect to a device with the Apple Lightning connector, or with Bluetooth wireless technology.
+
+
+# F
+
+## 1. **FamilyControls** <sub>[1](https://developer.apple.com/documentation/FamilyControls)</sub>
+Authorize your app to provide parental controls on a child's device.
