@@ -19,7 +19,9 @@
 
 ## I
 1. *init* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
-2. Instance Method
+2. Initialization
+3. Initializer
+4. Instance Method
 
 
 ## M
