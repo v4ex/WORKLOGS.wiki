@@ -235,3 +235,6 @@ Communicate with accessories that connect to a device with the Apple Lightning c
 
 ## 1. **FamilyControls** <sub>[1](https://developer.apple.com/documentation/FamilyControls)</sub>
 Authorize your app to provide parental controls on a child's device.
+
+## 2. **File Provider** <sub>[1](https://developer.apple.com/documentation/fileprovider)</sub>
+An extension other apps user to access files and folders managed by your app and synced with a remote storage.
