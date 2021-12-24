@@ -80,20 +80,25 @@
 1. Protocol <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
 
 ## a
-1. *associatedtype*
+1. *actor*
+2. *associatedtype*
 
 ## b
 1. *break*
 
 ## c
-1. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
-2. *continue*
-3. *convenience* init()
+1. *case*
+2. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+3. *continue*
+4. *convenience* init()
 
 ## d
 1. defer
 2. *deinit* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)</sub>
 3. *do-catch*
+
+## e
+1. *enum*
 
 ## f
 1. *func*
@@ -103,7 +108,8 @@
 
 ## i
 1. *import* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID354)</sub>
-2. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
+2. *indirect*
+3. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
 
 # l
 1. *let* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#355)</sub>
@@ -120,6 +126,7 @@
 ## s
 1. *self* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
 2. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+3. *struct*
 
 ## t
 1. *throw*
