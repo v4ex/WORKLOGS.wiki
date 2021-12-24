@@ -21,55 +21,60 @@
 
 
 ## C
-1. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
-2. Closure <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)</sub>
-3. *convenience* init()
+1. Closure <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)</sub>
 
 
 ## D
-1. *deinit* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)</sub>
-2. Dictionary <sub>[1](https://developer.apple.com/documentation/swift/dictionary)</sub>
-
+1. Dictionary <sub>[1](https://developer.apple.com/documentation/swift/dictionary)</sub>
 
 ## F
-1. *func*
-2. Function <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Functions.html)</sub>
-
+1. Function <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Functions.html)</sub>
 
 ## I
-1. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
-2. Initialization
-3. Initializer
+1. Initialization
+2. Initializer
   - Convenience **Initializer** <sub>[1](https://stackoverflow.com/a/36612507)</sub>
   - Designated **Initializer** <sub>[1](https://stackoverflow.com/a/36612507)</sub>
-4. Instance Method
-
+3. Instance Method
 
 ## M
 1. Memory Leak <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#ID51)</sub>
 2. Method <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html)</sub>
-3. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
-
 
 # O
 1. Optional <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID330)</sub>
   - Implicitly Unwrapped **Optional** <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID334)</sub>
 
-
 ## P
 1. Protocol <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
-2. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
 
+## c
+1. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+2. *convenience* init()
 
-## S
+## d
+1. *deinit* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)</sub>
+
+## f
+1. *func*
+
+## i
+1. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
+
+## m
+1. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
+
+## p
+1. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
+
+## s
 1. *self* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
 2. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
 
-
-## U
+## u
 1. *unowned* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#ID54)</sub>
 2. *unowned(unsafe)*
 
-
-## W
+## w
 1. *weak* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html$ID53)</sub>
+
