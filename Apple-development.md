@@ -114,3 +114,5 @@ Enhance the Finder's user interface by adding badges, shortcut menu items, and t
 ## 2. **Force Feedback** <sub>[1](https://developer.apple.com/documentation/forcefeedback)</sub>
 Control force feedback devices attached to the system. Develop plug-ins that enable communication with force feedback hardware.
 
+## 3. **FWAUserLib** <sub>[1](https://developer.apple.com/documentation/fwauserlib)</sub>
+Interface with FireWire audio devices to manage connections, audio engines, and audio and MIDI streams.
