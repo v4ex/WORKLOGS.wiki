@@ -11,7 +11,7 @@
 1. *!* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID334)</sub>
 
 ## ?
-1. *?* <sub>[1]()</sub>
+1. *?* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID330)</sub>
 
 ## A
 1. Automatic Reference Counting <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html) [2](https://stackoverflow.com/questions/24018327/what-does-an-exclamation-mark-mean-in-the-swift-language)</sub>
@@ -46,7 +46,7 @@
 
 
 # O
-1. Optional
+1. Optional <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID330)</sub>
 
 
 ## P
