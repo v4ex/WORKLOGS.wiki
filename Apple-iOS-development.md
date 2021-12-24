@@ -241,3 +241,6 @@ An extension other apps user to access files and folders managed by your app and
 
 ## 3. **File Provider UI** <sub>[1](https://developer.apple.com/documentation/fileproviderui)</sub>
 Add actions to the document browser's context menu.
+
+## 4. **Finder Sync** <sub>[1](https://developer.apple.com/documentation/findersync)</sub>
+Enhance the Finder's user interface by adding badges, shortcut menu items, and toolbar buttons.
