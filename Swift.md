@@ -44,6 +44,10 @@
 3. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
 
 
+# O
+1. Optional
+
+
 ## P
 1. Protocol <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
 2. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
