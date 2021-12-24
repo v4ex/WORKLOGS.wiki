@@ -7,6 +7,10 @@
 
 # Glossary
 
+## A
+1. Automatic Reference Counting <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html)</sub>
+
+
 ## C
 1. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
 2. Closure <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)</sub>
