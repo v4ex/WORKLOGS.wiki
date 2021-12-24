@@ -8,12 +8,13 @@
 # Glossary
 
 ## C
-1. class <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+1. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
 2. Closure <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)</sub>
 
 
 ## F
-1. Function <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Functions.html)</sub>
+1. *func*
+2. Function <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Functions.html)</sub>
 
 
 ## I
@@ -22,13 +23,14 @@
 
 ## M
 1. Method <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html)</sub>
-2. mutating <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
+2. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
 
 
 ## P
 1. Protocol <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
+2. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
 
 
 ## S
-1. self <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
-2. static <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+1. *self* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
+2. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
