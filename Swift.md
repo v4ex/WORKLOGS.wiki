@@ -7,6 +7,12 @@
 
 # Glossary
 
+## !
+1. *!* <sub>[1]()</sub>
+
+## ?
+1. *?* <sub>[1]()</sub>
+
 ## A
 1. Automatic Reference Counting <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html) [2](https://stackoverflow.com/questions/24018327/what-does-an-exclamation-mark-mean-in-the-swift-language)</sub>
 
@@ -46,3 +52,7 @@
 ## S
 1. *self* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
 2. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+
+
+## W
+1. *weak* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html$ID53)</sub>
