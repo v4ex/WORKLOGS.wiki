@@ -20,6 +20,7 @@
 ## C
 1. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
 2. Closure <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)</sub>
+3. *convenience* init()
 
 
 ## D
@@ -32,11 +33,12 @@
 
 
 ## I
-1. *init* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
+1. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
 2. Initialization
 3. Initializer
-4. 
-5. Instance Method
+  - Convenience **Initializer** <sub>[1](https://stackoverflow.com/a/36612507)</sub>
+  - Designated **Initializer** <sub>[1](https://stackoverflow.com/a/36612507)</sub>
+4. Instance Method
 
 
 ## M
