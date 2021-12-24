@@ -24,14 +24,27 @@
 7. *@escaping* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID601) [2](https://docs.swift.org/swift-book/LanguageGuide/Closures.html#ID546)</sub>
 8. *@frozen* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID620)</sub>
 9. *@GKInspectable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID586)</sub>
-10. *@inlinable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID587)</sub>
-11. *@main* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID626)</sub>
-12. *@nonobjc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID588)</sub>
-13. *@NSApplicationMain* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID589)</sub>
-14. *@NSCopying* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID590)</sub>
-15. *@NSManaged* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID591)</sub>
-16. *@objc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID592)</sub>
-17. *@objcMembers* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID593)</sub>
+10. *@IBAction*
+11. *@IBSegueAction*
+12. *@IBOutlet*
+13. *@IBDesignable*
+14. *@IBInspectable*
+15. *@inlinable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID587)</sub>
+16. *@main* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID626)</sub>
+17. *@nonobjc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID588)</sub>
+18. *@NSApplicationMain* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID589)</sub>
+19. *@NSCopying* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID590)</sub>
+20. *@NSManaged* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID591)</sub>
+21. *@objc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID592)</sub>
+22. *@objcMembers* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID593)</sub>
+23. *@propertyWrapper*
+24. *@resultBuilder*
+25. *@requires_stored_property_inits*
+26. *@testable*
+27. *@UIApplicationMain*
+28. *@usableFromInline*
+29. *@warn_unqualified_access*
+
 
 ## A
 1. Array <sub>[1](https://developer.apple.com/documentation/swift/array)</sub>
