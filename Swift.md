@@ -12,6 +12,10 @@
 2. Closure <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)</sub>
 
 
+## D
+1. *deinit* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)</sub>
+
+
 ## F
 1. *func*
 2. Function <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Functions.html)</sub>
