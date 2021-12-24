@@ -98,3 +98,7 @@ Develop device drivers that run in user space.
 
 ## 1. **Endpoint Security** <sub>[1](https://developer.apple.com/documentation/endpointsecurity)</sub>
 Develop system extensions that enhance user security.
+
+## 2. **Exception Handling** <sub>[1](https://developer.apple.com/documentation/exceptionhandling)</sub>
+Monitor and debug exceptional conditions in code.
+
