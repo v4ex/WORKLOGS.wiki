@@ -116,3 +116,11 @@ Control force feedback devices attached to the system. Develop plug-ins that ena
 
 ## 3. **FWAUserLib** <sub>[1](https://developer.apple.com/documentation/fwauserlib)</sub>
 Interface with FireWire audio devices to manage connections, audio engines, and audio and MIDI streams.
+
+
+# G
+
+## 1. **Game Controller** <sub>[1](https://developer.apple.com/documentation/gamecontroller)</sub>
+Support hardware game controllers in your game.
+
+
