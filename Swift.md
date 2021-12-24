@@ -8,7 +8,7 @@
 # Glossary
 
 ## !
-1. *!* <sub>[1]()</sub>
+1. *!* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID334)</sub>
 
 ## ?
 1. *?* <sub>[1]()</sub>
@@ -35,7 +35,8 @@
 1. *init* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
 2. Initialization
 3. Initializer
-4. Instance Method
+4. Implicitly Unwrapped Optional <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID334)</sub>
+5. Instance Method
 
 
 ## M
