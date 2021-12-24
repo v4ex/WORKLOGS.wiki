@@ -16,7 +16,8 @@
 
 ## A
 1. Array <sub>[1](https://developer.apple.com/documentation/swift/array)</sub>
-2. Automatic Reference Counting <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html) [2](https://stackoverflow.com/questions/24018327/what-does-an-exclamation-mark-mean-in-the-swift-language)</sub>
+2. Attribute <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html)</sub>
+3. Automatic Reference Counting <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html) [2](https://stackoverflow.com/questions/24018327/what-does-an-exclamation-mark-mean-in-the-swift-language)</sub>
 
 
 ## C
