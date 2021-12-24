@@ -104,3 +104,9 @@ Monitor and debug exceptional conditions in code.
 
 ## 3. **Execution Policy** <sub>[1](https://developer.apple.com/documentation/executionpolicy)</sub>
 Provide functionality so developer tools can manage execution policy exceptions.
+
+
+# F
+
+## 1. **Finder Sync** <sub>[1](https://developer.apple.com/documentation/findersync)</sub>
+Enhance the Finder's user interface by adding badges, shortcut menu items, and toolbar buttons.
