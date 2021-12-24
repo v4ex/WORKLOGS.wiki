@@ -79,6 +79,9 @@
 ## P
 1. Protocol <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
 
+## a
+1. *associatedtype*
+
 ## b
 1. *break*
 
