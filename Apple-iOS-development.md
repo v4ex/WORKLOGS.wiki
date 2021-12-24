@@ -238,3 +238,6 @@ Authorize your app to provide parental controls on a child's device.
 
 ## 2. **File Provider** <sub>[1](https://developer.apple.com/documentation/fileprovider)</sub>
 An extension other apps user to access files and folders managed by your app and synced with a remote storage.
+
+## 3. **File Provider UI** <sub>[1](https://developer.apple.com/documentation/fileproviderui)</sub>
+Add actions to the document browser's context menu.
