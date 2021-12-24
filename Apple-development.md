@@ -110,3 +110,7 @@ Provide functionality so developer tools can manage execution policy exceptions.
 
 ## 1. **Finder Sync** <sub>[1](https://developer.apple.com/documentation/findersync)</sub>
 Enhance the Finder's user interface by adding badges, shortcut menu items, and toolbar buttons.
+
+## 2. **Force Feedback** <sub>[1](https://developer.apple.com/documentation/forcefeedback)</sub>
+Control force feedback devices attached to the system. Develop plug-ins that enable communication with force feedback hardware.
+
