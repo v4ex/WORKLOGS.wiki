@@ -79,15 +79,24 @@
 ## P
 1. Protocol <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
 
+## b
+1. *break*
+
 ## c
 1. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
-2. *convenience* init()
+2. *continue*
+3. *convenience* init()
 
 ## d
-1. *deinit* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)</sub>
+1. defer
+2. *deinit* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)</sub>
+3. *do-catch*
 
 ## f
 1. *func*
+
+## g
+1. *guard*
 
 ## i
 1. *import* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID354)</sub>
@@ -102,12 +111,16 @@
 ## p
 1. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
 
+## r
+1. *return*
+
 ## s
 1. *self* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
 2. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
 
 ## t
-1. *typealias*
+1. *throw*
+2. *typealias*
 
 ## u
 1. *unowned* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#ID54)</sub>
@@ -118,3 +131,4 @@
 
 ## w
 1. *weak* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html$ID53)</sub>
+2. *while*
