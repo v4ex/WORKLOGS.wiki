@@ -21,6 +21,7 @@
 
 ## M
 1. Method <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html)</sub>
+2. mutating <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
 
 
 ## P
