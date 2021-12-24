@@ -82,6 +82,7 @@
 ## a
 1. *actor*
 2. *associatedtype*
+3. *await*
 
 ## b
 1. *break*
@@ -118,7 +119,7 @@
 1. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
 
 ## p
-1. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
+1. *protocol* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html) [2](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID369)</sub>
 
 ## r
 1. *return*
