@@ -20,6 +20,9 @@
 3. *@dynamicCallable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID603)</sub>
 4. *@dynamicMemberLookup* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID585)</sub>
 5. *@frozen* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID620)</sub>
+6. *@GKInspectable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID586)</sub>
+7. *@inlinable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID587)</sub>
+8. *@main* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID626)</sub>
 
 
 ## A
