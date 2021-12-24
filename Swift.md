@@ -21,7 +21,7 @@
 4. *@discardableResult* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID584)</sub>
 5. *@dynamicCallable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID603)</sub>
 6. *@dynamicMemberLookup* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID585)</sub>
-7. *@escaping* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID601)</sub>
+7. *@escaping* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID601) [2](https://docs.swift.org/swift-book/LanguageGuide/Closures.html#ID546)</sub>
 8. *@frozen* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID620)</sub>
 9. *@GKInspectable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID586)</sub>
 10. *@inlinable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID587)</sub>
