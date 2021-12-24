@@ -215,3 +215,12 @@ Execute code concurrently on multicore hardware by submitting work to dispatch q
 ## 7. **dnssd** <sub>[1](https://developer.apple.com/documentation/dnssd)</sub>
 Discover, publish, and resolve network services on a local area or wide area network.
 
+
+# E
+
+## 1. **EventKit** <sub>[1](https://developer.apple.com/documentation/eventkit)</sub>
+Create, view, and edit calendar and reminder events.
+
+## 2. **EventKit UI** <sub>[1](https://developer.apple.com/documentation/eventkitui)</sub>
+Display an interface for viewing, selecting, and editing calendar events and reminders.
+
