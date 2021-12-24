@@ -23,6 +23,7 @@
 6. *@GKInspectable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID586)</sub>
 7. *@inlinable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID587)</sub>
 8. *@main* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID626)</sub>
+9. *@nonobjc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID588)</sub>
 
 
 ## A
@@ -34,7 +35,8 @@
 1. Closure <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)</sub>
 
 ## D
-1. Dictionary <sub>[1](https://developer.apple.com/documentation/swift/dictionary)</sub>
+1. Declaration <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html)</sub>
+2. Dictionary <sub>[1](https://developer.apple.com/documentation/swift/dictionary)</sub>
 
 ## F
 1. Function <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Functions.html)</sub>
