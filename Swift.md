@@ -24,7 +24,8 @@
 7. *@inlinable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID587)</sub>
 8. *@main* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID626)</sub>
 9. *@nonobjc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID588)</sub>
-
+10. *@NSApplicationMain* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID589)</sub>
+11. *@NSCopying* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID590)</sub>
 
 ## A
 1. Array <sub>[1](https://developer.apple.com/documentation/swift/array)</sub>
