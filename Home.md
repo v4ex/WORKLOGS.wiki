@@ -1,1 +1,1 @@
-I wish you a good Wiki every time.
+I wish we always win. Wiki GitHub
