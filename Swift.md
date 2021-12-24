@@ -33,8 +33,9 @@
 
 
 ## M
-1. Method <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html)</sub>
-2. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
+1. Memory Leak <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#ID51)</sub>
+2. Method <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html)</sub>
+3. *mutating* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID239)</sub>
 
 
 ## P
