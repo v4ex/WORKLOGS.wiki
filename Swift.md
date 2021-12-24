@@ -27,6 +27,7 @@
 
 ## D
 1. *deinit* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)</sub>
+2. Dictionary <sub>[1](https://developer.apple.com/documentation/swift/dictionary)</sub>
 
 
 ## F
