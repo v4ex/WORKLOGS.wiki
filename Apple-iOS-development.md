@@ -224,3 +224,8 @@ Create, view, and edit calendar and reminder events.
 ## 2. **EventKit UI** <sub>[1](https://developer.apple.com/documentation/eventkitui)</sub>
 Display an interface for viewing, selecting, and editing calendar events and reminders.
 
+## 3. **Exposure Notification** <sub>[1](https://developer.apple.com/documentation/exposurenotification)</sub>
+Implement a COVID-19 exposure notification system that protects user privacy.
+
+## 4. **External Accessory** <sub>[1]()</sub>
+Communicate with accessories that connect to a device with the Apple Lightning connector, or with Bluetooth wireless technology.
