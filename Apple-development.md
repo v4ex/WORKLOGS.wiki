@@ -102,3 +102,5 @@ Develop system extensions that enhance user security.
 ## 2. **Exception Handling** <sub>[1](https://developer.apple.com/documentation/exceptionhandling)</sub>
 Monitor and debug exceptional conditions in code.
 
+## 3. **Execution Policy** <sub>[1](https://developer.apple.com/documentation/executionpolicy)</sub>
+Provide functionality so developer tools can manage execution policy exceptions.
