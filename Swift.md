@@ -30,3 +30,4 @@
 
 ## S
 1. self <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
+2. static <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
