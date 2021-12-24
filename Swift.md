@@ -6,6 +6,10 @@
 * https://developer.apple.com/documentation/swift/choosing_between_structures_and_classes
 
 
+# M
+* Method <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html)</sub>
+
+
 # P
 * Protocol <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)</sub>
 
