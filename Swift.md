@@ -19,6 +19,8 @@
 1. *?* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID330)</sub>
 
 ## @
+### @B
+1. *@Binding*
 ### @E
 1. *@EnvironmentObject*
 ### @G
