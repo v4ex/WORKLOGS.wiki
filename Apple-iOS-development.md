@@ -269,6 +269,12 @@ Create app-specific activities your users can share and experience together.
 Conduct secure, authenticated network transactions.
 
 
+# H
+
+## 1. HeathKit <sub>[1](https://developer.apple.com/documentation/healthkit)</sub>
+Access and share health and fitness data while maintaining the user's privacy and control.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
