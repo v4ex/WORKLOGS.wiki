@@ -248,6 +248,27 @@ Add actions to the document browser's context menu.
 Access essential data types, collections, and operating-system services to define the base layer of functionality for your app.
 
 
+# G
+
+## 1. **Game Controller** <sub>[1](https://developer.apple.com/documentation/gamecontroller)</sub>
+Support hardware game controllers in your game.
+
+## 2. **GameKit** <sub>[1](https://developer.apple.com/documentation/gamekit)</sub>
+Enable players to interact with friends, compare leaderboard ranks, earn achievements, and participate in multiplayer games.
+
+## 3. **GameplayKit** <sub>[1](https://developer.apple.com/documentation/gameplaykit)</sub>
+Architect and organize your game logic. Incorporate common gameplay behaviors such as random number generation, artificial intelligence, parthfinding, and agent behavior.
+
+## 4. **GLKit** <sub>[1](https://developer.apple.com/documentation/glkit)</sub>
+Speed up OpenGL ES or OpenGL app development. Use math libraries, background texture loading, pre-created shader effects, and a standard view and view controller to implement your rendering loop.
+
+## 5. **GroupActivities** <sub>[1](https://developer.apple.com/documentation/GroupActivities)</sub>
+Create app-specific activities your users can share and experience together.
+
+## 6. **GSS** <sub>[1](https://developer.apple.com/documentation/gss)</sub>
+Conduct secure, authenticated network transactions.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
