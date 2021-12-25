@@ -274,6 +274,9 @@ Conduct secure, authenticated network transactions.
 ## 1. HeathKit <sub>[1](https://developer.apple.com/documentation/healthkit)</sub>
 Access and share health and fitness data while maintaining the user's privacy and control.
 
+## 2. HomeKit <sub>[1]()</sub>
+Configure, control, and communicate with home automation accessories.
+
 
 # S
 
