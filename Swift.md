@@ -123,11 +123,12 @@
 
 ## i
 1. *import* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Declarations.html#ID354)</sub>
-2. *indirect*
-3. *infix* operator
-4. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
-5. *init?()*
-6. *internal*
+2. *in*
+3. *indirect*
+4. *infix* operator
+5. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
+6. *init?()*
+7. *internal*
 
 # l
 1. *lazy*
