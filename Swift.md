@@ -94,20 +94,23 @@
 
 ## c
 1. *case*
-2. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
-3. *continue*
-4. *convenience* init()
+2. *catch*
+3. *class* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/ClassesAndStructures.html) [2](https://docs.swift.org/swift-book/LanguageGuide/Inheritance.html) [3](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+4. *continue*
+5. *convenience* init()
 
 ## d
 1. defer
 2. *deinit* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)</sub>
-3. *do-catch*
+3. *do*
+  - *do-catch*
 4. *dynamic*
 
 ## e
-1. *enum*
-2. *extension*
-3. *extension-where*
+1. *else*
+2. *enum*
+3. *extension*
+4. *extension-where*
 
 ## f
 1. *final*
@@ -158,7 +161,8 @@
 
 ## t
 1. *throw*
-2. *typealias*
+2. *try*
+3. *typealias*
 
 ## u
 1. *unowned* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#ID54)</sub>
