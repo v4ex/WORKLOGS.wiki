@@ -121,3 +121,9 @@ Interface with FireWire audio devices to manage connections, audio engines, and 
 # G
 
 
+# H
+
+## 1. HIDDriverKit <sub>[1](https://developer.apple.com/documentation/hiddriverkit)</sub>
+Develop drivers for human-interface devices, such as keyboards, pointing devices, and digitizers like pens and touch pads.
+
+
