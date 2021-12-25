@@ -1,5 +1,7 @@
 * https://github.com/v4ex/WORKLOGS/wiki/Apple-development
 * https://github.com/dkhamsing/open-source-ios-apps
+* https://developer.apple.com/xcode/swiftui/
+* https://developer.apple.com/sf-symbols/
 
 # A
 ## 1. **Accelerate** <sub>[1](https://developer.apple.com/documentation/accelerate)</sub>
