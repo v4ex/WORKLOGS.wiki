@@ -277,7 +277,8 @@ Access and share health and fitness data while maintaining the user's privacy an
 ## 2. HomeKit <sub>[1](https://developer.apple.com/documentation/homekit)</sub>
 Configure, control, and communicate with home automation accessories.
 
-
+## 3. Human Interface Guidelines <sub>[1](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/)</sub>
+Get in-depth information and UI resources for designing great apps that integrate seamlessly with Apple platforms.
 
 # S
 
