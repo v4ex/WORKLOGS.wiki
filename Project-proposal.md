@@ -18,3 +18,7 @@
 * Quantity
 * Unit Price
 * Cost
+
+
+# Resources
+* https://www.bpcc.edu/institutional-advancement-grants/how-to-write-goals-and-objectives-for-grant-proposals
