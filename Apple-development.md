@@ -128,3 +128,7 @@ Develop drivers for human-interface devices, such as keyboards, pointing devices
 
 ## 2. HTTP Live Streaming <sub>[1](https://developer.apple.com/documentation/http_live_streaming)</sub>
 Send audio and video to iOS, tvOS, and macOS devices.
+
+## 3. Hypervisor <sub>[1](https://developer.apple.com/documentation/hypervisor)</sub>
+Build virtualization solutions on top of a lightweight hypervisor, without third-party kernel extensions.
+
