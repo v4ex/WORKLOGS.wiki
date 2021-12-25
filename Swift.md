@@ -19,37 +19,38 @@
 1. *?* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID330)</sub>
 
 ## @
-1. *@GKInspectable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID586)</sub>
-2. *@IBAction*
-3. *@IBSegueAction*
-4. *@IBOutlet*
-5. *@IBDesignable*
-6. *@IBInspectable*
-7. *@NSApplicationMain* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID589)</sub>
-8. *@NSCopying* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID590)</sub>
-9. *@NSManaged* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID591)</sub>
-10. *@Published*
-11. *@State*
-12. *@UIApplicationMain*
-13. *@autoclosure* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID599) [2](https://docs.swift.org/swift-book/LanguageGuide/Closures.html#ID543)</sub>
-14. *@available* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID583)</sub>
-15. *@convention* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID600)</sub>
-16. *@discardableResult* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID584)</sub>
-17. *@dynamicCallable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID603)</sub>
-18. *@dynamicMemberLookup* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID585)</sub>
-19. *@escaping* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID601) [2](https://docs.swift.org/swift-book/LanguageGuide/Closures.html#ID546)</sub>
-20. *@frozen* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID620)</sub>
-21. *@inlinable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID587)</sub>
-22. *@main* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID626)</sub>
-23. *@nonobjc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID588)</sub>
-24. *@objc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID592)</sub>
-25. *@objcMembers* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID593)</sub>
-26. *@propertyWrapper*
-27. *@resultBuilder*
-28. *@requires_stored_property_inits*
-29. *@testable*
-30. *@usableFromInline*
-31. *@warn_unqualified_access*
+1. *@EnvironmentObject*
+2. *@GKInspectable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID586)</sub>
+3. *@IBAction*
+4. *@IBSegueAction*
+5. *@IBOutlet*
+6. *@IBDesignable*
+7. *@IBInspectable*
+8. *@NSApplicationMain* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID589)</sub>
+9. *@NSCopying* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID590)</sub>
+10. *@NSManaged* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID591)</sub>
+11. *@Published*
+12. *@State*
+13. *@UIApplicationMain*
+14. *@autoclosure* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID599) [2](https://docs.swift.org/swift-book/LanguageGuide/Closures.html#ID543)</sub>
+15. *@available* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID583)</sub>
+16. *@convention* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID600)</sub>
+17. *@discardableResult* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID584)</sub>
+18. *@dynamicCallable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID603)</sub>
+19. *@dynamicMemberLookup* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID585)</sub>
+20. *@escaping* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID601) [2](https://docs.swift.org/swift-book/LanguageGuide/Closures.html#ID546)</sub>
+21. *@frozen* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID620)</sub>
+22. *@inlinable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID587)</sub>
+23. *@main* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID626)</sub>
+24. *@nonobjc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID588)</sub>
+25. *@objc* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID592)</sub>
+26. *@objcMembers* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID593)</sub>
+27. *@propertyWrapper*
+28. *@resultBuilder*
+29. *@requires_stored_property_inits*
+30. *@testable*
+31. *@usableFromInline*
+32. *@warn_unqualified_access*
 
 
 ## A
