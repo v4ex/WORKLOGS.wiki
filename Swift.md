@@ -11,6 +11,10 @@
 ## !
 1. *!* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID334)</sub>
 
+## #
+1. *#if*
+2. *#endif*
+
 ## ?
 1. *?* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#ID330)</sub>
 
