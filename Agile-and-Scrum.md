@@ -126,10 +126,13 @@ An agile coach helps organizations, teams, and individuals adopt agile practices
 - https://en.wikipedia.org/wiki/Product_manager
 - https://www.productplan.com/glossary/digital-product-manager/
 - https://www.paymoapp.com/blog/product-manager-vs-project-manager/
+- https://www.productboard.com/blog/product-owner-vs-product-manager/
 
 A product manager is a professional role that is responsible for the development of products for an organization, known as the practice of product management. Product managers own the business strategy behind a product (both physical and digital products), specify its functional requirements, and generally manage the launch of features.
 
 The product manager sets the vision for the product that needs to be built, gathers requirements, and prioritizes them, while the project manager acts upon this vision and makes sure that it is executed on time and on budget. Complementary roles indeed, but distinct at the same time.
+
+The product manager discovers what users need, prioritizes what to build next, and rallies the team around a **product roadmap**. 
 
 ## 4.2. Product Owner (in Scrum team)
 - https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner
@@ -138,6 +141,8 @@ The product manager sets the vision for the product that needs to be built, gath
 A product owner is a role on a Scrum team that is responsible for the project's outcome. The product owner seeks to maximize a product's value by managing and optimizing the product backlog.
 
 The product owner, representing the product's stakeholders and the voice of the customer (or may represent the desires of a committee), is responsible for delivering good business results.
+
+The product owner is responsible for maximizing the value of the product by creating and managing the **product backlog**. This person creates user stories for the development team and communicates the voice of the customer in the Scrum process.
 
 In fact, the Product Owner is the only person who can change the order of items in the product backlog.
 
