@@ -45,7 +45,9 @@ A DevOps engineer introduces processes, tools, and methodologies to balance need
 ### 1.5. QA Engineer
 https://www.indeed.com/career-advice/finding-a-job/how-to-become-qa-engineer
 
-A QA engineer oversees the testing and quality management of software prior to the release of the product or application. To find and identify bugs and possible problems with new software, they plan and perform testing at different stages of the development process. They work closely with the software development team with testing and documentation of the application to confirm it is working properly before releasing it to the public. The QA engineer must also ensure the software meets or exceeds both company and regulatory standards.
+A QA engineer oversees the testing and quality management of software prior to the release of the product or application. To find and identify bugs and possible problems with new software, they plan and perform testing at different stages of the development process.
+
+They work closely with the software development team with testing and documentation of the application to confirm it is working properly before releasing it to the public. The QA engineer must also ensure the software meets or exceeds both company and regulatory standards.
 
 
 ## 2. Designers
