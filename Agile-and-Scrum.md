@@ -137,6 +137,7 @@ The product manager discovers what users need, prioritizes what to build next, a
 ## 4.2. Product Owner (in Scrum team)
 - https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner
 - https://searchsoftwarequality.techtarget.com/definition/product-owner
+- https://www.productboard.com/blog/product-owner-vs-product-manager/
 
 A product owner is a role on a Scrum team that is responsible for the project's outcome. The product owner seeks to maximize a product's value by managing and optimizing the product backlog.
 
