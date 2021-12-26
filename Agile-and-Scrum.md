@@ -90,7 +90,8 @@ A project manager is the person responsible for accomplishing the project object
 * defining and communicating project objectives that are clear, useful and attainable
 * procuring the project requirements like workforce, required information, various agreements and material or technology needed to accomplish project objectives
 * managing the constraints of the project management triangle, which are cost, time, scope and quality
-> client satisfaction
+* client satisfaction
+
 
 # Hire
 1. https://angel.co/
