@@ -16,12 +16,14 @@ https://www.quora.com/What-is-the-difference-between-dba-and-data-science
 4. Product Managers `Digital Product Managers, Product Owners, and Business Analysts`
 5. Finance Experts `Financial Modelers, Fundraising Advisors, M&A and FP&A Experts`
 
-## 1.1. Software Developer
+## 1. Developers
+
+### 1.1. Software Developer
 https://www.toptal.com/ios/job-description
 
 An iOS developer is responsible for developing applications for mobile devices powered by Apple's iOS operating system.
 
-## 1.2. Database Administrator
+### 1.2. Database Administrator
 https://qr.ae/pGzeSI
 
 DBA means Database Administration which have the following roles.
@@ -30,22 +32,32 @@ DBA means Database Administration which have the following roles.
 * Write Database procedures
 and so on.
 
-
-## 1.3. Data Scientist
+### 1.3. Data Scientist
 https://www.mastersindatascience.org/careers/data-scientist/
 
 Data scientists are analytical experts who utilize their skills in both technology and social science to find trends and manage data. They use industry knowledge, contextual understanding, skepticism of existing assumptions – to uncover solutions to business challenges.
 
-## 1.4. DevOps Engineer
+### 1.4. DevOps Engineer
 https://www.redhat.com/en/topics/devops/devops-engineer
 
 A DevOps engineer introduces processes, tools, and methodologies to balance needs throughout the software development life cycle, from coding and deployment, to maintenance and updates.
 
-## 1.5. QA Engineer
+### 1.5. QA Engineer
 https://www.indeed.com/career-advice/finding-a-job/how-to-become-qa-engineer
 
 A QA engineer oversees the testing and quality management of software prior to the release of the product or application. To find and identify bugs and possible problems with new software, they plan and perform testing at different stages of the development process. They work closely with the software development team with testing and documentation of the application to confirm it is working properly before releasing it to the public. The QA engineer must also ensure the software meets or exceeds both company and regulatory standards.
 
+
+## 2. Designers
+
+### 2.1. Web Designer
+https://www.interaction-design.org/literature/topics/web-design
+https://www.technojobs.co.uk/info/it-job-roles/what-is-a-web-designer.phtml
+
+A web designer works on the appearance, layout, and, in some cases, content of a website.
+A web designer is an IT professional who is responsible for designing the layout, visual appearance and the usability of a website.
+
+### 
 
 
 # Hire
