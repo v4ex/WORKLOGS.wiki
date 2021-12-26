@@ -166,6 +166,21 @@ While the product owner has subject matter knowledge, the business analyst has s
 
 Business analysts are responsible for gathering **technical specifications** so that the product can be developed. If product managers focus on the “why” of a solution, business analysts do the heavy lifting to work with engineering to determine the “how” of a solution from a functional user perspective.
 
+
+## 5. Finance Experts
+
+### 5.1. Financial Modeler
+- https://en.wikipedia.org/wiki/Financial_modeling
+- https://www.investopedia.com/terms/f/financialmodeling.asp
+- https://www.upwork.com/hire/financial-modelers/
+
+Financial modeling is the task of building an abstract representation (a model) of a real world financial situation. This is a mathematical model designed to represent (a simplified version of) the performance of a financial asset or portfolio of a business, project, or any other investment.
+
+Financial models are used to estimate the valuation of a business or to compare businesses to their peers in the industry. They also are used in strategic planning to test various scenarios, calculate the cost of new projects, decide on budgets, and allocate corporate resources.
+
+Financial modeling specialists can review business intelligence, economic data, and market trends to create financial forecasts and reports.
+
+
 # Hire
 1. https://angel.co/
 2. https://authenticjobs.com/
