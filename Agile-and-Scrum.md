@@ -68,6 +68,17 @@ https://www.springboard.com/library/ui-ux-design/job-description/
 
 A UI/UX designer's job is to create user-friendly interfaces that enable users to understand how to use complex technical products.
 
+## 2.4. Brand Designer
+https://www.indeed.com/career-advice/finding-a-job/how-to-become-brand-designer
+
+A brand designer is a creative professional who develops a company's public image and messaging.
+
+## 2.5. Visual Designer
+https://www.roberthalf.com/blog/salaries-and-skills/hot-job-visual-designer
+
+A visual designer designs for a variety of platforms, which may include Internet and intranet sites, games, movies, kiosks and wearables. In short, they create the concepts, artwork and layouts for digital projects based on creative briefs and client meetings.
+
+
 # Hire
 1. https://angel.co/
 2. https://authenticjobs.com/
