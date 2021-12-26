@@ -63,6 +63,11 @@ https://www.ziprecruiter.com/Career/Mobile-Designer/What-Is-How-to-Become
 As a mobile designer, you develop apps for use on mobile devices such as a tablet or cellular phone.
 
 
+## 2.3. UI/UX Designer
+https://www.springboard.com/library/ui-ux-design/job-description/
+
+A UI/UX designer's job is to create user-friendly interfaces that enable users to understand how to use complex technical products.
+
 # Hire
 1. https://angel.co/
 2. https://authenticjobs.com/
