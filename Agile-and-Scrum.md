@@ -101,7 +101,11 @@ An IT project manager is a professional charged with overseeing the process of p
 - https://www.atlassian.com/agile/scrum/scrum-master
 - https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster
 
-The scrum master helps the team enhance and streamline the processes by which they achieve their goals. A Scrum Master is the Scrum Team member tasked with fostering an effective and productive working environment and guiding others to understand Scrum values, principles and practices. Scrum Masters tend to be people-oriented, have a high level of emotional intelligence, and find joy in helping team members to grow. They do so as a team member, or collaborator, ideally not as someone in control. The best scrum teams are self-organizing, and therefore don't react well to top-down management.
+The scrum master helps the team enhance and streamline the processes by which they achieve their goals. A Scrum Master is the Scrum Team member tasked with fostering an effective and productive working environment and guiding others to understand Scrum values, principles and practices.
+
+Scrum Masters tend to be people-oriented, have a high level of emotional intelligence, and find joy in helping team members to grow.
+
+They do so as a team member, or collaborator, ideally not as someone in control. The best scrum teams are self-organizing, and therefore don't react well to top-down management.
 
 
 ## 3.4. Agile Coach
