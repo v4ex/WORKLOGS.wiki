@@ -1,6 +1,7 @@
 * https://www.visual-paradigm.com/scrum/what-is-agile-and-scrum/
 > Agile is the mindset and Scrum is the framework that prescribe a process for implementing the agile philosophy.
 * https://mobile-jon.com/2021/04/05/applying-the-agile-methodology-to-the-modern-workplace/
+* https://en.wikipedia.org/wiki/Scrum_(software_development)
 
 ![image](https://user-images.githubusercontent.com/77441151/147400838-13dc3adb-32be-402a-9bec-6d30b97215f5.png)
 
@@ -13,7 +14,7 @@
 1. Developers `Software Developers, Database Administrators, Data Scientists, DevOps, and QA`
 2. Designers `Web, Mobile, UI/UX, Branding, and Visual Designers`
 3. Project Managers `Project Managers, Digital Project Managers, IT Project Managers, Scrum Masters, and Agile Coaches`
-4. Product Managers `Digital Product Managers, Product Owners, and Business Analysts`
+4. Product Managers `Product Managers, Digital Product Managers, Product Owners, and Business Analysts`
 5. Finance Experts `Financial Modelers, Fundraising Advisors, M&A and FP&A Experts`
 
 ## 1. Developers
@@ -117,6 +118,37 @@ They do so as a team member, or collaborator, ideally not as someone in control.
 An Agile coach is a person who is responsible for creating and improving Agile processes within a team or a company.
 
 An agile coach helps organizations, teams, and individuals adopt agile practices and methods while embedding agile values and mindsets. The goal of an agile coach is to foster more effective, transparent, and cohesive teams, and to enable better outcomes, solutions, and products/services for customers.
+
+
+# 4. Product Managers
+
+## 4.1. Product Manager, Digital Product Manager
+- https://en.wikipedia.org/wiki/Product_manager
+- https://www.productplan.com/glossary/digital-product-manager/
+- https://www.paymoapp.com/blog/product-manager-vs-project-manager/
+
+A product manager is a professional role that is responsible for the development of products for an organization, known as the practice of product management. Product managers own the business strategy behind a product (both physical and digital products), specify its functional requirements, and generally manage the launch of features.
+
+The product manager sets the vision for the product that needs to be built, gathers requirements, and prioritizes them, while the project manager acts upon this vision and makes sure that it is executed on time and on budget. Complementary roles indeed, but distinct at the same time.
+
+## 4.2. Product Owner
+- https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner
+- https://searchsoftwarequality.techtarget.com/definition/product-owner
+
+A product owner is a role on a Scrum team that is responsible for the project's outcome. The product owner seeks to maximize a product's value by managing and optimizing the product backlog.
+
+The product owner, representing the product's stakeholders and the voice of the customer (or may represent the desires of a committee), is responsible for delivering good business results.
+
+In fact, the Product Owner is the only person who can change the order of items in the product backlog.
+
+As the face of the team to the stakeholders, the following are some of the communication tasks of the product owner to the stakeholders:
+* Define and announce releases.
+* Communicate delivery and product status.
+* Share progress during governance meetings.
+* Share significant RIDAs (risks, impediments, dependencies, and assumptions) with stakeholders.
+* Negotiate priorities, scope, funding, and schedule.
+* Ensure that the product backlog is visible, transparent and clear.
+
 
 # Hire
 1. https://angel.co/
