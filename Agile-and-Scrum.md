@@ -16,14 +16,17 @@ https://www.toptal.com/
 
 ## 1.1. Software Developer
 https://www.toptal.com/ios/job-description
+
 An iOS developer is responsible for developing applications for mobile devices powered by Apple's iOS operating system.
 
 ## 1.2. Data Scientist
 https://www.mastersindatascience.org/careers/data-scientist/
+
 Data scientists are analytical experts who utilize their skills in both technology and social science to find trends and manage data. They use industry knowledge, contextual understanding, skepticism of existing assumptions – to uncover solutions to business challenges.
 
 ## 1.3. DevOps Engineer
 https://www.redhat.com/en/topics/devops/devops-engineer
+
 A DevOps engineer introduces processes, tools, and methodologies to balance needs throughout the software development life cycle, from coding and deployment, to maintenance and updates.
 
 # Hire
