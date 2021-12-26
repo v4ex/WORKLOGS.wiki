@@ -57,7 +57,10 @@ A QA engineer oversees the testing and quality management of software prior to t
 A web designer works on the appearance, layout, and, in some cases, content of a website.
 A web designer is an IT professional who is responsible for designing the layout, visual appearance and the usability of a website.
 
-### 
+### 2.2. Mobile Designer
+https://www.ziprecruiter.com/Career/Mobile-Designer/What-Is-How-to-Become
+
+As a mobile designer, you develop apps for use on mobile devices such as a tablet or cellular phone.
 
 
 # Hire
