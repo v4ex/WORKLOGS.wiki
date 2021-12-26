@@ -6,6 +6,7 @@
   - https://developer.apple.com/design/resources/
   - https://developer.apple.com/sf-symbols/
   - https://www.sketch.com/
+  - https://developer.apple.com/fonts/
 
 
 # A
