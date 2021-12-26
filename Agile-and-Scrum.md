@@ -66,25 +66,25 @@ https://www.ziprecruiter.com/Career/Mobile-Designer/What-Is-How-to-Become
 As a mobile designer, you develop apps for use on mobile devices such as a tablet or cellular phone.
 
 
-## 2.3. UI/UX Designer
+### 2.3. UI/UX Designer
 https://www.springboard.com/library/ui-ux-design/job-description/
 
 A UI/UX designer's job is to create user-friendly interfaces that enable users to understand how to use complex technical products.
 
-## 2.4. Brand Designer
+### 2.4. Brand Designer
 https://www.indeed.com/career-advice/finding-a-job/how-to-become-brand-designer
 
 A brand designer is a creative professional who develops a company's public image and messaging.
 
-## 2.5. Visual Designer
+### 2.5. Visual Designer
 https://www.roberthalf.com/blog/salaries-and-skills/hot-job-visual-designer
 
 A visual designer designs for a variety of platforms, which may include Internet and intranet sites, games, movies, kiosks and wearables. In short, they create the concepts, artwork and layouts for digital projects based on creative briefs and client meetings.
 
 
-# 3. Project Managers
+## 3. Project Managers
 
-## 3.1. Project Manager, Digital Project Manager
+### 3.1. Project Manager, Digital Project Manager
 - https://pm.stackexchange.com/questions/64/whats-the-difference-between-a-project-manager-and-an-it-manager
 - https://en.wikipedia.org/wiki/Project_manager
 - https://en.wikipedia.org/wiki/Project_management
@@ -95,12 +95,12 @@ A project manager is the person responsible for accomplishing the project object
 * managing the constraints of the project management triangle, which are cost, time, scope and quality
 * client satisfaction
 
-## 3.2. IT Project Manager
+### 3.2. IT Project Manager
 https://searchcio.techtarget.com/definition/IT-project-manager
 
 An IT project manager is a professional charged with overseeing the process of planning, executing and delegating responsibilities around an organization's information technology (IT) pursuits and goals.
 
-## 3.3. Scrum Master
+### 3.3. Scrum Master
 - https://www.atlassian.com/agile/scrum/scrum-master
 - https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster
 
@@ -111,7 +111,7 @@ Scrum Masters tend to be people-oriented, have a high level of emotional intelli
 They do so as a team member, or collaborator, ideally not as someone in control. The best scrum teams are self-organizing, and therefore don't react well to top-down management.
 
 
-## 3.4. Agile Coach
+### 3.4. Agile Coach
 - https://www.toptal.com/project-managers/agile/what-is-an-agile-coach
 - https://www.scrumalliance.org/agile-coaching
 
@@ -120,9 +120,9 @@ An Agile coach is a person who is responsible for creating and improving Agile p
 An agile coach helps organizations, teams, and individuals adopt agile practices and methods while embedding agile values and mindsets. The goal of an agile coach is to foster more effective, transparent, and cohesive teams, and to enable better outcomes, solutions, and products/services for customers.
 
 
-# 4. Product Managers
+## 4. Product Managers
 
-## 4.1. Product Manager, Digital Product Manager
+### 4.1. Product Manager, Digital Product Manager
 - https://en.wikipedia.org/wiki/Product_manager
 - https://www.productplan.com/glossary/digital-product-manager/
 - https://www.paymoapp.com/blog/product-manager-vs-project-manager/
@@ -135,7 +135,7 @@ The product manager sets the vision for the product that needs to be built, gath
 
 The product manager discovers what users need, prioritizes what to build next, and rallies the team around a **product roadmap**. 
 
-## 4.2. Product Owner (in Scrum team)
+### 4.2. Product Owner (in Scrum team)
 - https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner
 - https://searchsoftwarequality.techtarget.com/definition/product-owner
 - https://www.productboard.com/blog/product-owner-vs-product-manager/
@@ -156,7 +156,7 @@ As the face of the team to the stakeholders, the following are some of the commu
 * Negotiate priorities, scope, funding, and schedule.
 * Ensure that the product backlog is visible, transparent and clear.
 
-## 4.3. Business Analyst
+### 4.3. Business Analyst
 - https://medium.com/@melissaperri/product-manager-vs-product-owner-57ff829aa74d
 - https://www.syberry.com/blog/product-owner-vs-business-analyst
 - https://www.aha.io/blog/the-product-manager-vs-the-business-analyst
@@ -182,7 +182,7 @@ Financial models are used to estimate the valuation of a business or to compare 
 
 Financial modeling specialists can review business intelligence, economic data, and market trends to create financial forecasts and reports.
 
-## 5.2. Fundraising Advisor, Fundraising Manager
+### 5.2. Fundraising Advisor, Fundraising Manager
 - https://www.nonprofitpro.com/post/working-with-a-fundraising-consultant/
 - https://www.fundraisingcrossing.com/job-description/2379/Fundraising-Consultant-Jobs/
 
@@ -190,7 +190,7 @@ Fundraising consultants provide independent advice and support in developing and
 
 A fundraising consultant typically: trains and motivates people in all aspects of fundraising; creates fundraising plans and helps in implementing and evaluating those plans; researches prospective investors and writes proposals; manages mailing lists and investor information; conducts feasibility studies; studies and recommends structural changes in an organization to improve functioning and fundraising efficiency; and helps in hiring fundraising staff.
 
-## 5.3. Mergers and Acquisitions (M&A) Expert
+### 5.3. Mergers and Acquisitions (M&A) Expert
 - https://en.wikipedia.org/wiki/Mergers_and_acquisitions
 - https://www.investopedia.com/terms/m/mergersandacquisitions.asp
 - https://www.mergersandinquisitions.com/ma-investment-banking/
@@ -199,7 +199,7 @@ Mergers and acquisitions (M&A) is a general term that describes the consolidatio
 
 M&A professionals are often tasked with sourcing the transaction, analyzing and appraising the deal, and managing post-merger integration. Although not required, most M&A professionals hold advanced degrees, such as MBAs, and financial and/or accounting designations, such as CFA and CPA.
 
-## 5.4. Financial Planning and Analysis (FP&A) Expert
+### 5.4. Financial Planning and Analysis (FP&A) Expert
 - https://www.gartner.com/en/finance/glossary/financial-planning-and-analysis-fp-a-
 - https://corporatefinanceinstitute.com/resources/careers/jobs/financial-planning-and-analysis-fpa/
 
