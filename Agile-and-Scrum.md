@@ -158,11 +158,13 @@ As the face of the team to the stakeholders, the following are some of the commu
 ## 4.3. Business Analyst
 - https://medium.com/@melissaperri/product-manager-vs-product-owner-57ff829aa74d
 - https://www.syberry.com/blog/product-owner-vs-business-analyst
+- https://www.aha.io/blog/the-product-manager-vs-the-business-analyst
 
 A Business Analyst is tasked with gathering the requirements from Sales, Product Manager, and Product Owner, coming up with a solution, designing it, and then shipping the specification document to development to be built.
 
 While the product owner has subject matter knowledge, the business analyst has software requirements and design/solution experience. The business analyst can help ensure the right questions are asked, and the product owner can work with the project team to provide answers and make decisions.
 
+Business analysts are responsible for gathering technical specifications so that the product can be developed. If product managers focus on the “why” of a solution, business analysts do the heavy lifting to work with engineering to determine the “how” of a solution from a functional user perspective.
 
 # Hire
 1. https://angel.co/
