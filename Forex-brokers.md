@@ -1,2 +1,2 @@
 # R
-1. https://roboforex.com/ <sub>[Affiliate link](https://roboforex.com/?a=sdde)</sub>
+1. https://roboforex.com/ <sub>[Our affiliate link](https://roboforex.com/?a=sdde)</sub>
