@@ -152,7 +152,7 @@ As the face of the team to the stakeholders, the following are some of the commu
 ## 4.3. Business Analyst
 https://medium.com/@melissaperri/product-manager-vs-product-owner-57ff829aa74d
 
-A Business Analyst is tasked with gathering the requirements from sales, coming up with a solution, designing it, and then shipping the specification document to development to be built.
+A Business Analyst is tasked with gathering the requirements from Sales, Product Manager, and Product Owner, coming up with a solution, designing it, and then shipping the specification document to development to be built.
 
 # Hire
 1. https://angel.co/
