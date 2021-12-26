@@ -239,7 +239,8 @@ These individuals may deal with customers face to face, by phone, or through ele
 
 
 # 8. Marketing
-https://courses.lumenlearning.com/wmopen-introbusiness/chapter/the-role-of-customers-in-marketing/
+- https://courses.lumenlearning.com/wmopen-introbusiness/chapter/the-role-of-customers-in-marketing/
+- https://www.aha.io/roadmapping/guide/marketing/marketing-job-titles
 
 Marketing includes advertising, selling, and delivering products to consumers or other businesses. Some marketing is done by affiliates on behalf of a company. Professionals who work in a corporation's marketing and promotion departments seek to get the attention of key potential audiences through advertising.
 
