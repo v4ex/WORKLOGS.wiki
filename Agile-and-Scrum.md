@@ -131,7 +131,7 @@ A product manager is a professional role that is responsible for the development
 
 The product manager sets the vision for the product that needs to be built, gathers requirements, and prioritizes them, while the project manager acts upon this vision and makes sure that it is executed on time and on budget. Complementary roles indeed, but distinct at the same time.
 
-## 4.2. Product Owner
+## 4.2. Product Owner (in Scrum team)
 - https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner
 - https://searchsoftwarequality.techtarget.com/definition/product-owner
 
@@ -153,6 +153,7 @@ As the face of the team to the stakeholders, the following are some of the commu
 https://medium.com/@melissaperri/product-manager-vs-product-owner-57ff829aa74d
 
 A Business Analyst is tasked with gathering the requirements from Sales, Product Manager, and Product Owner, coming up with a solution, designing it, and then shipping the specification document to development to be built.
+
 
 # Hire
 1. https://angel.co/
