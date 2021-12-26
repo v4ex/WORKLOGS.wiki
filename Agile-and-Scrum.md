@@ -164,7 +164,7 @@ A Business Analyst is tasked with gathering the requirements from Sales, Product
 
 While the product owner has subject matter knowledge, the business analyst has software requirements and design/solution experience. The business analyst can help ensure the right questions are asked, and the product owner can work with the project team to provide answers and make decisions.
 
-Business analysts are responsible for gathering technical specifications so that the product can be developed. If product managers focus on the “why” of a solution, business analysts do the heavy lifting to work with engineering to determine the “how” of a solution from a functional user perspective.
+Business analysts are responsible for gathering **technical specifications** so that the product can be developed. If product managers focus on the “why” of a solution, business analysts do the heavy lifting to work with engineering to determine the “how” of a solution from a functional user perspective.
 
 # Hire
 1. https://angel.co/
