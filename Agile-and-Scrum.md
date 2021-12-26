@@ -28,8 +28,8 @@ https://www.visual-paradigm.com/scrum/what-is-agile-and-scrum/
 4. Product Managers `Product Managers, Digital Product Managers, Product Owners, and Business Analysts`
 5. Finance Experts `Financial Modelers, Fundraising Advisors, Fundraising Managers, M&A and FP&A Experts`
 6. Copywriters
-7. Customer Service
-8. Marketing
+7. Customer Service Representatives
+8. Marketing Officers
 9. Sales
 
 ## 1. Developers
@@ -230,7 +230,7 @@ Day-to-day, copywriters are tasked with writing clear and concise copy for ads, 
 Copywriters, or Marketing Writers, are responsible for producing engaging, clear text for different advertising channels such as websites, print ads and catalogs. Their duties include researching keywords, producing interesting written content and proofreading their work for accuracy and quality.
 
 
-# 7. Customer Service
+# 7. Customer Service Representatives
 https://business.linkedin.com/talent-solutions/resources/talent-engagement/job-descriptions/customer-service
 
 Customer service plays an important role in maintaining positive company experiences. As the main point of contact, customer service representatives act on behalf of your company, answering questions, providing product or service information, and handling any complaints or positive feedback.
@@ -238,7 +238,7 @@ Customer service plays an important role in maintaining positive company experie
 These individuals may deal with customers face to face, by phone, or through electronic communication, but in all cases they service as the voice of the company. As such, it’s important to be personable, professional, and helpful when working in this position.
 
 
-# 8. Marketing
+# 8. Marketing Officers
 - https://courses.lumenlearning.com/wmopen-introbusiness/chapter/the-role-of-customers-in-marketing/
 - https://www.aha.io/roadmapping/guide/marketing/marketing-job-titles
 
