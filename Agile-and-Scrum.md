@@ -20,12 +20,17 @@ https://www.visual-paradigm.com/scrum/what-is-agile-and-scrum/
 # Agile Scrum Team for Apple iOS Development
 - https://www.toptal.com/
 - https://www.quora.com/What-is-the-difference-between-dba-and-data-science
+- https://authenticjobs.com/
 
 1. Developers `Software Developers, Database Administrators, Data Scientists, DevOps, and QA`
 2. Designers `Web, Mobile, UI/UX, Branding, and Visual Designers`
 3. Project Managers `Project Managers, Digital Project Managers, IT Project Managers, Scrum Masters, and Agile Coaches`
 4. Product Managers `Product Managers, Digital Product Managers, Product Owners, and Business Analysts`
 5. Finance Experts `Financial Modelers, Fundraising Advisors, Fundraising Managers, M&A and FP&A Experts`
+6. Copywriters
+7. Customer Support
+8. Marketing
+9. Sales
 
 ## 1. Developers
 
@@ -217,21 +222,37 @@ Financial planning and analysis (FP&A) is a set of four activities that support 
 
 
 # Hire
+## A
 1. https://angel.co/
 2. https://authenticjobs.com/
-3. https://devteam.space/
-4. https://dice.com/
-5. https://fiverr.com/pro
-6. https://gun.io/
-7. https://jobs.google.com/
-8. https://hired.com/
-9. https://indeed.com/
-10. https://linkedin.com
-11. https://peopleperhour.com/
-12. https://stackoverflow.com/jobs
-13. https://techfetch.com/
-14. https://toptal.com/
-15. https://upwork.com/
-16. https://weworkremotely.com/
-17. https://x-team.com/
+## C
+1. https://copywriters.com/
+## D
+1. https://devteam.space/
+2. https://dice.com/
+## F
+1. https://fiverr.com/pro
+## G
+1. https://gun.io/
+## J
+1. https://jobs.google.com/
+## H
+1. https://hired.com/
+## I
+1. https://indeed.com/
+## J
+1. https://linkedin.com
+## P
+1. https://peopleperhour.com/
+## S
+1. https://stackoverflow.com/jobs
+## T
+1. https://techfetch.com/
+2. https://toptal.com/
+## U
+1. https://upwork.com/
+## W
+1. https://weworkremotely.com/
+## X
+1. https://x-team.com/
 
