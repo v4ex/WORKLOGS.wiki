@@ -25,10 +25,10 @@ An iOS developer is responsible for developing applications for mobile devices p
 https://qr.ae/pGzeSI
 
 DBA means Database Administration which have the following roles.
-
-Implement Database designs
-Create database objects
-Write Database procedures and so on.
+* Implement Database designs
+* Create database objects
+* Write Database procedures
+and so on.
 
 
 ## 1.3. Data Scientist
