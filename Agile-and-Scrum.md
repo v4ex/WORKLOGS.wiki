@@ -12,7 +12,7 @@
 
 1. Developers `Software Developers, Database Administrators, Data Scientists, DevOps, and QA`
 2. Designers `Web, Mobile, UI/UX, Branding, and Visual Designers`
-3. Project Managers `Digital Project Managers, IT Project Managers, Scrum Masters, and Agile Coaches`
+3. Project Managers `Project Managers, Digital Project Managers, IT Project Managers, Scrum Masters, and Agile Coaches`
 4. Product Managers `Digital Product Managers, Product Owners, and Business Analysts`
 5. Finance Experts `Financial Modelers, Fundraising Advisors, M&A and FP&A Experts`
 
@@ -78,6 +78,19 @@ https://www.roberthalf.com/blog/salaries-and-skills/hot-job-visual-designer
 
 A visual designer designs for a variety of platforms, which may include Internet and intranet sites, games, movies, kiosks and wearables. In short, they create the concepts, artwork and layouts for digital projects based on creative briefs and client meetings.
 
+
+# 3. Project Managers
+
+## 3.1. Project Manager
+- https://pm.stackexchange.com/questions/64/whats-the-difference-between-a-project-manager-and-an-it-manager
+- https://en.wikipedia.org/wiki/Project_manager
+- https://en.wikipedia.org/wiki/Project_management
+
+A project manager is the person responsible for accomplishing the project objectives. Key project management responsibilities include
+* defining and communicating project objectives that are clear, useful and attainable
+* procuring the project requirements like workforce, required information, various agreements and material or technology needed to accomplish project objectives
+* managing the constraints of the project management triangle, which are cost, time, scope and quality
+> client satisfaction
 
 # Hire
 1. https://angel.co/
