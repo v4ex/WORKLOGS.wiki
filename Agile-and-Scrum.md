@@ -146,6 +146,8 @@ An agile coach helps organizations, teams, and individuals adopt agile practices
 
 A product manager is a professional role that is responsible for the development of products for an organization, known as the practice of product management. Product managers own the business strategy behind a product (both physical and digital products), specify its functional requirements, and generally manage the launch of features.
 
+**Product vision.**
+
 The product manager sets the vision for the product that needs to be built, gathers requirements, and prioritizes them, while the project manager acts upon this vision and makes sure that it is executed on time and on budget. Complementary roles indeed, but distinct at the same time.
 
 The product manager discovers what users need, prioritizes what to build next, and rallies the team around a **product roadmap**. 
