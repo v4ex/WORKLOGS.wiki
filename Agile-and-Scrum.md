@@ -8,7 +8,7 @@ https://mobile-jon.com/2021/04/05/applying-the-agile-methodology-to-the-modern-w
 
 ![image](https://user-images.githubusercontent.com/77441151/147400838-13dc3adb-32be-402a-9bec-6d30b97215f5.png)
 
-# Scrum
+# Agile Scrum
 
 https://www.visual-paradigm.com/scrum/what-is-agile-and-scrum/
 
@@ -17,7 +17,7 @@ https://www.visual-paradigm.com/scrum/what-is-agile-and-scrum/
 * https://monday.com/blog/project-management/agile-planning/
 * https://en.wikipedia.org/wiki/Scrum_(software_development)
 
-# Agile Team for Apple iOS Development
+# Agile Scrum Team for Apple iOS Development
 - https://www.toptal.com/
 - https://www.quora.com/What-is-the-difference-between-dba-and-data-science
 
