@@ -81,7 +81,7 @@ A visual designer designs for a variety of platforms, which may include Internet
 
 # 3. Project Managers
 
-## 3.1. Project Manager
+## 3.1. Project Manager, Digital Project Manager
 - https://pm.stackexchange.com/questions/64/whats-the-difference-between-a-project-manager-and-an-it-manager
 - https://en.wikipedia.org/wiki/Project_manager
 - https://en.wikipedia.org/wiki/Project_management
@@ -91,6 +91,20 @@ A project manager is the person responsible for accomplishing the project object
 * procuring the project requirements like workforce, required information, various agreements and material or technology needed to accomplish project objectives
 * managing the constraints of the project management triangle, which are cost, time, scope and quality
 * client satisfaction
+
+## 3.2. IT Project Manager
+https://searchcio.techtarget.com/definition/IT-project-manager
+
+An IT project manager is a professional charged with overseeing the process of planning, executing and delegating responsibilities around an organization's information technology (IT) pursuits and goals.
+
+## 3.3. Scrum Master
+- https://www.atlassian.com/agile/scrum/scrum-master
+- https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster
+
+The scrum master helps the team enhance and streamline the processes by which they achieve their goals. A Scrum Master is the Scrum Team member tasked with fostering an effective and productive working environment and guiding others to understand Scrum values, principles and practices. Scrum Masters tend to be people-oriented, have a high level of emotional intelligence, and find joy in helping team members to grow. They do so as a team member, or collaborator, ideally not as someone in control. The best scrum teams are self-organizing, and therefore don't react well to top-down management.
+
+
+## 3.4. Agile Coach
 
 
 # Hire
