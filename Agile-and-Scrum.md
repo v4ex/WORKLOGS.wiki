@@ -15,7 +15,21 @@
 
 
 # Hire
-1. https://www.fiverr.com/pro
-2. https://www.gun.io/
-3. https://hired.com/
-4. https://www.toptal.com/
+1. https://angel.co/
+2. https://authenticjobs.com/
+3. https://devteam.space/
+4. https://dice.com/
+5. https://fiverr.com/pro
+6. https://gun.io/
+7. https://jobs.google.com/
+8. https://hired.com/
+9. https://indeed.com/
+10. https://linkedin.com
+11. https://peopleperhour.com/
+12. https://stackoverflow.com/jobs
+13. https://techfetch.com/
+14. https://toptal.com/
+15. https://upwork.com/
+16. https://weworkremotely.com/
+17. https://x-team.com/
+
