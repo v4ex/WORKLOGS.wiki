@@ -29,7 +29,7 @@ https://www.visual-paradigm.com/scrum/what-is-agile-and-scrum/
 
 ## 1. Developers
 
-### 1.1. Software Developer, iOS Developer
+### 1.1. Software Developer, iOS Developer, Web Developer
 https://www.toptal.com/ios/job-description
 
 An iOS developer is responsible for developing applications for mobile devices powered by Apple's iOS operating system.
