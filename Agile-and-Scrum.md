@@ -15,7 +15,7 @@
 2. Designers `Web, Mobile, UI/UX, Branding, and Visual Designers`
 3. Project Managers `Project Managers, Digital Project Managers, IT Project Managers, Scrum Masters, and Agile Coaches`
 4. Product Managers `Product Managers, Digital Product Managers, Product Owners, and Business Analysts`
-5. Finance Experts `Financial Modelers, Fundraising Advisors, M&A and FP&A Experts`
+5. Finance Experts `Financial Modelers, Fundraising Advisors, Fundraising Managers, M&A and FP&A Experts`
 
 ## 1. Developers
 
@@ -127,6 +127,7 @@ An agile coach helps organizations, teams, and individuals adopt agile practices
 - https://www.productplan.com/glossary/digital-product-manager/
 - https://www.paymoapp.com/blog/product-manager-vs-project-manager/
 - https://www.productboard.com/blog/product-owner-vs-product-manager/
+- https://developer.apple.com/app-store/business-models/
 
 A product manager is a professional role that is responsible for the development of products for an organization, known as the practice of product management. Product managers own the business strategy behind a product (both physical and digital products), specify its functional requirements, and generally manage the launch of features.
 
@@ -173,12 +174,36 @@ Business analysts are responsible for gathering **technical specifications** so 
 - https://en.wikipedia.org/wiki/Financial_modeling
 - https://www.investopedia.com/terms/f/financialmodeling.asp
 - https://www.upwork.com/hire/financial-modelers/
+- https://www.efinancialmodels.com/downloads/financial-model-for-mobile-app/
 
 Financial modeling is the task of building an abstract representation (a model) of a real world financial situation. This is a mathematical model designed to represent (a simplified version of) the performance of a financial asset or portfolio of a business, project, or any other investment.
 
 Financial models are used to estimate the valuation of a business or to compare businesses to their peers in the industry. They also are used in strategic planning to test various scenarios, calculate the cost of new projects, decide on budgets, and allocate corporate resources.
 
 Financial modeling specialists can review business intelligence, economic data, and market trends to create financial forecasts and reports.
+
+## 5.2. Fundraising Advisor, Fundraising Manager
+- https://www.nonprofitpro.com/post/working-with-a-fundraising-consultant/
+- https://www.fundraisingcrossing.com/job-description/2379/Fundraising-Consultant-Jobs/
+
+Fundraising consultants provide independent advice and support in developing and/or executing strategic, operational plans. Their main goal is to meet defined fundraising targets, objectives, and aspirations. Fundraising consultants may be individuals, employees of a company, or individuals belonging to an association of individuals.
+
+A fundraising consultant typically: trains and motivates people in all aspects of fundraising; creates fundraising plans and helps in implementing and evaluating those plans; researches prospective investors and writes proposals; manages mailing lists and investor information; conducts feasibility studies; studies and recommends structural changes in an organization to improve functioning and fundraising efficiency; and helps in hiring fundraising staff.
+
+## 5.3. Mergers and Acquisitions (M&A)
+- https://en.wikipedia.org/wiki/Mergers_and_acquisitions
+- https://www.investopedia.com/terms/m/mergersandacquisitions.asp
+- https://www.mergersandinquisitions.com/ma-investment-banking/
+
+Mergers and acquisitions (M&A) is a general term that describes the consolidation of companies or assets through various types of financial transactions, including mergers, acquisitions, consolidations, tender offers, purchase of assets, and management acquisitions.
+
+M&A professionals are often tasked with sourcing the transaction, analyzing and appraising the deal, and managing post-merger integration. Although not required, most M&A professionals hold advanced degrees, such as MBAs, and financial and/or accounting designations, such as CFA and CPA.
+
+## 5.4. Financial Planning and Analysis (FP&A)
+- https://www.gartner.com/en/finance/glossary/financial-planning-and-analysis-fp-a-
+- https://corporatefinanceinstitute.com/resources/careers/jobs/financial-planning-and-analysis-fpa/
+
+Financial planning and analysis (FP&A) is a set of four activities that support an organization's financial health: planning and budgeting, integrated financial planning, management and performance reporting, and forecasting and modeling.
 
 
 # Hire
