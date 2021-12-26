@@ -28,7 +28,7 @@ https://www.visual-paradigm.com/scrum/what-is-agile-and-scrum/
 4. Product Managers `Product Managers, Digital Product Managers, Product Owners, and Business Analysts`
 5. Finance Experts `Financial Modelers, Fundraising Advisors, Fundraising Managers, M&A and FP&A Experts`
 6. Copywriters
-7. Customer Support
+7. Customer Service
 8. Marketing
 9. Sales
 
@@ -219,6 +219,35 @@ M&A professionals are often tasked with sourcing the transaction, analyzing and 
 - https://corporatefinanceinstitute.com/resources/careers/jobs/financial-planning-and-analysis-fpa/
 
 Financial planning and analysis (FP&A) is a set of four activities that support an organization's financial health: planning and budgeting, integrated financial planning, management and performance reporting, and forecasting and modeling.
+
+
+# 6. Copywriters
+- https://business.linkedin.com/talent-solutions/resources/talent-engagement/job-descriptions/copywriter
+- https://www.indeed.com/recruitment/job-description/copywriter
+
+Day-to-day, copywriters are tasked with writing clear and concise copy for ads, marketing materials, and websites, for virtually any audience and any industry.
+
+Copywriters, or Marketing Writers, are responsible for producing engaging, clear text for different advertising channels such as websites, print ads and catalogs. Their duties include researching keywords, producing interesting written content and proofreading their work for accuracy and quality.
+
+
+# 7. Customer Service
+https://business.linkedin.com/talent-solutions/resources/talent-engagement/job-descriptions/customer-service
+
+Customer service plays an important role in maintaining positive company experiences. As the main point of contact, customer service representatives act on behalf of your company, answering questions, providing product or service information, and handling any complaints or positive feedback.
+
+These individuals may deal with customers face to face, by phone, or through electronic communication, but in all cases they service as the voice of the company. As such, it’s important to be personable, professional, and helpful when working in this position.
+
+
+# 8. Marketing
+https://courses.lumenlearning.com/wmopen-introbusiness/chapter/the-role-of-customers-in-marketing/
+
+Marketing includes advertising, selling, and delivering products to consumers or other businesses. Some marketing is done by affiliates on behalf of a company. Professionals who work in a corporation's marketing and promotion departments seek to get the attention of key potential audiences through advertising.
+
+
+# 9. Sales
+https://hiring.monster.com/resources/job-descriptions/sales/sales-representative/
+
+Sales representatives are the principal point of contact between a business and its customers. Sales reps ensure current customers have the right products and services, identify new markets and customer leads, and pitch prospective customers.
 
 
 # Hire
