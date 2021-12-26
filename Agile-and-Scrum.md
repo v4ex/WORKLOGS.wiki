@@ -111,7 +111,12 @@ They do so as a team member, or collaborator, ideally not as someone in control.
 
 
 ## 3.4. Agile Coach
+- https://www.toptal.com/project-managers/agile/what-is-an-agile-coach
+- https://www.scrumalliance.org/agile-coaching
 
+An Agile coach is a person who is responsible for creating and improving Agile processes within a team or a company.
+
+An agile coach helps organizations, teams, and individuals adopt agile practices and methods while embedding agile values and mindsets. The goal of an agile coach is to foster more effective, transparent, and cohesive teams, and to enable better outcomes, solutions, and products/services for customers.
 
 # Hire
 1. https://angel.co/
