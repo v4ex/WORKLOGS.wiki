@@ -8,7 +8,9 @@
 
 # Agile Team for Apple iOS Development
 https://www.toptal.com/
-1. Developers `Software Developers, Data Scientists, DevOps, and QA`
+https://www.quora.com/What-is-the-difference-between-dba-and-data-science
+
+1. Developers `Software Developers, Database Administrators, Data Scientists, DevOps, and QA`
 2. Designers `Web, Mobile, UI/UX, Branding, and Visual Designers`
 3. Project Managers `Digital Project Managers, IT Project Managers, Scrum Masters, and Agile Coaches`
 4. Product Managers `Digital Product Managers, Product Owners, and Business Analysts`
@@ -19,17 +21,27 @@ https://www.toptal.com/ios/job-description
 
 An iOS developer is responsible for developing applications for mobile devices powered by Apple's iOS operating system.
 
-## 1.2. Data Scientist
+## 1.2. Database Administrator
+https://qr.ae/pGzeSI
+
+DBA means Database Administration which have the following roles.
+
+Implement Database designs
+Create database objects
+Write Database procedures and so on.
+
+
+## 1.3. Data Scientist
 https://www.mastersindatascience.org/careers/data-scientist/
 
 Data scientists are analytical experts who utilize their skills in both technology and social science to find trends and manage data. They use industry knowledge, contextual understanding, skepticism of existing assumptions – to uncover solutions to business challenges.
 
-## 1.3. DevOps Engineer
+## 1.4. DevOps Engineer
 https://www.redhat.com/en/topics/devops/devops-engineer
 
 A DevOps engineer introduces processes, tools, and methodologies to balance needs throughout the software development life cycle, from coding and deployment, to maintenance and updates.
 
-## 1.4. QA Engineer
+## 1.5. QA Engineer
 https://www.indeed.com/career-advice/finding-a-job/how-to-become-qa-engineer
 
 A QA engineer oversees the testing and quality management of software prior to the release of the product or application. To find and identify bugs and possible problems with new software, they plan and perform testing at different stages of the development process. They work closely with the software development team with testing and documentation of the application to confirm it is working properly before releasing it to the public. The QA engineer must also ensure the software meets or exceeds both company and regulatory standards.
