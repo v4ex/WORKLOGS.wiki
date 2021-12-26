@@ -190,7 +190,7 @@ Fundraising consultants provide independent advice and support in developing and
 
 A fundraising consultant typically: trains and motivates people in all aspects of fundraising; creates fundraising plans and helps in implementing and evaluating those plans; researches prospective investors and writes proposals; manages mailing lists and investor information; conducts feasibility studies; studies and recommends structural changes in an organization to improve functioning and fundraising efficiency; and helps in hiring fundraising staff.
 
-## 5.3. Mergers and Acquisitions (M&A)
+## 5.3. Mergers and Acquisitions (M&A) Expert
 - https://en.wikipedia.org/wiki/Mergers_and_acquisitions
 - https://www.investopedia.com/terms/m/mergersandacquisitions.asp
 - https://www.mergersandinquisitions.com/ma-investment-banking/
@@ -199,7 +199,7 @@ Mergers and acquisitions (M&A) is a general term that describes the consolidatio
 
 M&A professionals are often tasked with sourcing the transaction, analyzing and appraising the deal, and managing post-merger integration. Although not required, most M&A professionals hold advanced degrees, such as MBAs, and financial and/or accounting designations, such as CFA and CPA.
 
-## 5.4. Financial Planning and Analysis (FP&A)
+## 5.4. Financial Planning and Analysis (FP&A) Expert
 - https://www.gartner.com/en/finance/glossary/financial-planning-and-analysis-fp-a-
 - https://corporatefinanceinstitute.com/resources/careers/jobs/financial-planning-and-analysis-fpa/
 
