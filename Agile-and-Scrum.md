@@ -7,8 +7,8 @@
 ![image](https://user-images.githubusercontent.com/77441151/147400842-5691786e-6105-4c65-b2d6-76ce505f962a.png)
 
 # Agile Team for Apple iOS Development
-https://www.toptal.com/
-https://www.quora.com/What-is-the-difference-between-dba-and-data-science
+- https://www.toptal.com/
+- https://www.quora.com/What-is-the-difference-between-dba-and-data-science
 
 1. Developers `Software Developers, Database Administrators, Data Scientists, DevOps, and QA`
 2. Designers `Web, Mobile, UI/UX, Branding, and Visual Designers`
@@ -51,8 +51,8 @@ A QA engineer oversees the testing and quality management of software prior to t
 ## 2. Designers
 
 ### 2.1. Web Designer
-https://www.interaction-design.org/literature/topics/web-design
-https://www.technojobs.co.uk/info/it-job-roles/what-is-a-web-designer.phtml
+- https://www.interaction-design.org/literature/topics/web-design
+- https://www.technojobs.co.uk/info/it-job-roles/what-is-a-web-designer.phtml
 
 A web designer works on the appearance, layout, and, in some cases, content of a website.
 A web designer is an IT professional who is responsible for designing the layout, visual appearance and the usability of a website.
