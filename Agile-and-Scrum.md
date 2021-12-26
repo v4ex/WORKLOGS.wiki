@@ -156,9 +156,12 @@ As the face of the team to the stakeholders, the following are some of the commu
 * Ensure that the product backlog is visible, transparent and clear.
 
 ## 4.3. Business Analyst
-https://medium.com/@melissaperri/product-manager-vs-product-owner-57ff829aa74d
+- https://medium.com/@melissaperri/product-manager-vs-product-owner-57ff829aa74d
+- https://www.syberry.com/blog/product-owner-vs-business-analyst
 
 A Business Analyst is tasked with gathering the requirements from Sales, Product Manager, and Product Owner, coming up with a solution, designing it, and then shipping the specification document to development to be built.
+
+While the product owner has subject matter knowledge, the business analyst has software requirements and design/solution experience. The business analyst can help ensure the right questions are asked, and the product owner can work with the project team to provide answers and make decisions.
 
 
 # Hire
