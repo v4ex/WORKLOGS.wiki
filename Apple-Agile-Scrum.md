@@ -1,3 +1,5 @@
+https://github.com/orgs/v4ex/projects/9/views/1?groupedBy%5BcolumnId%5D=800442&visibleFields=%5B%22Title%22%2C%22Assignees%22%2C800507%2C800442%5D
+
 # Agile
 
 https://www.visual-paradigm.com/scrum/what-is-agile-and-scrum/
