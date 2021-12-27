@@ -144,8 +144,8 @@ Manage and customize the installation and distribution experience.
 ## 3. **IOBluetooth** <sub>[1](https://developer.apple.com/documentation/iobluetooth)</sub>
 Gain user-space access to Bluetooth devices.
 
-## 4. **IOBluetooth UI** <sub>https://developer.apple.com/documentation/iobluetoothui</sub>
+## 4. **IOBluetooth UI** <sub>[1](https://developer.apple.com/documentation/iobluetoothui)</sub>
 Present an interface through which users can pair their devices with other Bluetooth devices.
 
-## 5. **IOKit** <sub>https://developer.apple.com/documentation/iokit</sub>
+## 5. **IOKit** <sub>[1](https://developer.apple.com/documentation/iokit)</sub>
 Access hardware devices and drivers from your apps and services.
