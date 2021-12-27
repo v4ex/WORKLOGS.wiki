@@ -152,3 +152,9 @@ Access hardware devices and drivers from your apps and services.
 
 ## 6. **IOUSBHost** <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
 Create host-mode user space drivers for USB devices.
+
+
+# i
+
+## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
+Retrieve the properties of the media in the user's iTunes library.
