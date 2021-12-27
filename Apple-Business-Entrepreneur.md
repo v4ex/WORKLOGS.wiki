@@ -1,7 +1,10 @@
-* Founder
-* Co-founders
+- https://github.com/v4ex-inc/About/wiki/Founder
 
-# Founder
+# Business Entrepreneurs
+1. Founder
+2. Co-founders
+
+## 1. Founder
 - https://northwest.education/insights/executive-leadership/ceo-vs-founder-is-a-ceo-higher-than-a-founder/
 - https://blog.hubspot.com/sales/what-is-a-founder
 
@@ -15,7 +18,7 @@ Founder Role and Responsibilities:
 5. Initial Funding
 
 
-# Co-founders
+## 2. Co-founders
 https://www.yourdictionary.com/co-founder
 
 A person who is involved with helping in the creation of a business, organization, union, or entity, but is not the original founding person.
