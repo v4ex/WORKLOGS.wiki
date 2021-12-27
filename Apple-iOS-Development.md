@@ -316,6 +316,9 @@ Evaluate JavaScript programs from within an app, and support JavaScript scriptin
 ## 1. **Link Presentation** <sub>[1](https://developer.apple.com/documentation/linkpresentation)</sub>
 Fetch, provide, and present rich links in your app.
 
+## 2. **Local Authentication** <sub>[1](https://developer.apple.com/documentation/localauthentication)</sub>
+Authenticate users biometrically or with a passphrase they already know.
+
 
 # S
 
