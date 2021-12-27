@@ -325,6 +325,9 @@ Authenticate users biometrically or with a passphrase they already know.
 ## 1. **ManagedSettings** <sub>[1](https://developer.apple.com/documentation/ManagedSettings)</sub>
 Access and change settings with your app while maintaining user privacy and control.
 
+## 2. **ManagedSettingsUI** <sub>[1](https://developer.apple.com/documentation/ManagedSettingsUI)</sub>
+Define and configure the appearance of shielding views.
+
 
 # S
 
