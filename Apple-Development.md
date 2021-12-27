@@ -168,6 +168,9 @@ Manage the loading and unloading of system extensions in the kernel.
 ## 1. **Latent Semantic Mapping** <sub>[1](https://developer.apple.com/documentation/kernelmanagement)</sub>
 Classify text and other token-based content into developer-defined categories.
 
+## 2. **LivePhotosKit JS** <sub>[1](https://developer.apple.com/documentation/livephotoskitjs)</sub>
+Play Live Photos on the web.
+
 
 # i
 
