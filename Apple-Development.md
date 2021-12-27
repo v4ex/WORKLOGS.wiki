@@ -171,6 +171,9 @@ Classify text and other token-based content into developer-defined categories.
 ## 2. **LivePhotosKit JS** <sub>[1](https://developer.apple.com/documentation/livephotoskitjs)</sub>
 Play Live Photos on the web.
 
+## 3. **Local Authentication Embedded UI** <sub>[1](https://developer.apple.com/documentation/localauthenticationembeddedui)</sub>
+Present a standard local authentication view icon in a custom authentication view.
+
 
 # i
 
