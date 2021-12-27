@@ -292,6 +292,9 @@ Get in-depth information and UI resources for designing great apps that integrat
 ## 1. **Image I/O** <sub>[1](https://developer.apple.com/documentation/imageio)</sub>
 Read and write most image file formats. Manage color and access image metadata.
 
+## 2. **ImageCaptureCore** <sub>[1](https://developer.apple.com/documentation/imagecapturecore)</sub>
+Browse for media devices and control them programmatically from your app.
+
 
 # S
 
