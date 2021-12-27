@@ -308,6 +308,15 @@ Share hardware-accelerated buffer data (framebuffers and textures) across multip
 Evaluate JavaScript programs from within an app, and support JavaScript scripting of your app.
 
 
+# K
+
+
+# L
+
+## 1. **Link Presentation** <sub>[1](https://developer.apple.com/documentation/linkpresentation)</sub>
+Fetch, provide, and present rich links in your app.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
