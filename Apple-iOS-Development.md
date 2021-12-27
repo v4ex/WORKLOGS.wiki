@@ -295,6 +295,12 @@ Read and write most image file formats. Manage color and access image metadata.
 ## 2. **ImageCaptureCore** <sub>[1](https://developer.apple.com/documentation/imagecapturecore)</sub>
 Browse for media devices and control them programmatically from your app.
 
+## 3. **iOS & iPadOS Release Notes** <sub>[1](https://developer.apple.com/documentation/ios-ipados-release-notes)</sub>
+Learn about changes to the iOS & iPadOS SDK.
+
+## 4. **IOSurface** <sub>[1](https://developer.apple.com/documentation/iosurface)</sub>
+Share hardware-accelerated buffer data (framebuffers and textures) across multiple processes. Manage image memory more efficiently.
+
 
 # S
 
