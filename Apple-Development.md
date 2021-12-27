@@ -159,6 +159,9 @@ Create host-mode user space drivers for USB devices.
 ## 1. **Kernel** <sub>[1](https://developer.apple.com/documentation/kernel)</sub>
 Develop kernel-resident device drivers and kernel extensions.
 
+## 2. **Kernel Management** <sub>[1](https://developer.apple.com/documentation/kernelmanagement)</sub>
+Manage the loading and unloading of system extensions in the kernel.
+
 
 # i
 
