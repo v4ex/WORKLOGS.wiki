@@ -13,3 +13,9 @@ Founder Role and Responsibilities:
 3. Form the Board of Directors
 4. Recruit Employees and Executive Team
 5. Initial Funding
+
+
+# Co-founders
+https://www.yourdictionary.com/co-founder
+
+A person who is involved with helping in the creation of a business, organization, union, or entity, but is not the original founding person.
