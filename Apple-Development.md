@@ -132,3 +132,8 @@ Send audio and video to iOS, tvOS, and macOS devices.
 ## 3. Hypervisor <sub>[1](https://developer.apple.com/documentation/hypervisor)</sub>
 Build virtualization solutions on top of a lightweight hypervisor, without third-party kernel extensions.
 
+
+# I
+
+## 1. **InputMethodKit** <sub>[1](https://developer.apple.com/documentation/inputmethodkit)</sub>
+Develop input methods and manage communication with client applications, candidates, windows, and input method modes.
