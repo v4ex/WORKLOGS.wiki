@@ -149,3 +149,6 @@ Present an interface through which users can pair their devices with other Bluet
 
 ## 5. **IOKit** <sub>[1](https://developer.apple.com/documentation/iokit)</sub>
 Access hardware devices and drivers from your apps and services.
+
+## 6. **IOUSBHost** <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
+Create host-mode user space drivers for USB devices.
