@@ -154,6 +154,12 @@ Access hardware devices and drivers from your apps and services.
 Create host-mode user space drivers for USB devices.
 
 
+# K
+
+## 1. **Kernel** <sub>[1](https://developer.apple.com/documentation/kernel)</sub>
+Develop kernel-resident device drivers and kernel extensions.
+
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
