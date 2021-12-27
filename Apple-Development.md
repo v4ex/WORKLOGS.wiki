@@ -140,3 +140,9 @@ Develop input methods and manage communication with client applications, candida
 
 ## 2. **Installer JS** <sub>[1](https://developer.apple.com/documentation/installer_js)</sub>
 Manage and customize the installation and distribution experience.
+
+## 3. **IOBluetooth** <sub>[1](https://developer.apple.com/documentation/iobluetooth)</sub>
+Gain user-space access to Bluetooth devices.
+
+## 4. **IOBluetooth UI** <sub>https://developer.apple.com/documentation/iobluetoothui</sub>
+Present an interface through which users can pair their devices with other Bluetooth devices.
