@@ -286,7 +286,19 @@ Configure, control, and communicate with home automation accessories.
 ## 3. Human Interface Guidelines <sub>[1](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/)</sub>
 Get in-depth information and UI resources for designing great apps that integrate seamlessly with Apple platforms.
 
+
+# I
+
+## 1. **Image I/O** <sub>[1](https://developer.apple.com/documentation/imageio)</sub>
+Read and write most image file formats. Manage color and access image metadata.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
+
+# i
+
+## 1. **iAd** <sub>[1](https://developer.apple.com/documentation/iad)</sub>
+Attribute app downloads that originate from Apple Search Ads campaigns.
