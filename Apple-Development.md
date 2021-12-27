@@ -175,6 +175,12 @@ Play Live Photos on the web.
 Present a standard local authentication view icon in a custom authentication view.
 
 
+# M
+
+## 1. Mac Catalyst <sub>[1](https://developer.apple.com/documentation/uikit/mac_catalyst)</sub>
+Create a version of your iPad app that users can run on a Mac device.
+
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
