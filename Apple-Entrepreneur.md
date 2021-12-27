@@ -1,3 +1,15 @@
 * Founder
 * Co-founders
 
+# Founder
+- https://northwest.education/insights/executive-leadership/ceo-vs-founder-is-a-ceo-higher-than-a-founder/
+- https://blog.hubspot.com/sales/what-is-a-founder
+
+The founder The founder is someone who first started their company. They thought of the original idea for a product or service and started the company to offer that product or service to their customers. A founder does all of the initial work to research and start their company.
+
+Founder Role and Responsibilities:
+1. Develop a Business Plan
+2. Establish Mission and Vision
+3. Form the Board of Directors
+4. Recruit Employees and Executive Team
+5. Initial Funding
