@@ -146,3 +146,6 @@ Gain user-space access to Bluetooth devices.
 
 ## 4. **IOBluetooth UI** <sub>https://developer.apple.com/documentation/iobluetoothui</sub>
 Present an interface through which users can pair their devices with other Bluetooth devices.
+
+## 5. **IOKit** <sub>https://developer.apple.com/documentation/iokit</sub>
+Access hardware devices and drivers from your apps and services.
