@@ -137,3 +137,6 @@ Build virtualization solutions on top of a lightweight hypervisor, without third
 
 ## 1. **InputMethodKit** <sub>[1](https://developer.apple.com/documentation/inputmethodkit)</sub>
 Develop input methods and manage communication with client applications, candidates, windows, and input method modes.
+
+## 2. **Installer JS** <sub>[1](https://developer.apple.com/documentation/installer_js)</sub>
+Manage and customize the installation and distribution experience.
