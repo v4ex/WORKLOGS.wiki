@@ -180,6 +180,9 @@ Present a standard local authentication view icon in a custom authentication vie
 ## 1. Mac Catalyst <sub>[1](https://developer.apple.com/documentation/uikit/mac_catalyst)</sub>
 Create a version of your iPad app that users can run on a Mac device.
 
+## 2. MailKit <sub>[1](https://developer.apple.com/documentation/mailkit)</sub>
+Secure, customize, and act on email messages that users send and receive.
+
 
 # i
 
