@@ -17,6 +17,17 @@ Founder Role and Responsibilities:
 4. Recruit Employees and Executive Team
 5. Initial Funding
 
+### 1.1. Develop a Business Plan
+- https://www.investopedia.com/terms/b/business-plan.asp
+
+Elements of a Business Plan include:
+1. Executive summary
+2. Products and services
+3. Market analysis
+4. Marketing strategy
+5. Financial planning
+6. Budget
+
 
 ## 2. Co-founders
 https://www.yourdictionary.com/co-founder
