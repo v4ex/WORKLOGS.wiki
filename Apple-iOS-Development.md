@@ -302,6 +302,12 @@ Learn about changes to the iOS & iPadOS SDK.
 Share hardware-accelerated buffer data (framebuffers and textures) across multiple processes. Manage image memory more efficiently.
 
 
+# J
+
+## 1. JavaScriptCore <sub>[1](https://developer.apple.com/documentation/javascriptcore)</sub>
+Evaluate JavaScript programs from within an app, and support JavaScript scripting of your app.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
