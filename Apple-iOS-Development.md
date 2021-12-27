@@ -319,6 +319,9 @@ Fetch, provide, and present rich links in your app.
 ## 2. **Local Authentication** <sub>[1](https://developer.apple.com/documentation/localauthentication)</sub>
 Authenticate users biometrically or with a passphrase they already know.
 
+## 3. **Local Authentication Embedded UI** <sub>[1](https://developer.apple.com/documentation/localauthenticationembeddedui)</sub>
+Present a standard local authentication view icon in a custom authentication view.
+
 
 # S
 
