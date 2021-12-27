@@ -163,6 +163,12 @@ Develop kernel-resident device drivers and kernel extensions.
 Manage the loading and unloading of system extensions in the kernel.
 
 
+# L
+
+## 1. **Latent Semantic Mapping** <sub>[1](https://developer.apple.com/documentation/kernelmanagement)</sub>
+Classify text and other token-based content into developer-defined categories.
+
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
