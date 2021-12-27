@@ -320,6 +320,12 @@ Fetch, provide, and present rich links in your app.
 Authenticate users biometrically or with a passphrase they already know.
 
 
+# M
+
+## 1. **ManagedSettings** <sub>[1](https://developer.apple.com/documentation/ManagedSettings)</sub>
+Access and change settings with your app while maintaining user privacy and control.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
