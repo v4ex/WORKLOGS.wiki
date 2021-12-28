@@ -423,6 +423,9 @@ Work with image and video assets managed by the Photos app, including those from
 ## 1. **QuickLook** <sub>[1](https://developer.apple.com/documentation/quicklook)</sub>
 Create previews of files to use inside your app, or perform simple edits on previews.
 
+## 2. **QuickLook Thumbnailing** <sub>[1](https://developer.apple.com/documentation/quicklookthumbnailing)</sub>
+Generate thumbnails for common file types and add a Thumbnail Extension to your app to enable others to create thumbnails of your custom files.
+
 
 # S
 
