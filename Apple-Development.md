@@ -285,6 +285,12 @@ Use Apple TV Markup Language to create individual pages inside of a client-serve
 ## 3. **TVMLKit JS** <sub>[1](https://developer.apple.com/documentation/tvmljs)</sub>
 Create tvOS client-server apps using web technologies to stream media and respond to events.
 
+## 4. **tvOS Release Notes** <sub>[1](https://developer.apple.com/documentation/tvos-release-notes)</sub>
+Learn about changes to the tvOS SDK.
+
+## 5. **TVUIKit** <sub>[1](https://developer.apple.com/documentation/tvuikit)</sub>
+Show common user interface elements from Apple TV in your native app.
+
 
 # i
 
