@@ -346,6 +346,9 @@ Create app extensions that allow users to send text, stickers, media files and i
 ## 8. **Metal** <sub>[1](https://developer.apple.com/documentation/metal)</sub>
 Render advanced 3D graphics and perform data-parallel computations using graphics processors.
 
+## 9. **Metal Performance Shaders** <sub>[1](https://developer.apple.com/documentation/metalperformanceshaders)</sub>
+Optimize graphics and compute performance with kernels that are fine-tuned for the unique characteristics of each Metal GPU family.
+
 
 # S
 
