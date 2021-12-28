@@ -468,6 +468,9 @@ Load and unload launchd services, and read and modify launchd dictionaries from 
 ## 9. **ShazamKit** <sub>[1](https://developer.apple.com/documentaiton/shazamkit)</sub>
 Find information about a specific audio recording when a segment of that recording is part of captured sound.
 
+## 10. **Sign in with Apple** <sub>[1](https://developer.apple.com/documentation/sign_in_with_apple)</sub>
+Provide users the ability to sign in to your apps and websites using their Apple ID.
+
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
 
