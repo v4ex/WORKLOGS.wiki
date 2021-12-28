@@ -270,17 +270,6 @@ Provide user interface elements for security features such as authorization, acc
 ## 8. **SerialDriverKit** <sub>[1](https://develoepr.apple.com/documentation/serialdriverkit)</sub>
 Develop drivers for serial I/O devices connected to your Mac.
 
-## 9. **SiriKit Cloud Media** <sub>[1](https://developer.apple.com/documentation/sirikitcloudmedia)</sub>
-Stream music directly to HomePod speakers from your media service.
-
-## 10. **Speech** <sub>[1](https://developer.apple.com/documentation/speech)</sub>
-Perform speech recognition on live or prerecorded audio, receive transcriptions, alternative interpretations, and confidence levels of the results.
-
-## 11. **SpriteKit** <sub>[1](https://developer.apple.com/documentation/spritekit)</sub>
-Add high-performance 2D content with smooth animations to your app, or create a game with a high-level set of 2D game-based tools.
-
-## 12. **StoreKit** <sub>[1](https://developer.apple.com/documentation/storekit) [2](https://developer.apple.com/documentation/appstoreserverapi)</sub>
-Support in-app purchases and interactions with the App Store.
 
 # i
 
