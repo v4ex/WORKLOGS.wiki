@@ -600,6 +600,9 @@ Automatically build, test, and distribute your apps with Xcode Cloud to verify c
 ## 3. **Xcode Rlease Notes** <sub>[1](https://developer.apple.com/documentation/Xcode-Release-Notes)</sub>
 Learn about changes to Xcode.
 
+## 4. **XcodeKit** <sub>[1](https://developer.apple.com/documentation/xcodekit)</sub>
+Create extensions to add commands to the Xcode source editor.
+
 
 # i
 
