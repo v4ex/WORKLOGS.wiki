@@ -219,6 +219,9 @@ Add graphics acceleration to your guest driver stack.
 ## 2. **PCIDriverKit** <sub>[1](https://developer.apple.com/documentation/pcidriverkit)</sub>
 Develop device drivers for Peripheral Component Interconnect (PCI) accessories.
 
+## 3. **Playground Bluetooth** <sub>[1](https://developer.apple.com/documentation/playgroundbluetooth)</sub>
+Display and manage connections to Bluetooth peripherals in Swift Playgrounds.
+
 
 # i
 
