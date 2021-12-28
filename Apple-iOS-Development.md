@@ -441,8 +441,9 @@ Record or stream video from the screen, and audio from the app and microphone.
 
 # S
 
-## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
+## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
+
 
 # i
 
