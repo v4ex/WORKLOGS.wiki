@@ -19,3 +19,5 @@ https://developer.apple.com/design/human-interface-guidelines/ios/overview/theme
 16. Color Gradients
 17. Shadows
 18. Context
+19. Transition
+20. Navigate
