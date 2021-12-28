@@ -375,6 +375,8 @@ Integrate your app with Apple Music.
 ## 1. **Natural Language** <sub>[1](https://developer.apple.com/documentation/naturallanguage)</sub>
 Analyze natural language text and deduce its language-specific metadata.
 
+## 2. **Nearby Interaction** <sub>[1](https://developer.apple.com/documentation/nearbyinteraction)</sub>
+Locate and interact with nearby devices using identifiers, distance, and direction.
 
 # S
 
