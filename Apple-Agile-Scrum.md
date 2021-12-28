@@ -29,7 +29,7 @@ https://www.visual-paradigm.com/scrum/what-is-agile-and-scrum/
 3. Project Managers `Project Managers, Digital Project Managers, IT Project Managers, Scrum Masters, and Agile Coaches`
 4. Product Managers `Product Managers, Digital Product Managers, Product Owners, and Business Analysts`
 5. Finance Experts `Financial Modelers, Fundraising Advisors, Fundraising Managers, M&A and FP&A Experts`
-6. Copywriters
+6. Writers `Copywriters, Technical Writers`
 7. Customer Service Representatives
 8. Marketing Officers
 9. Sales
@@ -225,13 +225,23 @@ M&A professionals are often tasked with sourcing the transaction, analyzing and 
 Financial planning and analysis (FP&A) is a set of four activities that support an organization's financial health: planning and budgeting, integrated financial planning, management and performance reporting, and forecasting and modeling.
 
 
-# 6. Copywriters
+# 6. Writers
+
+## 6.1. Copywriter
 - https://business.linkedin.com/talent-solutions/resources/talent-engagement/job-descriptions/copywriter
 - https://www.indeed.com/recruitment/job-description/copywriter
 
 Day-to-day, copywriters are tasked with writing clear and concise copy for ads, marketing materials, and websites, for virtually any audience and any industry.
 
 Copywriters, or Marketing Writers, are responsible for producing engaging, clear text for different advertising channels such as websites, print ads and catalogs. Their duties include researching keywords, producing interesting written content and proofreading their work for accuracy and quality.
+
+
+## 6.2. Technical Writer
+- - https://www.bls.gov/ooh/media-and-communication/technical-writers.htm
+- https://www.indeed.com/career-advice/resume-samples/design-and-media-resumes/technical-writer
+- https://zety.com/blog/technical-writer-resume-example
+
+Technical writers, also called technical communicators, prepare instruction manuals, how-to guides, journal articles, and other supporting documents to communicate complex and technical information more easily.
 
 
 # 7. Customer Service Representatives
