@@ -477,8 +477,11 @@ Perform computations on small vectors and matrices.
 ## 12. **Siri Event Suggestions Markup** <sub>[1](https://developer.apple.com/documentation/sirieventsuggestionsmarkup)</sub>
 Update users' calendars and inform suggests from Siri with reservation data embedded in email and webpages.
 
-# 13. **SiriKit** <sub>[1](https://developer.apple.com/documentation/sirikit)</sub>
+## 13. **SiriKit** <sub>[1](https://developer.apple.com/documentation/sirikit)</sub>
 Empower users to interact with their devices through voice, intelligent suggestions, and personalized workflows.
+
+## 14. **SiriKit Cloud Media** <sub>[1](https://developer.apple.com/documentation/sirikitcloudmedia)</sub>
+Stream music directly to HomePod speakers from your media service.
 
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
