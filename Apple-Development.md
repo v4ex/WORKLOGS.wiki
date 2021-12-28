@@ -216,6 +216,9 @@ Create and manage widgets for the Today view.
 ## 1. **Paravirtualized Graphics** <sub>[1](https://developer.apple.com/documentation/paravirtualizedgrapihcs)</sub>
 Add graphics acceleration to your guest driver stack.
 
+## 2. **PCIDriverKit** <sub>[1](https://developer.apple.com/documentation/pcidriverkit)</sub>
+Develop device drivers for Peripheral Component Interconnect (PCI) accessories.
+
 
 # i
 
