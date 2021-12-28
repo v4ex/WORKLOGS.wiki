@@ -261,6 +261,9 @@ Automate scriptable apps by sending and receiving Apple events.
 ## 5. **SCSIControllerDriverKit** <sub>[1](https://developer.apple.com/documentation/scsicontrollerdriverkit)</sub>
 Develop drivers for SCSI protocol-based devices.
 
+## 6. **Security Foundation** <sub>[1](https://developer.apple.com/documentation/securityfoundation)</sub>
+Restrict a user's access to particular features in your Mac app or daemon.
+
 
 # i
 
