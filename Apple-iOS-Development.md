@@ -597,6 +597,9 @@ Build, test, and submit your app with Apple's integrated development environment
 ## 2. **Xcode Cloud** <sub>[1](https://developer.apple.com/documentation/Xcode-Cloud)</sub>
 Automatically build, test, and distribute your apps with Xcode Cloud to verify changes and create high-quality apps.
 
+## 3. **Xcode Rlease Notes** <sub>[1](https://developer.apple.com/documentation/Xcode-Release-Notes)</sub>
+Learn about changes to Xcode.
+
 
 # i
 
