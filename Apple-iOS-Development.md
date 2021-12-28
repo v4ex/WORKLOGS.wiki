@@ -447,6 +447,10 @@ Learn how Safari app extensions extend the web-browsing experience in Safari by 
 ## 2. **Safari Release Notes** <sub>[1](https://developer.apple.com/documentation/safari-release-notes)</sub>
 Learn about changes for safari for iOS and macOS, Web Inspector, WebKit view for iOS and macOS, and Safari view for iOS.
 
+## 3. **Safari Services** <sub>[1](https://developer.apple.com/documentation/safariservices)</sub>
+Enable web views and services in your app.
+
+
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
 
