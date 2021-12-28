@@ -249,6 +249,9 @@ Allow users to browse, edit, and save images, using slideshows and Core Image fi
 ## 1. **Safari App Extensions** <sub>[1](https://developer.apple.com/documentation/safariextensions)</sub>
 Learn how Safari app extensions extend the web-browsing experience in Safari by leveraging web technologies and native code.
 
+## 2. **Safari Release Notes** <sub>[1](https://developer.apple.com/documentation/safari-release-notes)</sub>
+Learn about changes for safari for iOS and macOS, Web Inspector, WebKit view for iOS and macOS, and Safari view for iOS.
+
 
 # i
 
