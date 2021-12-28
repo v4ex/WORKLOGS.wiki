@@ -579,6 +579,14 @@ Build apps that leverage watchOS features like background tasks, extended runtim
 ## 8. **watchOS Release Notes** <sub>[1](https://developer.apple.com/documentation/watchos-release-notes)</sub>
 Learn about changes to the watchOS SDK.
 
+## 9. **WebKit** <sub>[1](https://developer.apple.com/documentation/webkit) [2](https://webkit.org/)</sub>
+Integrate web content seamlessly into your app, and customize content interactions to meet your app's needs.
+
+## 10. **WebKit JS** <sub>[1](https://developer.apple.com/documentation/webkitjs)</sub>
+Access and modify DOM elements within webpage, including touch events and visual effects.
+
+## 11. **WidgetKit** <sub>[1](https://developer.apple.com/documentation/WidgetKit)</sub>
+Show relevant, glanceable content from your app on the iOS Home screen or macOS Notification Center.
 
 
 # i
