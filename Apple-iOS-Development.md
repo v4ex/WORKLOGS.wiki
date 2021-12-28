@@ -561,6 +561,12 @@ Support TV provider and Apple TV app functionality.
 ## 2. **Video Toolbox** <sub>[1](https://developer.apple.com/documentation/videotoolbox)</sub>
 Work directly with hardware-accelerated video encoding and decoding capabilities.
 
+## 3. **Vision** <sub>[1](https://developer.apple.com/documentation/vision)</sub>
+Apply computer vision algorithms to perform a variety of tasks on input images and video.
+
+## 4. **VisionKit** <sub>[1](https://developer.apple.com/documentation/visionkit)</sub>
+Use the iOS camera to scan documents like those you capture in the Notes app.
+
 
 # i
 
