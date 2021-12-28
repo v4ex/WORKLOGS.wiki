@@ -414,6 +414,9 @@ Capture touch and Apple Pencil input as a drawing, and display that content from
 ## 4. **PHASE** <sub>[1](https://developer.apple.com/documentation/phase)</sub>
 Create dynamic audio experiences in your game or app that react to events and cues in the environment.
 
+## 5. **PhotoKit** <sub>[1](https://developer.apple.com/documentation/photokit)</sub>
+Work with image and video assets managed by the Photos app, including those from iCloud Photos and Live Photos.
+
 
 # S
 
