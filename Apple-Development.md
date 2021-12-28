@@ -211,6 +211,12 @@ Browse and download newspaper and magazine assets in the background.
 Create and manage widgets for the Today view.
 
 
+# P
+
+## 1. **Paravirtualized Graphics** <sub>[1](https://developer.apple.com/documentation/paravirtualizedgrapihcs)</sub>
+Add graphics acceleration to your guest driver stack.
+
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
