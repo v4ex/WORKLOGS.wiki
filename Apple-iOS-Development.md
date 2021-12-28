@@ -396,6 +396,10 @@ Create 3D and 2D graphics effects with this compact, efficient subset of OpenGL.
 ## 3. **os** <sub>[1](https://developer.apple.com/documentation/os)</sub>
 Coordinate the scheduling and synchronization of your app's tasks, and log information to the console to diagnose issues.
 
+## 4. **OSLog** <sub>[1](https://developer.apple.com/documentation/oslog)</sub>
+A unified logging system for the reading of historical data.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
