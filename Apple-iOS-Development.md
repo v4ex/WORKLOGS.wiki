@@ -589,6 +589,15 @@ Access and modify DOM elements within webpage, including touch events and visual
 Show relevant, glanceable content from your app on the iOS Home screen or macOS Notification Center.
 
 
+# X
+
+## 1. **Xcode** <sub>[1](https://developer.apple.com/documentation/Xcode)</sub>
+Build, test, and submit your app with Apple's integrated development environment.
+
+## 2. **Xcode Cloud** <sub>[1](https://developer.apple.com/documentation/Xcode-Cloud)</sub>
+Automatically build, test, and distribute your apps with Xcode Cloud to verify changes and create high-quality apps.
+
+
 # i
 
 ## 1. **iAd** <sub>[1](https://developer.apple.com/documentation/iad)</sub>
