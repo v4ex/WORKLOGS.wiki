@@ -334,6 +334,8 @@ Display map or satellite imagery within your app, call out points of interest, a
 ## 4. **Media Player** <sub>[1](https://developer.apple.com/documentation/mediaplayer)</sub>
 Find and play songs, audio podcasts, audio books, and more from within your app.
 
+## 5. **Media Setup** <sub>[1](https://developer.apple.com/documentation/mediasetup)</sub>
+Enable users to configure HomePod speakers to stream music directly from your media service.
 
 # S
 
