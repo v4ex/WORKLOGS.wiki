@@ -222,6 +222,9 @@ Develop device drivers for Peripheral Component Interconnect (PCI) accessories.
 ## 3. **Playground Bluetooth** <sub>[1](https://developer.apple.com/documentation/playgroundbluetooth)</sub>
 Display and manage connections to Bluetooth peripherals in Swift Playgrounds.
 
+## 4. **Playground Support** <sub>[1](https://developer.apple.com/documentation/playgroundsupport)</sub>
+Share playground data, manage live views, and control the execution of a playground.
+
 
 # i
 
