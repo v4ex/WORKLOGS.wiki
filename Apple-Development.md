@@ -231,6 +231,9 @@ Integrate your app's custom preferences into the System Preferences app.
 ## 6. **Professional Video Applications** <sub>[1](https://developer.apple.com/documentation/professional_video_applications)</sub>
 Exchange data with Final Cut Pro, and create effects plugins for Final Cut Pro and Motion.
 
+## 7. **PushKit** <sub>[1](https://developer.apple.com/documentation/pushkit)</sub>
+Respond to push notifications related to your app's complications, file providers, and VoIP services.
+
 
 # i
 
