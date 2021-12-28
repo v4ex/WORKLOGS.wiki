@@ -567,6 +567,8 @@ Apply computer vision algorithms to perform a variety of tasks on input images a
 ## 4. **VisionKit** <sub>[1](https://developer.apple.com/documentation/visionkit)</sub>
 Use the iOS camera to scan documents like those you capture in the Notes app.
 
+## 5. **Wallet Passes** <sub>[1](https://developer.apple.com/documentation/walletpasses)</sub>
+Create, distributes, and update passes for the Wallet app.
 
 # i
 
