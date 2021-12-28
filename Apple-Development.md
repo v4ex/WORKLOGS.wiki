@@ -301,6 +301,15 @@ Develop drivers for USB-based devices.
 Develop drivers for serial USB devices connected to your Mac.
 
 
+# V
+
+## 1. **Virtualization** <sub>[1](https://developer.apple.com/documenatation/virtualization)</sub>
+Create virtual machines and run macOS and Linux-based operating systems.
+
+## 2. **Vision** <sub>[1](https://developer.apple.com/documentation/vision)</sub>
+Apply computer vision algorithms to perform a variety of tasks on input images and video.
+
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
