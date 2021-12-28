@@ -492,7 +492,22 @@ Post content to supported social networking services, using standard system inte
 ## 17. **Sound Analysis** <sub>[1](https://developer.apple.com/documentation/soundanalysis)</sub>
 Classify various sounds by analyzing audio files or streams.
 
-## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
+## 18. **SiriKit Cloud Media** <sub>[1](https://developer.apple.com/documentation/sirikitcloudmedia)</sub>
+Stream music directly to HomePod speakers from your media service.
+
+## 19. **Speech** <sub>[1](https://developer.apple.com/documentation/speech)</sub>
+Perform speech recognition on live or prerecorded audio, receive transcriptions, alternative interpretations, and confidence levels of the results.
+
+## 20. **SpriteKit** <sub>[1](https://developer.apple.com/documentation/spritekit)</sub>
+Add high-performance 2D content with smooth animations to your app, or create a game with a high-level set of 2D game-based tools.
+
+## 21. **StoreKit** <sub>[1](https://developer.apple.com/documentation/storekit) [2](https://developer.apple.com/documentation/appstoreserverapi)</sub>
+Support in-app purchases and interactions with the App Store.
+
+## 22. **StoreKit Test** <sub>[1](https://developer.apple.com/documentation/storekittest)</sub>
+Create and automate tests in Xcode for your app's subscription and in-app purchase transactions.
+
+## 23. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
 
 
