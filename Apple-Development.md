@@ -292,6 +292,15 @@ Learn about changes to the tvOS SDK.
 Show common user interface elements from Apple TV in your native app.
 
 
+# U
+
+## 1. **USBDriverKit** <sub>[1](https://developer.apple.com/documentation/usbdriverkit)</sub>
+Develop drivers for USB-based devices.
+
+## 2. **USBSerialDriverKit** <sub>[1](https://developer.apple.com/documentation/usbserialdriverkit)</sub>
+Develop drivers for serial USB devices connected to your Mac.
+
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
