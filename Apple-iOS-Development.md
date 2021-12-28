@@ -526,6 +526,17 @@ Perform low-level file operations using type-safe APIs.
 Allow applications to access a device's network configuration settings. Determine the reachability of the device, such as whether Wi-Fi or cell connectivity are active.
 
 
+# T
+
+## 1. **TabularData** <sub>[1](https://developer.apple.com/documentation/TabularData)</sub>
+Import, organize, and prepare a table of data to train a machine learning model.
+
+## 2. **ThreadNetwork** <sub>[1](https://developer.apple.com/documentation/threadnetwork)</sub>
+Share credentials and choose a designated network for each home.
+
+
+
+
 # i
 
 ## 1. **iAd** <sub>[1](https://developer.apple.com/documentation/iad)</sub>
