@@ -225,6 +225,9 @@ Display and manage connections to Bluetooth peripherals in Swift Playgrounds.
 ## 4. **Playground Support** <sub>[1](https://developer.apple.com/documentation/playgroundsupport)</sub>
 Share playground data, manage live views, and control the execution of a playground.
 
+## 5. **Preference Panes** <sub>[1](https://developer.apple.com/documentation/preferencepanes)</sub>
+Integrate your app's custom preferences into the System Preferences app.
+
 
 # i
 
