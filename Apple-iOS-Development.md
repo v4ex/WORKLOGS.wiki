@@ -541,6 +541,12 @@ Share credentials and choose a designated network for each home.
 Construct and manage a graphical, event-driven user interface for your iOS or tvOS app.
 
 
+# U
+
+## 1. **Uniform Type Identifiers** <sub>[1](https://developer.apple.com/documentation/uniformtypeidentifiers)</sub>
+Provide uniform type identifiers (UTI) to identify types for files and data transfer.
+
+
 # i
 
 ## 1. **iAd** <sub>[1](https://developer.apple.com/documentation/iad)</sub>
