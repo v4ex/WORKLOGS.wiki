@@ -378,6 +378,10 @@ Analyze natural language text and deduce its language-specific metadata.
 ## 2. **Nearby Interaction** <sub>[1](https://developer.apple.com/documentation/nearbyinteraction)</sub>
 Locate and interact with nearby devices using identifiers, distance, and direction.
 
+## 3. **Network** <sub>[1](https://developer.apple.com/documentation/network)</sub>
+Create network connections to send and receive data using transport and security protocols.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
