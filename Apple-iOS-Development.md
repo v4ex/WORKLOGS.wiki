@@ -553,6 +553,15 @@ Push user-facing notifications to the user's device from a server, or generate t
 Customize the interface that displays local and remote notifications.
 
 
+# V
+
+## 1. **Video Subscriber Account** <sub>[1](https://developer.apple.com/documentation/videosubscriberaccount)</sub>
+Support TV provider and Apple TV app functionality.
+
+## 2. **Video Toolbox** <sub>[1](https://developer.apple.com/documentation/videotoolbox)</sub>
+Work directly with hardware-accelerated video encoding and decoding capabilities.
+
+
 # i
 
 ## 1. **iAd** <sub>[1](https://developer.apple.com/documentation/iad)</sub>
