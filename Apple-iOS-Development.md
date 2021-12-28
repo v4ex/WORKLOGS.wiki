@@ -331,6 +331,9 @@ Define and configure the appearance of shielding views.
 ## 3. **MapKit** <sub>[1](https://developer.apple.com/documentation/mapkit)</sub>
 Display map or satellite imagery within your app, call out points of interest, and determine placemark information for map coordinates.
 
+## 4. **Media Player** <sub>[1](https://developer.apple.com/documentation/mediaplayer)</sub>
+Find and play songs, audio podcasts, audio books, and more from within your app.
+
 
 # S
 
