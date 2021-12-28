@@ -418,6 +418,12 @@ Create dynamic audio experiences in your game or app that react to events and cu
 Work with image and video assets managed by the Photos app, including those from iCloud Photos and Live Photos.
 
 
+# Q
+
+## 1. **QuickLook** <sub>[1](https://developer.apple.com/documentation/quicklook)</sub>
+Create previews of files to use inside your app, or perform simple edits on previews.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
