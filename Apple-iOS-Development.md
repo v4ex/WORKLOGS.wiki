@@ -355,6 +355,9 @@ Build, compile, and execute customized multidimensional compute graphs for linea
 ## 11. **MetalKit** <sub>[1](https://developer.apple.com/documentation/metalkit)</sub>
 Build Metal apps quicker and easier using a common set of utility classes.
 
+## 12. **MetricKit** <sub>[1](https://developer.apple.com/documentation/metrickit)</sub>
+Aggregate and analyze per-device reports on exception and crash diagnostics and on power and performance metrics.
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
