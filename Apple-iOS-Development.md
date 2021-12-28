@@ -570,6 +570,17 @@ Use the iOS camera to scan documents like those you capture in the Notes app.
 ## 5. **Wallet Passes** <sub>[1](https://developer.apple.com/documentation/walletpasses)</sub>
 Create, distributes, and update passes for the Wallet app.
 
+## 6. **Watch Connectivity** <sub>[1](https://develoepr.apple.com/documentation/watchconnectivity)</sub>
+Implement two-way communication between an iOS app and its paired watchOS app.
+
+## 7. **WatchKit** <sub>[1](https://developer.apple.com/documentation/watchkit)</sub>
+Build apps that leverage watchOS features like background tasks, extended runtime sessions, and access to the Digital Crown.
+
+## 8. **watchOS Release Notes** <sub>[1](https://developer.apple.com/documentation/watchos-release-notes)</sub>
+Learn about changes to the watchOS SDK.
+
+
+
 # i
 
 ## 1. **iAd** <sub>[1](https://developer.apple.com/documentation/iad)</sub>
