@@ -241,6 +241,15 @@ Respond to push notifications related to your app's complications, file provider
 Allow users to browse, edit, and save images, using slideshows and Core Image filters.
 
 
+# R
+
+
+# S
+
+## 1. **Safari App Extensions** <sub>[1](https://developer.apple.com/documentation/sarariservices/safari_app_extentions)</sub>
+Learn how Safari app extensions extend the web-browsing experience in Safari by leveraging web technologies and native code.
+
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
