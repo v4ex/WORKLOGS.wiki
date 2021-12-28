@@ -15,7 +15,10 @@ https://resources.workable.com/hr-terms/c-level-executive
 
 
 ## 1. CEO - Chief Executive Officer
-https://resources.workable.com/hr-terms/c-level-executive
+- https://resources.workable.com/hr-terms/c-level-executive
+- https://zety.com/blog/ceo-resume-example
+- https://www.indeed.com/career-advice/resumes-cover-letters/ceo-resume-examples
+- https://novoresume.com/career-blog/ceo-resume
 
 This is the highest-ranking role in a company. CEOs oversee all business operations and decisions and are responsible for the success of the organization. All other C-suite executives report to the CEO. In some cases, the founder or co-founder of the company serves as the CEO.
 
