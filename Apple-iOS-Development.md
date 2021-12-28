@@ -507,8 +507,23 @@ Support in-app purchases and interactions with the App Store.
 ## 22. **StoreKit Test** <sub>[1](https://developer.apple.com/documentation/storekittest)</sub>
 Create and automate tests in Xcode for your app's subscription and in-app purchase transactions.
 
-## 23. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
+## 23. **Swift** <sub>[1](https://developer.apple.com/documentation/swift)</sub>
+Build apps using a powerful open language.
+
+## 24. **Swift Packages** <sub>[1](https://developer.apple.com/documentation/swift_packages)</sub>
+Create reusable code, organize it in a lightweight way, and share it across Xcode projects and with other developers.
+
+## 25. **Swift Playgrounds** <sub>[1](https://developer.apple.com/documentation/swift_playgrounds)</sub>
+Create interactive learning experiences for the Swift playgrounds app.
+
+## 26. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
+
+## 27. **System** <sub>[1](https://developer.apple.com/documentation/System)</sub>
+Perform low-level file operations using type-safe APIs.
+
+## 28. **System Configuration** <sub>[1](https://developer.apple.com/documentation/systemconfiguration)</sub>
+Allow applications to access a device's network configuration settings. Determine the reachability of the device, such as whether Wi-Fi or cell connectivity are active.
 
 
 # i
