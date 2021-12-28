@@ -207,6 +207,9 @@ Develop drivers for Ethernet networking devices.
 ## 2. ~**NewsstandKit**~ <sub>[1](https://developer.apple.com/documentation/newsstandkit)</sub>
 Browse and download newspaper and magazine assets in the background.
 
+## 3. ~**Notification Center**~ <sub>[1](https://developer.apple.com/documentation/notificationcenter)</sub>
+Create and manage widgets for the Today view.
+
 
 # i
 
