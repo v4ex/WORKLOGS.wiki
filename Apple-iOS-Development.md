@@ -328,6 +328,9 @@ Access and change settings with your app while maintaining user privacy and cont
 ## 2. **ManagedSettingsUI** <sub>[1](https://developer.apple.com/documentation/ManagedSettingsUI)</sub>
 Define and configure the appearance of shielding views.
 
+## 3. **MapKit** <sub>[1](https://developer.apple.com/documentation/mapkit)</sub>
+Display map or satellite imagery within your app, call out points of interest, and determine placemark information for map coordinates.
+
 
 # S
 
