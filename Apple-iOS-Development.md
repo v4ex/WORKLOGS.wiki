@@ -393,6 +393,8 @@ Gain low-level access to the Objective-C runtime and the Objective-C root types.
 ## 2. ~**OPenGL ES**~ <sub>[1](https://developer.apple.com/documentation/opengles)</sub>
 Create 3D and 2D graphics effects with this compact, efficient subset of OpenGL.
 
+## 3. **os** <sub>[1](https://developer.apple.com/documentation/os)</sub>
+Coordinate the scheduling and synchronization of your app's tasks, and log information to the console to diagnose issues.
 
 # S
 
