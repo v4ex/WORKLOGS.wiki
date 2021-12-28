@@ -228,6 +228,9 @@ Share playground data, manage live views, and control the execution of a playgro
 ## 5. **Preference Panes** <sub>[1](https://developer.apple.com/documentation/preferencepanes)</sub>
 Integrate your app's custom preferences into the System Preferences app.
 
+## 6. **Professional Video Applications** <sub>[1](https://developer.apple.com/documentation/professional_video_applications)</sub>
+Exchange data with Final Cut Pro, and create effects plugins for Final Cut Pro and Motion.
+
 
 # i
 
