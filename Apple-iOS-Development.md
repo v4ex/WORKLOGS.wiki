@@ -370,6 +370,12 @@ Support peer-to-peer connectivity and the discovery of nearby devices.
 ## 16. **MusicKit** <sub>[1](https://developer.apple.com/documentation/MusicKit)</sub>
 Integrate your app with Apple Music.
 
+# N
+
+## 1. **Natural Language** <sub>[1](https://developer.apple.com/documentation/naturallanguage)</sub>
+Analyze natural language text and deduce its language-specific metadata.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
