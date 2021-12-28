@@ -189,6 +189,8 @@ Embed interactive Apple maps on your website, annotate points of interest, and p
 ## 4. **Maps Web Snapshots** <sub>[1](https://developer.apple.com/documentation/snapshots)</sub>
 Create a static image of a map from a URL.
 
+## 5. **Media Accessibility** <sub>[1](https://developer.apple.com/documentation/mediaaccessibility)</sub>
+Coordinate the presentation of closed-captioned data for your app's media files.
 
 # i
 
