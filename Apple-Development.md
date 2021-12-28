@@ -255,8 +255,8 @@ Learn about changes for safari for iOS and macOS, Web Inspector, WebKit view for
 ## 3. **Screen Saver** <sub>[1](https://developer.apple.com/documentation/screensaver)</sub>
 Animate screen savers, and interact with screen saver infrastructure. Use functions that help you produce random values and centering rectangles.
 
-## 4. **Screen Time** <sub>[1](https://developer.apple.com/documentation/screentime)</sub>
-Share and manage web-usage data, and observe changes made by parent or guardian.
+## 4. **Scripting Bridge** <sub>[1](https://developer.apple.com/documentation/scriptingbridge)</sub>
+Automate scriptable apps by sending and receiving Apple events.
 
 
 # i
