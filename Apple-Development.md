@@ -183,6 +183,9 @@ Create a version of your iPad app that users can run on a Mac device.
 ## 2. MailKit <sub>[1](https://developer.apple.com/documentation/mailkit)</sub>
 Secure, customize, and act on email messages that users send and receive.
 
+## 3. **MapKit JS** <sub>[1](https://developer.apple.com/documentation/mapkitjs)</sub>
+Embed interactive Apple maps on your website, annotate points of interest, and perform geo-related searches.
+
 
 # i
 
