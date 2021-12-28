@@ -270,6 +270,9 @@ Provide user interface elements for security features such as authorization, acc
 ## 8. **SerialDriverKit** <sub>[1](https://develoepr.apple.com/documentation/serialdriverkit)</sub>
 Develop drivers for serial I/O devices connected to your Mac.
 
+## 9. **SiriKit Cloud Media** <sub>[1](https://developer.apple.com/documentation/sirikitcloudmedia)</sub>
+Stream music directly to HomePod speakers from your media service.
+
 
 # i
 
