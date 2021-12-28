@@ -340,6 +340,13 @@ Enable users to configure HomePod speakers to stream music directly from your me
 ## 6. **Message UI** <sub>[1](https://developer.apple.com/documentation/messageui)</sub>
 Create a user interface for composing email and text messages, so users can edit and send messages without leaving your app.
 
+## 7. **Messages** <sub>[1](https://developer.apple.com/documentation/messages)</sub>
+Create app extensions that allow users to send text, stickers, media files and interactive messages.
+
+## 8. **Metal** <sub>[1](https://developer.apple.com/documentation/metal)</sub>
+Render advanced 3D graphics and perform data-parallel computations using graphics processors.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
