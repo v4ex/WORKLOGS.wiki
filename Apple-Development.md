@@ -204,6 +204,9 @@ Add an Apple Music player to your web app.
 ## 1. **NetworkingDriverKit** <sub>[1](https://developer.apple.com/documentation/networkingdriverkit)</sub>
 Develop drivers for Ethernet networking devices.
 
+## 2. ~**NewsstandKit**~ <sub>[1](https://developer.apple.com/documentation/newsstandkit)</sub>
+Browse and download newspaper and magazine assets in the background.
+
 
 # i
 
