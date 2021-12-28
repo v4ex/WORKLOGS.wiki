@@ -483,6 +483,12 @@ Empower users to interact with their devices through voice, intelligent suggesti
 ## 14. **SiriKit Cloud Media** <sub>[1](https://developer.apple.com/documentation/sirikitcloudmedia)</sub>
 Stream music directly to HomePod speakers from your media service.
 
+## 15. **SMS and Call Reporting** <sub>[1](https://developer.apple.com/documentation/sms_and_call_reporting)</sub>
+Create extensions to manage and report unwanted SMS messages and spam calls.
+
+## 16. **Social** <sub>[1](https://developer.apple.com/documentation/social)</sub>
+Post content to supported social networking services, using standard system interfaces.
+
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
 
