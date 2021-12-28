@@ -12,3 +12,10 @@ https://developer.apple.com/design/human-interface-guidelines/ios/overview/theme
 9. Interface elements
 10. Important content
 11. Interactivity
+12. User understanding
+13. Screen
+14. Blur
+15. Bezels
+16. Color Gradients
+17. Shadows
+18. Context
