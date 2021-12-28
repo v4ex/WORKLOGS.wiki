@@ -270,6 +270,9 @@ Provide user interface elements for security features such as authorization, acc
 ## 8. **SerialDriverKit** <sub>[1](https://develoepr.apple.com/documentation/serialdriverkit)</sub>
 Develop drivers for serial I/O devices connected to your Mac.
 
+## 9. **System Extensions** <sub>[1](https://developer.apple.com/documentation/systemextensions)</sub>
+Install and manage user space code that extends the capabilities of macOS.
+
 
 # i
 
