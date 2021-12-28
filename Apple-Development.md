@@ -192,6 +192,9 @@ Create a static image of a map from a URL.
 ## 5. **Media Accessibility** <sub>[1](https://developer.apple.com/documentation/mediaaccessibility)</sub>
 Coordinate the presentation of closed-captioned data for your app's media files.
 
+## 6. ~**Media Library**~ <sub>[1](https://developer.apple.com/documentation/medialibrary)</sub>
+Access read-only collection of the user's multimedia content.
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
