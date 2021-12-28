@@ -400,6 +400,12 @@ Coordinate the scheduling and synchronization of your app's tasks, and log infor
 A unified logging system for the reading of historical data.
 
 
+# P
+
+## 1. **PassKit (Apple Pay and Wallet)** <sub>[1](https://developer.apple.com/documentation/passkit)</sub>
+Process Apple Pay payments in your app, and create and distribute passes for the Wallet app.
+
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
