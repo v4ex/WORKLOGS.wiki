@@ -426,6 +426,18 @@ Create previews of files to use inside your app, or perform simple edits on prev
 ## 2. **QuickLook Thumbnailing** <sub>[1](https://developer.apple.com/documentation/quicklookthumbnailing)</sub>
 Generate thumbnails for common file types and add a Thumbnail Extension to your app to enable others to create thumbnails of your custom files.
 
+## 3. **QuickLookUI** <sub>[1](https://developer.apple.com/documentation/quicklookui)</sub>
+Create previews of files to use inside your macOS app.
+
+
+# R
+
+## 1. **RealityKit** <sub>[1](https://developer.apple.com/documentation/realitykit)</sub>
+Simulate and render 3D content for use in your augmented reality apps.
+
+## 2. **ReplayKit** <sub>[1](https://developer.apple.com/documentation/replaykit)</sub>
+Record or stream video from the screen, and audio from the app and microphone.
+
 
 # S
 
