@@ -349,6 +349,9 @@ Render advanced 3D graphics and perform data-parallel computations using graphic
 ## 9. **Metal Performance Shaders** <sub>[1](https://developer.apple.com/documentation/metalperformanceshaders)</sub>
 Optimize graphics and compute performance with kernels that are fine-tuned for the unique characteristics of each Metal GPU family.
 
+## 10. **Metal Performance Shaders Graph** <sub>[1](https://developer.apple.com/documentation/metalperformanceshadersgraph)</sub>
+Build, compile, and execute customized multidimensional compute graphs for linear algebra, machine learning, computer vision, and other similar domains.
+
 
 # S
 
