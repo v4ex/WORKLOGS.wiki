@@ -471,6 +471,15 @@ Find information about a specific audio recording when a segment of that recordi
 ## 10. **Sign in with Apple** <sub>[1](https://developer.apple.com/documentation/sign_in_with_apple)</sub>
 Provide users the ability to sign in to your apps and websites using their Apple ID.
 
+## 11. **simd** <sub>[1](https://developer.apple.com/documentation/accelerate/simd)</sub>
+Perform computations on small vectors and matrices.
+
+## 12. **Siri Event Suggestions Markup** <sub>[1](https://developer.apple.com/documentation/sirieventsuggestionsmarkup)</sub>
+Update users' calendars and inform suggests from Siri with reservation data embedded in email and webpages.
+
+# 13. **SiriKit** <sub>[1](https://developer.apple.com/documentation/sirikit)</sub>
+Empower users to interact with their devices through voice, intelligent suggestions, and personalized workflows.
+
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
 
