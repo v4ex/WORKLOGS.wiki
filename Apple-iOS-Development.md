@@ -456,6 +456,9 @@ Create 3D games and add 3D content to apps using high-level scene descriptions. 
 ## 5. **Screen Time** <sub>[1](https://developer.apple.com/documentation/screentime)</sub>
 Share and manage web-usage data, and observe changes made by parent or guardian.
 
+## 6. **Security** <sub>[1](https://developer.apple.com/documentation/security)</sub>
+Secure the data your app manages, and control access to your app.
+
 
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
