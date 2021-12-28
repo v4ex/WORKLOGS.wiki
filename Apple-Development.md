@@ -195,6 +195,9 @@ Coordinate the presentation of closed-captioned data for your app's media files.
 ## 6. ~**Media Library**~ <sub>[1](https://developer.apple.com/documentation/medialibrary)</sub>
 Access read-only collection of the user's multimedia content.
 
+## 7. **MusicKit JS** <sub>[1](https://developer.apple.com/documentation/musickitjs)</sub>
+Add an Apple Music player to your web app.
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
