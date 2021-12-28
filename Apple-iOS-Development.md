@@ -408,6 +408,9 @@ Process Apple Pay payments in your app, and create and distribute passes for the
 ## 2. **PDFKit** <sub>[1](https://developer.apple.com/documentation/pdfkit)</sub>
 Display and manipulate PDF documents in your apps.
 
+## 3. **PencilKit** <sub>[1](https://developer.apple.com/documentation/pencilkit)</sub>
+Capture touch and Apple Pencil input as a drawing, and display that content from your app.
+
 
 # S
 
