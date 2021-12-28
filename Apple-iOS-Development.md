@@ -364,6 +364,9 @@ Accelerate training and validation of neural networks across the CPU and one or 
 ## 14. **Model I/O** <sub>[1](https://developer.apple.com/documentation/modelio)</sub>
 Import, export, and manipulate 3D models using a common infrastructure that integrates MetalKit, GLKit, and SceneKit.
 
+## 15. **Multipeer Connectivity** <sub>[1](https://developer.apple.com/documentation/multipeerconnectivity)</sub>
+Support peer-to-peer connectivity and the discovery of nearby devices.
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
