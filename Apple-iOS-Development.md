@@ -450,6 +450,9 @@ Learn about changes for safari for iOS and macOS, Web Inspector, WebKit view for
 ## 3. **Safari Services** <sub>[1](https://developer.apple.com/documentation/safariservices)</sub>
 Enable web views and services in your app.
 
+## 4. **SceneKit** <sub>[1](https://developer.apple.com/documentation/scenekit)</sub>
+Create 3D games and add 3D content to apps using high-level scene descriptions. Easily add animations, physics simulation, particle effects, and realistic physically based rendering.
+
 
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
