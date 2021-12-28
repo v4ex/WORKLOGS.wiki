@@ -252,6 +252,12 @@ Learn how Safari app extensions extend the web-browsing experience in Safari by 
 ## 2. **Safari Release Notes** <sub>[1](https://developer.apple.com/documentation/safari-release-notes)</sub>
 Learn about changes for safari for iOS and macOS, Web Inspector, WebKit view for iOS and macOS, and Safari view for iOS.
 
+## 3. **Screen Saver** <sub>[1](https://developer.apple.com/documentation/screensaver)</sub>
+Animate screen savers, and interact with screen saver infrastructure. Use functions that help you produce random values and centering rectangles.
+
+## 4. **Screen Time** <sub>[1](https://developer.apple.com/documentation/screentime)</sub>
+Share and manage web-usage data, and observe changes made by parent or guardian.
+
 
 # i
 
