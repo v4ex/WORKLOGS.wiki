@@ -337,6 +337,9 @@ Find and play songs, audio podcasts, audio books, and more from within your app.
 ## 5. **Media Setup** <sub>[1](https://developer.apple.com/documentation/mediasetup)</sub>
 Enable users to configure HomePod speakers to stream music directly from your media service.
 
+## 6. **Message UI** <sub>[1](https://developer.apple.com/documentation/messageui)</sub>
+Create a user interface for composing email and text messages, so users can edit and send messages without leaving your app.
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
