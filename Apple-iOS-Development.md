@@ -367,6 +367,9 @@ Import, export, and manipulate 3D models using a common infrastructure that inte
 ## 15. **Multipeer Connectivity** <sub>[1](https://developer.apple.com/documentation/multipeerconnectivity)</sub>
 Support peer-to-peer connectivity and the discovery of nearby devices.
 
+## 16. **MusicKit** <sub>[1](https://developer.apple.com/documentation/MusicKit)</sub>
+Integrate your app with Apple Music.
+
 # S
 
 ## 1. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
