@@ -465,6 +465,9 @@ Retrieve data and derived metrics from an iPhone's sensors, or from a paired App
 ## 8. **Service Management** <sub>[1](https://developer.apple.com/documentation/servicemanagement)</sub>
 Load and unload launchd services, and read and modify launchd dictionaries from within an app.
 
+## 9. **ShazamKit** <sub>[1](https://developer.apple.com/documentaiton/shazamkit)</sub>
+Find information about a specific audio recording when a segment of that recording is part of captured sound.
+
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
 
