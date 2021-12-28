@@ -235,6 +235,12 @@ Exchange data with Final Cut Pro, and create effects plugins for Final Cut Pro a
 Respond to push notifications related to your app's complications, file providers, and VoIP services.
 
 
+# Q
+
+## 1. **Quartz** <sub>[1](https://developer.apple.com/documentation/quartz)</sub>
+Allow users to browse, edit, and save images, using slideshows and Core Image filters.
+
+
 # i
 
 ## 1. iTunes Library <sub>[1](https://developer.apple.com/documentation/iousbhost)</sub>
