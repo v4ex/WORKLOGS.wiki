@@ -309,10 +309,8 @@ Create virtual machines and run macOS and Linux-based operating systems.
 
 # X
 
-
-
-
-
+## 1. **XPC** <sub>[1](https://developer.apple.com/documentation/xpc)</sub>
+Access a low-level interprocess communication mechanism.
 
 
 # i
