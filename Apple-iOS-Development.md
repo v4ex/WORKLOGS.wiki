@@ -381,6 +381,8 @@ Locate and interact with nearby devices using identifiers, distance, and directi
 ## 3. **Network** <sub>[1](https://developer.apple.com/documentation/network)</sub>
 Create network connections to send and receive data using transport and security protocols.
 
+## 4. **Network Extension** <sub>[1](https://developer.apple.com/documentation/networkextension)</sub>
+Customize and extend core networking features.
 
 # S
 
