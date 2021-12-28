@@ -489,6 +489,9 @@ Create extensions to manage and report unwanted SMS messages and spam calls.
 ## 16. **Social** <sub>[1](https://developer.apple.com/documentation/social)</sub>
 Post content to supported social networking services, using standard system interfaces.
 
+## 17. **Sound Analysis** <sub>[1](https://developer.apple.com/documentation/soundanalysis)</sub>
+Classify various sounds by analyzing audio files or streams.
+
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
 
