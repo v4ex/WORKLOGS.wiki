@@ -264,6 +264,9 @@ Develop drivers for SCSI protocol-based devices.
 ## 6. **Security Foundation** <sub>[1](https://developer.apple.com/documentation/securityfoundation)</sub>
 Restrict a user's access to particular features in your Mac app or daemon.
 
+## 7. **Security Interface8* <sub>[1](https://developer.apple.com/documentation/securityinterface)</sub>
+Provide user interface elements for security features such as authorization, access to digital certificates, and access to items in keychains.
+
 
 # i
 
