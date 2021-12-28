@@ -462,6 +462,9 @@ Secure the data your app manages, and control access to your app.
 ## 7. **SensorKit** <sub>[1](https://developer.apple.com/documentation/sensorkit)</sub>
 Retrieve data and derived metrics from an iPhone's sensors, or from a paired Apple Watch.
 
+## 8. **Service Management** <sub>[1](https://developer.apple.com/documentation/servicemanagement)</sub>
+Load and unload launchd services, and read and modify launchd dictionaries from within an app.
+
 ## n. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
 Declare the user interface and behavior for your app on every platform.
 
