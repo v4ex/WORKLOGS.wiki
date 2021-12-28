@@ -603,6 +603,9 @@ Learn about changes to Xcode.
 ## 4. **XcodeKit** <sub>[1](https://developer.apple.com/documentation/xcodekit)</sub>
 Create extensions to add commands to the Xcode source editor.
 
+## 5. **XCTest** <sub>[1](https://developer.apple.com/documentation/xctest)</sub>
+Create and run unit tests, performance tests, and UI tests for your Xcode project.
+
 
 # i
 
