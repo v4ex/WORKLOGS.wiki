@@ -8,6 +8,13 @@ struct Int
   * Decodable
   * Encodable
   * FixedWidthInteger
+    - BinaryInteger
+      * CustomStringConvertible
+      * Hashable
+      * Numeric
+      * Strideable
+    - LosslessStringConvertible
+      * CustomStringConvertible
   * Hashable
   * MLDataValueConvertible
   * MLIdentifier
