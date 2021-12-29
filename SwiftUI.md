@@ -2,15 +2,15 @@
 - https://developer.apple.com/sf-symbols/
 
 
-# App
+# 1. App
 - https://developer.apple.com/documentation/swiftui/app-structure-and-behavior
 - https://developer.apple.com/documentation/swiftui/app
 
-## Scene
+## 1.1. Scene
 https://developer.apple.com/documentation/swiftui/scene
 
-### WindowGroup
+### 1.1.1. WindowGroup
 https://developer.apple.com/documentation/swiftui/windowgroup
 
-### DocumentGroup
+### 1.1.2. DocumentGroup
 https://developer.apple.com/documentation/swiftui/documentgroup
