@@ -21,6 +21,7 @@ struct Int
     - LosslessStringConvertible
       * CustomStringConvertible
   * Hashable
+    - Equatable
   * MLDataValueConvertible
   * MLIdentifier
   * SIMDScalar
