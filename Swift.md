@@ -186,9 +186,10 @@
 ## s
 1. *self* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID238)</sub>
 2. *set*
-3. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
-4. *struct*
-5. *subscript*
+3. *some* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/OpaqueTypes.html) [2](https://stackoverflow.com/questions/56433665/what-is-the-some-keyword-in-swiftui) [3](https://www.vadimbulavin.com/opaque-return-types-and-the-some-keyword-in-swift/)</sub>
+4. *static* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Methods.html#ID241)</sub>
+5. *struct*
+6. *subscript*
 
 ## t
 1. *throw*
