@@ -23,6 +23,8 @@
 1. *@Binding*
 ### @E
 1. *@EnvironmentObject*
+### @F
+1. *@FetchRequest*
 ### @G
 1. *@GKInspectable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID586)</sub>
 ### @I
