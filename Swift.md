@@ -1,7 +1,6 @@
 * https://www.swift.org/
 * https://github.com/apple/swift
 * https://developer.apple.com/documentation/swift/swift_standard_library
-* https://cocoapods.org
 
 
 # Object
