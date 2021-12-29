@@ -139,7 +139,7 @@
 ## e
 1. *else*
 2. *enum*
-3. *extension*
+3. *extension* <sub>[n](https://docs.swift.org/swift-book/LanguageGuide/Generics.html)</sub>
 4. *extension-where*
 
 ## f
