@@ -11,8 +11,13 @@ struct Int
     - BinaryInteger
       * CustomStringConvertible
       * Hashable
+        - Equatable
       * Numeric
+        - AdditiveArithmetic
+        - ExpressibleByIntegerLiteral
       * Strideable
+        - Comparable
+          * Equatable
     - LosslessStringConvertible
       * CustomStringConvertible
   * Hashable
