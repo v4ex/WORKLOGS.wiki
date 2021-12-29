@@ -14,6 +14,10 @@ struct Int
   * SIMDScalar
   * SignedInteger
     - BinaryInteger
+      * CustomStringConvertible
+      * Hashable
+      * Numeric
+      * Strideable
     - SignedNumeric
 
 
