@@ -158,6 +158,7 @@
 4. *infix* operator
 5. *init()* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)</sub>
 6. *init?()*
+7, *inout* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Functions.html#ID173)</sub>
 7. *internal*
 
 # l
