@@ -516,7 +516,7 @@ Create reusable code, organize it in a lightweight way, and share it across Xcod
 ## 25. **Swift Playgrounds** <sub>[1](https://developer.apple.com/documentation/swift_playgrounds)</sub>
 Create interactive learning experiences for the Swift playgrounds app.
 
-## 26. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI)</sub>
+## 26. **SwiftUI** <sub>[1](https://developer.apple.com/documentation/SwiftUI) [2](https://github.com/v4ex/WORKLOGS/wiki/SwiftUI) [3](https://developer.apple.com/xcode/swiftui/)</sub>
 Declare the user interface and behavior for your app on every platform.
 
 ## 27. **System** <sub>[1](https://developer.apple.com/documentation/System)</sub>
