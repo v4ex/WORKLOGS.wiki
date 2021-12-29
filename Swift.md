@@ -26,11 +26,12 @@
 ### @G
 1. *@GKInspectable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID586)</sub>
 ### @I
-1. *@IBAction*
+1. *@IBAction* <sub>[1](https://nshipster.com/ibaction-iboutlet-iboutletcollection/)</sub>
 2. *@IBSegueAction*
-3. *@IBOutlet*
-4. *@IBDesignable*
-5. *@IBInspectable*
+3. *@IBOutlet* <sub>[1](https://nshipster.com/ibaction-iboutlet-iboutletcollection/)</sub>
+4. *@IBOutletCollection* <sub>[1](https://nshipster.com/ibaction-iboutlet-iboutletcollection/)</sub>
+5. *@IBDesignable*
+6. *@IBInspectable*
 ### @N
 1. *@NSApplicationMain* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID589)</sub>
 2. *@NSCopying* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID590)</sub>
