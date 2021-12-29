@@ -22,18 +22,19 @@
 ### @B
 1. *@Binding*
 ### @E
-1. *@EnvironmentObject*
+1. *@Environment*
+2. *@EnvironmentObject*
 ### @F
 1. *@FetchRequest*
 ### @G
 1. *@GKInspectable* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID586)</sub>
 ### @I
-1. *@IBAction* <sub>[1](https://nshipster.com/ibaction-iboutlet-iboutletcollection/)</sub>
-2. *@IBSegueAction*
-3. *@IBOutlet* <sub>[1](https://nshipster.com/ibaction-iboutlet-iboutletcollection/)</sub>
-4. *@IBOutletCollection* <sub>[1](https://nshipster.com/ibaction-iboutlet-iboutletcollection/)</sub>
-5. *@IBDesignable*
-6. *@IBInspectable*
+1. *@IBAction* <sub>Objective-C, Storyboard</sub> <sub>[1](https://nshipster.com/ibaction-iboutlet-iboutletcollection/)</sub>
+2. *@IBSegueAction* <sub>Objective-C, Storyboard</sub>
+3. *@IBOutlet* <sub>Objective-C, Storyboard</sub> <sub>[1](https://nshipster.com/ibaction-iboutlet-iboutletcollection/)</sub>
+4. *@IBOutletCollection* <sub>Objective-C, Storyboard</sub> <sub>[1](https://nshipster.com/ibaction-iboutlet-iboutletcollection/)</sub>
+5. *@IBDesignable* <sub>Objective-C, Storyboard</sub>
+6. *@IBInspectable* <sub>Objective-C, Storyboard</sub>
 ### @N
 1. *@NSApplicationMain* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID589)</sub>
 2. *@NSCopying* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID590)</sub>
