@@ -1,4 +1,25 @@
-# I
+1. Class
+2. Extension
+3. Generics
+4. Protocol
+5. Struct
+
+# 1. Class
+
+
+# 2. Extension
+
+
+# 3. Protocol
+
+
+# 4. Struct
+
+
+
+# Types
+
+## I
 
 struct Int
   * BindableData
@@ -34,6 +55,6 @@ struct Int
     - SignedNumeric
 
 
-# U
+## U
 
 UInt32
