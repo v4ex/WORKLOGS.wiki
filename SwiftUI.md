@@ -12,9 +12,12 @@
 - https://developer.apple.com/documentation/swiftui/app
 - https://www.vadimbulavin.com/opaque-return-types-and-the-some-keyword-in-swift/
 
+A type that represents the structure and behavior of an app.
 
 # 2. Scene
 https://developer.apple.com/documentation/swiftui/scene
+
+
 
 ## 2.1. WindowGroup
 https://developer.apple.com/documentation/swiftui/windowgroup
@@ -25,3 +28,5 @@ https://developer.apple.com/documentation/swiftui/documentgroup
 
 # 3. View
 https://developer.apple.com/documentation/swiftui/view
+
+A type that represents a part of your app's interface and provide modifiers that you use to configure views.
