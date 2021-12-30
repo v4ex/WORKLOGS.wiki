@@ -123,6 +123,9 @@
 2. *associatedtype*
 3. *await*
 
+### 2. *associatedtype*
+https://docs.swift.org/swift-book/LanguageGuide/Generics.html#ID189
+
 ## b
 1. *break*
 
