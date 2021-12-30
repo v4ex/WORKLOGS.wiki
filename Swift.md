@@ -97,6 +97,9 @@
 ## F
 1. Function <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Functions.html)</sub>
 
+## G
+1. Generics <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/Generics.html)</sub>
+
 ## I
 1. Initialization
 2. Initializer
