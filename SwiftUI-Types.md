@@ -1,33 +1,26 @@
-# SwiftUI Types
-**Protocols**
-1. InsettableShape
-2. Shape
-3. View
+* DynamicViewContent https://developer.apple.com/documentation/swiftui/dynamicviewcontent
+  - View
 
-**Struct**
-1. HStack
-2. VStack
-3. ZStack
+* InsettableShape https://developer.apple.com/documentation/swiftui/insettableshape
+  - Animatable
+  - Shape
+  - View
 
+* NSViewControllerRepresentable https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable
+  - View
 
-# Protocols
+* NSViewRepresentable https://developer.apple.com/documentation/swiftui/nsviewrepresentable
+  - View
 
-## InsettableShape
-https://developer.apple.com/documentation/swiftui/insettableshape
-
-
-## Shape
-https://developer.apple.com/documentation/swiftui/shape
-
-* Shape
+* Shape https://developer.apple.com/documentation/swiftui/shape
   - Animatable
   - View
 
+* UIViewControllerRepresentable https://developer.apple.com/documentation/swiftui/uiviewcontrollerrepresentable
+  - View
 
-## View
-https://developer.apple.com/documentation/swiftui/view
+* UIViewRepresentable https://developer.apple.com/documentation/swiftui/uiviewrepresentable
+  - View
 
-* View
-  - 
-
-
+* WKInterfaceObjectRepresentable https://developer.apple.com/documentation/swiftui/wkinterfaceobjectrepresentable
+  - View
