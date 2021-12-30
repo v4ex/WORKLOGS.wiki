@@ -1,5 +1,6 @@
 - https://developer.apple.com/xcode/swiftui/
 - https://developer.apple.com/sf-symbols/
+- https://developer.apple.com/documentation/swiftui/state-and-data-flow
 
 
 # 1. App
