@@ -81,58 +81,54 @@ struct MyView: View {
 * 3.37. Image
 * 3.38. Label
 * 3.39. LabelStyleConfiguration.Icon
-LabelStyleConfiguration.Title
-LazyHGrid
-LazyHStack
-LazyVGrid
-LazyVStack
-LinearGradient
-Link
-List
-Menu
-MenuButton
-MenuStyleConfiguration.Content
-MenuStyleConfiguration.Label
-ModifiedContent
-Conforms when Content conforms to View and Modifier conforms to ViewModifier.
-NavigationLink
-NavigationView
-OffsetShape
-OutlineGroup
-Conforms when Data conforms to RandomAccessCollection, ID conforms to Hashable, Parent conforms to View, Leaf conforms to View, and Subgroup conforms to View.
-OutlineSubgroupChildren
-PasteButton
-Path
-Picker
-PrimitiveButtonStyleConfiguration.Label
-ProgressView
-ProgressViewStyleConfiguration.CurrentValueLabel
-ProgressViewStyleConfiguration.Label
-RadialGradient
-Rectangle
-RotatedShape
-RoundedRectangle
-ScaledShape
-ScrollView
-ScrollViewReader
-Section
-Conforms when Parent conforms to View, Content conforms to View, and Footer conforms to View.
-SecureField
-Slider
-Spacer
-Stepper
-SubscriptionView
-TabView
-Table
-Text
-TextEditor
-TextField
-TimelineView
-Conforms when Schedule conforms to TimelineSchedule and Content conforms to View.
-Toggle
-ToggleStyleConfiguration.Label
-TransformedShape
-TupleView
-VSplitView
-VStack
-ZStack
+* 3.40. LabelStyleConfiguration.Title
+* 3.41. LazyHGrid
+* 3.42. LazyHStack
+* 3.43. LazyVGrid
+* 3.44. LazyVStack
+* 3.45. LinearGradient
+* 3.46. Link
+* 3.47. List
+* 3.48. Menu
+* 3.49. MenuButton
+* 3.50. MenuStyleConfiguration.Content
+* 3.51. MenuStyleConfiguration.Label
+* 3.52. ModifiedContent <sub>Conforms when Content conforms to View and Modifier conforms to ViewModifier.</sub>
+* 3.53. NavigationLink
+* 3.54. NavigationView
+* 3.55, OffsetShape
+* 3.56. OutlineGroup <sub>Conforms when Data conforms to RandomAccessCollection, ID conforms to Hashable, Parent conforms to View, Leaf conforms to View, and Subgroup conforms to View.</sub>
+* 3.57. OutlineSubgroupChildren
+* 3.58. PasteButton
+* 3.59. Path
+* 3.60. Picker
+* 3.61. PrimitiveButtonStyleConfiguration.Label
+* 3.62. ProgressView
+* 3.63. ProgressViewStyleConfiguration.CurrentValueLabel
+* 3.64. ProgressViewStyleConfiguration.Label
+* 3.65. RadialGradient
+* 3.66. Rectangle
+* 3.67. RotatedShape
+* 3.68. RoundedRectangle
+* 3.69. ScaledShape
+* 3.70. ScrollView
+* 3.71. ScrollViewReader
+* 3.72. Section <sub>Conforms when Parent conforms to View, Content conforms to View, and Footer conforms to View.</sub>
+* 3.73. SecureField
+* 3.74. Slider
+* 3.75. Spacer
+* 3.76. Stepper
+* 3.77. SubscriptionView
+* 3.78. TabView
+* 3.79. Table
+* 3.80. Text
+* 3.81. TextEditor
+* 3.82. TextField
+* 3.83. TimelineView <sub>Conforms when Schedule conforms to TimelineSchedule and Content conforms to View.</sub>
+* 3.84. Toggle
+* 3.85. ToggleStyleConfiguration.Label
+* 3.86. TransformedShape
+* 3.87. TupleView
+* 3.88. VSplitView
+* 3.89. VStack
+* 3.90. ZStack
