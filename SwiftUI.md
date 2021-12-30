@@ -31,3 +31,10 @@ https://developer.apple.com/documentation/swiftui/documentgroup
 - https://developer.apple.com/documentation/swiftui/declaring-a-custom-view
 
 A type that represents a part of your app's interface and provide modifiers that you use to configure views.
+
+```
+struct MyView: View {
+    var body: some View {
+    }
+}
+```
