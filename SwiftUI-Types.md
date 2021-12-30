@@ -1,11 +1,10 @@
 # SwiftUI Types
-
-# Protocols
+**Protocols**
 1. InsettableShape
 2. Shape
 3. View
 
-# Struct
+**Struct**
 1. HStack
 2. VStack
 3. ZStack
