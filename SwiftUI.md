@@ -1,6 +1,8 @@
 - https://developer.apple.com/xcode/swiftui/
 - https://developer.apple.com/sf-symbols/
 - https://developer.apple.com/documentation/swiftui/state-and-data-flow
+- https://developer.apple.com/documentation/swiftui/view-layout-and-presentation
+
 
 1. App
 2. Scene
