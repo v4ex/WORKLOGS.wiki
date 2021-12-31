@@ -110,7 +110,7 @@ struct MyView: View {
 * 4.51. MenuStyleConfiguration.Label
 * 4.52. ModifiedContent <sub>Conforms when Content conforms to View and Modifier conforms to ViewModifier.</sub>
 * 4.53. NavigationLink
-* 4.54. NavigationView
+* 4.54. [NavigationView](https://developer.apple.com/documentation/swiftui/navigationview)
 * 4.55, OffsetShape
 * 4.56. OutlineGroup <sub>Conforms when Data conforms to RandomAccessCollection, ID conforms to Hashable, Parent conforms to View, Leaf conforms to View, and Subgroup conforms to View.</sub>
 * 4.57. OutlineSubgroupChildren
