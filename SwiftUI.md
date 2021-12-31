@@ -118,7 +118,7 @@ struct MyView: View {
 * 3.70. ScrollView
 * 3.71. ScrollViewReader
 * 3.72. [Section](https://developer.apple.com/documentation/swiftui/section) <sub>Conforms when Parent conforms to View, Content conforms to View, and Footer conforms to View.</sub>
-* 3.73. SecureField
+* 3.73. [SecureField](https://developer.apple.com/documentation/swiftui/securefield)
 * 3.74. Slider
 * 3.75. Spacer
 * 3.76. Stepper
