@@ -143,8 +143,8 @@ struct MyView: View {
 * 4.84. Toggle
 * 4.85. ToggleStyleConfiguration.Label
 * 4.86. TransformedShape
-* 4.87. TupleView
-* 4.88. VSplitView
-* 4.89. VStack
-* 4.90. ZStack
+* 4.87. [TupleView](https://developer.apple.com/documentation/swiftui/tupleview)
+* 4.88. [VSplitView](https://developer.apple.com/documentation/swiftui/vsplitview)
+* 4.89. [VStack](https://developer.apple.com/documentation/swiftui/vstack)
+* 4.90. [ZStack](https://developer.apple.com/documentation/swiftui/zstack)
 
