@@ -4,6 +4,7 @@
 - https://developer.apple.com/sf-symbols/
 - https://developer.apple.com/documentation/swiftui/state-and-data-flow
 - https://developer.apple.com/documentation/swiftui/view-layout-and-presentation
+- https://www.hackingwithswift.com/100/swiftui
 
 
 
