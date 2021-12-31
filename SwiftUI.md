@@ -26,10 +26,11 @@ A type that represents the structure and behavior of an app.
 # 2. Property Wrapper
 * 2.1. [@AppleStorage](https://developer.apple.com/documentation/swiftui/appstorage)
 * 2.2. [@Binding](https://developer.apple.com/documentation/swiftui/binding)
-* 2.3. [@FocusState](https://developer.apple.com/documentation/swiftui/focusstate)
-* 2.4. [@SceneStorage](https://developer.apple.com/documentation/swiftui/scenestorage)
-* 2.5. [@State](https://developer.apple.com/documentation/swiftui/state)
-* 2.6. [@StateObject](https://developer.apple.com/documentation/swiftui/stateobject/)
+* 2.3. [@EnvironmentObject](https://developer.apple.com/documentation/swiftui/environmentobject)
+* 2.4. [@FocusState](https://developer.apple.com/documentation/swiftui/focusstate)
+* 2.5. [@SceneStorage](https://developer.apple.com/documentation/swiftui/scenestorage)
+* 2.6. [@State](https://developer.apple.com/documentation/swiftui/state)
+* 2.7. [@StateObject](https://developer.apple.com/documentation/swiftui/stateobject/)
 
 
 # 3. Scene
