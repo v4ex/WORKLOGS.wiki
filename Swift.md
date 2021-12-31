@@ -202,7 +202,9 @@ https://docs.swift.org/swift-book/LanguageGuide/Generics.html#ID189
 ## t
 1. *throw*
 2. *try*
-3. *typealias*
+3. *try!*
+4. *try?*
+5. *typealias*
 
 ## u
 1. *unowned* <sub>[1](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#ID54)</sub>
