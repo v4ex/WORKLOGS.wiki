@@ -1,7 +1,7 @@
 - https://www.swift.org/
 - https://github.com/apple/swift
 - https://developer.apple.com/documentation/swift/swift_standard_library
-- https://swiftdoc.org
+- https://www.hackingwithswift.com/100
 
 
 # Object
