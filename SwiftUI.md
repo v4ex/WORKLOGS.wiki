@@ -11,6 +11,7 @@
 1. App
 2. Scene
 3. View
+4. Property Wrapper
 
 
 # 1. App
@@ -136,3 +137,12 @@ struct MyView: View {
 * 3.88. VSplitView
 * 3.89. VStack
 * 3.90. ZStack
+
+
+# 4. Property Wrapper
+4.1. [@AppleStorage](https://developer.apple.com/documentation/swiftui/appstorage)
+4.2. [@Binding](https://developer.apple.com/documentation/swiftui/binding)
+4.3. [@FocusState](https://developer.apple.com/documentation/swiftui/focusstate)
+4.4. [@SceneStorage](https://developer.apple.com/documentation/swiftui/scenestorage)
+4.5. [@State](https://developer.apple.com/documentation/swiftui/state)
+4.6. [@StateObject](https://developer.apple.com/documentation/swiftui/stateobject/)
