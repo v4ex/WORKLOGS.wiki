@@ -117,7 +117,7 @@ struct MyView: View {
 * 3.69. ScaledShape
 * 3.70. ScrollView
 * 3.71. ScrollViewReader
-* 3.72. Section <sub>Conforms when Parent conforms to View, Content conforms to View, and Footer conforms to View.</sub>
+* 3.72. [Section](https://developer.apple.com/documentation/swiftui/section) <sub>Conforms when Parent conforms to View, Content conforms to View, and Footer conforms to View.</sub>
 * 3.73. SecureField
 * 3.74. Slider
 * 3.75. Spacer
@@ -127,7 +127,7 @@ struct MyView: View {
 * 3.79. Table
 * 3.80. Text
 * 3.81. TextEditor
-* 3.82. TextField
+* 3.82. [TextField](https://developer.apple.com/documentation/swiftui/textfield)
 * 3.83. TimelineView <sub>Conforms when Schedule conforms to TimelineSchedule and Content conforms to View.</sub>
 * 3.84. Toggle
 * 3.85. ToggleStyleConfiguration.Label
