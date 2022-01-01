@@ -9,7 +9,7 @@ https://developer.apple.com/wwdc21/
 2. https://developer.apple.com/videos/play/wwdc2020/10119/ Introduction to SwiftUI
 
 ## Cocoa and Cocoa Touch, Storyboard Interface Builder
-1. https://developer.apple.com/videos/play/wwdc2021/10196/
+1. https://developer.apple.com/videos/play/wwdc2021/10196/ Build Interface with Style
 
 
 # WWDC
