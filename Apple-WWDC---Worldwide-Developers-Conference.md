@@ -1,4 +1,5 @@
-https://developer.apple.com/wwdc21/
+- https://developer.apple.com/wwdc21/
+- https://raw.githubusercontent.com/azzoor/WWDCTV/master/WWDC/videos.json
 
 
 # User Interface
