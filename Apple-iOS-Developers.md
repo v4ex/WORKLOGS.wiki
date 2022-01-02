@@ -20,6 +20,7 @@
 @[mcleinman](https://github.com/mcleinman)
 @[montehurd](https://github.com/montehurd)
 ## n
+@[ndis1](https://github.com/ndis1)
 @[niedzielski](https://github.com/niedzielski)
 ## s
 @[staykids](https://github.com/staykids)
