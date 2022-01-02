@@ -16,6 +16,10 @@
 ## d
 @[dempseyatgithub](https://github.com/dempseyatgithub)
 @[dr0ptp4kt](https://github.com/dr0ptp4kt)
+## h
+@[huayu0723](https://github.com/huayu0723)
+## k
+@[kellyroach](https://github.com/kellyroach)
 ## j
 @[jantimar](https://github.com/jantimar)
 @[joewalsh](https://github.com/joewalsh)
@@ -24,6 +28,7 @@
 ## m
 @[mcleinman](https://github.com/mcleinman)
 @[mdholloway](https://github.com/mdholloway)
+@[michalciurus](https://github.com/michalciurus)
 @[montehurd](https://github.com/montehurd)
 ## n
 @[ndis1](https://github.com/ndis1)
@@ -35,6 +40,8 @@
 @[tonisevener](https://github.com/tonisevener)
 ## v
 @[vpeschenkov](https://github.com/vpeschenkov)
+## w
+@[waffleboot](https://github.com/waffleboot)
 
 
 # Apple iOS Game Developers
