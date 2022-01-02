@@ -1,4 +1,6 @@
 # Apple iOS API Developers
+## c
+@[codelynx](https://github.com/codelynx)
 ## n
 @[nvzqz](https://github.com/nvzqz)
 ## v
@@ -101,5 +103,7 @@
 # Apple iOS Game Developers
 ## D
 @[Delstroo](https://github.com/Delstroo)
+## c
+@[codelynx](https://github.com/codelynx)
 ## n
 @[nvzqz](https://github.com/nvzqz)
