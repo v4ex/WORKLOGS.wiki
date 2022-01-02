@@ -72,6 +72,10 @@
 @[ndis1](https://github.com/ndis1)
 @[niedzielski](https://github.com/niedzielski)
 @[nirzar](https://github.com/nirzar)
+## r
+@[rizwankce](https://github.com/rizwankce)
+@[rnystrom](https://github.com/rnystrom)
+@[rodrigobdz](https://github.com/rodrigobdz)
 ## s
 @[siebrand](https://github.com/siebrand)
 @[staykids](https://github.com/staykids)
