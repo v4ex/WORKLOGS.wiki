@@ -4,6 +4,8 @@
 
 
 # Apple iOS App Developers
+## B
+@[BasThomas](https://github.com/BasThomas)
 ## G
 @[Gabicoware](https://github.com/Gabicoware)
 ## a
