@@ -2,6 +2,7 @@
 https://github.com/v4ex/WORKLOGS/wiki/Swift-Types
 - https://www.swift.org/
 - https://github.com/apple/swift
+- https://github.com/apple/swift-algorithms
 - https://developer.apple.com/documentation/swift/swift_standard_library
 - https://www.hackingwithswift.com/100
 - https://github.com/raywenderlich/swift-algorithm-club
