@@ -5,7 +5,7 @@ https://developer.apple.com/wwdc21/
 
 ## SwiftUI
 1. https://developer.apple.com/videos/play/wwdc2019/204/ Introducing SwiftUI: Building Your First App <sub>54:16</sub>
-2. https://developer.apple.com/videos/play/wwdc2019/216/ SwiftUI Essentials
+2. https://developer.apple.com/videos/play/wwdc2019/216/ SwiftUI Essentials <sub>58:28</sub>
 3. https://developer.apple.com/videos/play/wwdc2020/10041/ What's new in SwiftUI
 4. https://developer.apple.com/videos/play/wwdc2020/10119/ Introduction to SwiftUI
 
