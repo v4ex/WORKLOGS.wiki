@@ -22,6 +22,7 @@
 ## n
 @[ndis1](https://github.com/ndis1)
 @[niedzielski](https://github.com/niedzielski)
+@[nirzar](https://github.com/nirzar)
 ## s
 @[staykids](https://github.com/staykids)
 ## t
