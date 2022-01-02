@@ -7,17 +7,23 @@
 ## a
 @[amrox](https://github.com/amrox)
 ## b
+@[barbaramartina](https://github.com/barbaramartina)
+@[bearloga](https://github.com/bearloga)
 @[bgerstle](https://github.com/bgerstle)
 @[brion](https://github.com/brion)
 ## c
 @[coreyfloyd](https://github.com/coreyfloyd)
 ## d
 @[dempseyatgithub](https://github.com/dempseyatgithub)
+@[dr0ptp4kt](https://github.com/dr0ptp4kt)
 ## j
+@[jantimar](https://github.com/jantimar)
 @[joewalsh](https://github.com/joewalsh)
 @[josve05a](https://github.com/josve05a)
+@[julienbodet](https://github.com/julienbodet)
 ## m
 @[mcleinman](https://github.com/mcleinman)
+@[mdholloway](https://github.com/mdholloway)
 @[montehurd](https://github.com/montehurd)
 ## n
 @[ndis1](https://github.com/ndis1)
