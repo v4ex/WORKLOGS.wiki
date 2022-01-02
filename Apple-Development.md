@@ -1,10 +1,11 @@
-* https://github.com/v4ex/WORKLOGS/wiki/Apple-iOS-development
-* https://developer.apple.com/
-* https://developer.apple.com/documentation
-* https://www.swift.org/
-* https://developer.apple.com/forums/
-* https://help.apple.com/app-store-connect/
-* https://github.com/apple
+- https://github.com/v4ex/WORKLOGS/wiki/Apple-iOS-development
+- https://developer.apple.com/
+- https://developer.apple.com/documentation
+- https://www.swift.org/
+- https://developer.apple.com/forums/
+- https://help.apple.com/app-store-connect/
+- https://github.com/apple
+- https://cocoapods.org/
 
 
 # A
