@@ -106,6 +106,7 @@
 ## D
 @[Delstroo](https://github.com/Delstroo)
 ## c
+@[cocoatoucher](https://github.com/cocoatoucher)
 @[codelynx](https://github.com/codelynx)
 ## m
 @[mfessenden](https://github.com/mfessenden)
