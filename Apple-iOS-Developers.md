@@ -74,6 +74,7 @@
 @[maniramezan](https://github.com/maniramezan)
 @[martinpucik](https://github.com/martinpucik)
 @[mazevedofs](https://github.com/mazevedofs)
+@[mbrandonw](https://github.com/mbrandonw)
 @[mcleinman](https://github.com/mcleinman)
 @[mdavison](https://github.com/mdavison)
 @[mdholloway](https://github.com/mdholloway)
@@ -92,6 +93,7 @@
 ## s
 @[siebrand](https://github.com/siebrand)
 @[staykids](https://github.com/staykids)
+@[stephencelis](https://github.com/stephencelis)
 ## t
 @[tonisevener](https://github.com/tonisevener)
 ## u
@@ -111,6 +113,9 @@
 @[cocoatoucher](https://github.com/cocoatoucher)
 @[codelynx](https://github.com/codelynx)
 ## m
+@[mbrandonw](https://github.com/mbrandonw)
 @[mfessenden](https://github.com/mfessenden)
 ## n
 @[nvzqz](https://github.com/nvzqz)
+## s
+@[stephencelis](https://github.com/stephencelis)
