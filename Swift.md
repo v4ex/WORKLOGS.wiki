@@ -1,6 +1,7 @@
 - https://github.com/v4ex/WORKLOGS/wiki/Swift-Glossary
 https://github.com/v4ex/WORKLOGS/wiki/Swift-Types
 - https://www.swift.org/
+- https://www.swift.org/documentation/api-design-guidelines/
 - https://github.com/apple/swift
 - https://github.com/apple/swift-algorithms
 - https://developer.apple.com/documentation/swift/swift_standard_library
