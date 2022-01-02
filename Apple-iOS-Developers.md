@@ -99,7 +99,7 @@
 
 
 # Apple iOS Game Developers
-
 ## D
-
 @[Delstroo](https://github.com/Delstroo)
+## n
+@[nvzqz](https://github.com/nvzqz)
