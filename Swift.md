@@ -6,6 +6,7 @@ https://github.com/v4ex/WORKLOGS/wiki/Swift-Types
 - https://developer.apple.com/documentation/swift/swift_standard_library
 - https://www.hackingwithswift.com/100
 - https://github.com/raywenderlich/swift-algorithm-club
+- https://github.com/SwifterSwift/SwifterSwift
 
 
 # Object
