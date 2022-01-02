@@ -6,6 +6,7 @@
 # Apple iOS App Developers
 ## B
 @[BasThomas](https://github.com/BasThomas)
+@[BrianLitwin](https://github.com/BrianLitwin)
 ## G
 @[Gabicoware](https://github.com/Gabicoware)
 ## a
