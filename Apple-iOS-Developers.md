@@ -15,6 +15,9 @@
 @[Iron-Ham](https://github.com/Iron-Ham)
 ## L
 @[LucianoPAlmeida](https://github.com/LucianoPAlmeida)
+## M
+@[Maxador](https://github.com/Maxador)
+@[MichaelLutaaya](https://github.com/MichaelLutaaya)
 ## a
 @[amrox](https://github.com/amrox)
 ## b
@@ -57,6 +60,7 @@
 @[logan-keller](https://github.com/logan-keller)
 ## m
 @[m1entus](https://github.com/m1entus)
+@[maniramezan](https://github.com/maniramezan)
 @[mazevedofs](https://github.com/mazevedofs)
 @[mcleinman](https://github.com/mcleinman)
 @[mdavison](https://github.com/mdavison)
