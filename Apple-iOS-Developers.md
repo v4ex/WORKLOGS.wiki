@@ -29,6 +29,7 @@
 @[josve05a](https://github.com/josve05a)
 @[julienbodet](https://github.com/julienbodet)
 ## m
+@[mazevedofs](https://github.com/mazevedofs)
 @[mcleinman](https://github.com/mcleinman)
 @[mdholloway](https://github.com/mdholloway)
 @[michalciurus](https://github.com/michalciurus)
