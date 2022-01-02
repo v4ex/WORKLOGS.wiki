@@ -9,6 +9,10 @@
 @[BrianLitwin](https://github.com/BrianLitwin)
 ## G
 @[Gabicoware](https://github.com/Gabicoware)
+## H
+@[Huddie](https://github.com/Huddie)
+## I
+@[Iron-Ham](https://github.com/Iron-Ham)
 ## a
 @[amrox](https://github.com/amrox)
 ## b
@@ -17,21 +21,33 @@
 @[bgerstle](https://github.com/bgerstle)
 @[brion](https://github.com/brion)
 ## c
+@[cieslakdawid](https://github.com/cieslakdawid)
 @[coreyfloyd](https://github.com/coreyfloyd)
 ## d
+@[danthorpe](https://github.com/danthorpe)
 @[dempseyatgithub](https://github.com/dempseyatgithub)
 @[dr0ptp4kt](https://github.com/dr0ptp4kt)
+## f
+@[flovilmart](https://github.com/flovilmart)
+## g
+@[gtchance](https://github.com/gtchance)
 ## h
 @[hhanke](https://github.com/hhanke)
 @[huayu0723](https://github.com/huayu0723)
-## k
-@[kellyroach](https://github.com/kellyroach)
+## i
+@[ismetanin](https://github.com/ismetanin)
+@[ivan-magda](https://github.com/ivan-magda)
 ## j
+@[jamuc](https://github.com/jamuc)
 @[jantimar](https://github.com/jantimar)
 @[jberkel](https://github.com/jberkel)
+@[jdisho](https://github.com/jdisho)
 @[joewalsh](https://github.com/joewalsh)
 @[josve05a](https://github.com/josve05a)
+@[jshier](https://github.com/jshier)
 @[julienbodet](https://github.com/julienbodet)
+## k
+@[kellyroach](https://github.com/kellyroach)
 ## l
 @[logan-keller](https://github.com/logan-keller)
 ## m
