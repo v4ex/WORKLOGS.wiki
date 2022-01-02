@@ -4,6 +4,8 @@
 
 
 # Apple iOS App Developers
+## G
+@[Gabicoware](https://github.com/Gabicoware)
 ## a
 @[amrox](https://github.com/amrox)
 ## b
@@ -17,6 +19,7 @@
 @[dempseyatgithub](https://github.com/dempseyatgithub)
 @[dr0ptp4kt](https://github.com/dr0ptp4kt)
 ## h
+@[hhanke](https://github.com/hhanke)
 @[huayu0723](https://github.com/huayu0723)
 ## k
 @[kellyroach](https://github.com/kellyroach)
@@ -31,10 +34,12 @@
 @[michalciurus](https://github.com/michalciurus)
 @[montehurd](https://github.com/montehurd)
 ## n
+@[natharateh](https://github.com/natharateh)
 @[ndis1](https://github.com/ndis1)
 @[niedzielski](https://github.com/niedzielski)
 @[nirzar](https://github.com/nirzar)
 ## s
+@[siebrand](https://github.com/siebrand)
 @[staykids](https://github.com/staykids)
 ## t
 @[tonisevener](https://github.com/tonisevener)
