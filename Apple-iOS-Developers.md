@@ -4,6 +4,8 @@
 
 
 # Apple iOS App Developers
+## a
+@[amrox](https://github.com/amrox)
 ## b
 @[bgerstle](https://github.com/bgerstle)
 ## c
@@ -11,7 +13,12 @@
 ## j
 @[joewalsh](https://github.com/joewalsh)
 ## m
+@[mcleinman](https://github.com/mcleinman)
 @[montehurd](https://github.com/montehurd)
+## s
+@[staykids](https://github.com/staykids)
+## t
+@[tonisevener](https://github.com/tonisevener)
 ## v
 @[vpeschenkov](https://github.com/vpeschenkov)
 
