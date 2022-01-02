@@ -42,12 +42,15 @@
 @[jantimar](https://github.com/jantimar)
 @[jberkel](https://github.com/jberkel)
 @[jdisho](https://github.com/jdisho)
+@[joerocca](https://github.com/joerocca)
 @[joewalsh](https://github.com/joewalsh)
 @[josve05a](https://github.com/josve05a)
 @[jshier](https://github.com/jshier)
 @[julienbodet](https://github.com/julienbodet)
 ## k
 @[kellyroach](https://github.com/kellyroach)
+@[kocheck](https://github.com/kocheck)
+@[kylelol](https://github.com/kylelol)
 ## l
 @[logan-keller](https://github.com/logan-keller)
 ## m
