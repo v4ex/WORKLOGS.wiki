@@ -8,13 +8,19 @@
 @[amrox](https://github.com/amrox)
 ## b
 @[bgerstle](https://github.com/bgerstle)
+@[brion](https://github.com/brion)
 ## c
 @[coreyfloyd](https://github.com/coreyfloyd)
+## d
+@[dempseyatgithub](https://github.com/dempseyatgithub)
 ## j
 @[joewalsh](https://github.com/joewalsh)
+@[josve05a](https://github.com/josve05a)
 ## m
 @[mcleinman](https://github.com/mcleinman)
 @[montehurd](https://github.com/montehurd)
+## n
+@[niedzielski](https://github.com/niedzielski)
 ## s
 @[staykids](https://github.com/staykids)
 ## t
