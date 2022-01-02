@@ -23,6 +23,7 @@
 @[Sherlouk](https://github.com/Sherlouk)
 ## a
 @[amrox](https://github.com/amrox)
+@[austinwright](https://github.com/austinwright)
 ## b
 @[barbaramartina](https://github.com/barbaramartina)
 @[bearloga](https://github.com/bearloga)
@@ -56,6 +57,7 @@
 @[jshier](https://github.com/jshier)
 @[julienbodet](https://github.com/julienbodet)
 ## k
+@[kaspik](https://github.com/kaspik)
 @[kellyroach](https://github.com/kellyroach)
 @[kocheck](https://github.com/kocheck)
 @[kylelol](https://github.com/kylelol)
@@ -64,6 +66,7 @@
 ## m
 @[m1entus](https://github.com/m1entus)
 @[maniramezan](https://github.com/maniramezan)
+@[martinpucik](https://github.com/martinpucik)
 @[mazevedofs](https://github.com/mazevedofs)
 @[mcleinman](https://github.com/mcleinman)
 @[mdavison](https://github.com/mdavison)
@@ -89,6 +92,8 @@
 @[vpeschenkov](https://github.com/vpeschenkov)
 ## w
 @[waffleboot](https://github.com/waffleboot)
+## z
+@[zhongwuzw](https://github.com/zhongwuzw)
 
 
 # Apple iOS Game Developers
