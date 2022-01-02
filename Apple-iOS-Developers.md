@@ -18,6 +18,9 @@
 ## M
 @[Maxador](https://github.com/Maxador)
 @[MichaelLutaaya](https://github.com/MichaelLutaaya)
+## S
+@[SD10](https://github.com/SD10)
+@[Sherlouk](https://github.com/Sherlouk)
 ## a
 @[amrox](https://github.com/amrox)
 ## b
