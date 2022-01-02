@@ -10,6 +10,7 @@
 2. https://developer.apple.com/videos/play/wwdc2019/216/ SwiftUI Essentials <sub>58:28</sub>
 3. https://developer.apple.com/videos/play/wwdc2020/10041/ What's new in SwiftUI <sub>27:43</sub>
 4. https://developer.apple.com/videos/play/wwdc2020/10119/ Introduction to SwiftUI <sub>54:38</sub>
+5. https://developer.apple.com/videos/play/wwdc2021/10022/ Demystify SwiftUI <sub>40:17</sub>
 
 ## Cocoa and Cocoa Touch, Storyboard Interface Builder
 1. https://developer.apple.com/videos/play/wwdc2021/10196/ Build Interface with Style
