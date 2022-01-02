@@ -25,12 +25,17 @@
 @[kellyroach](https://github.com/kellyroach)
 ## j
 @[jantimar](https://github.com/jantimar)
+@[jberkel](https://github.com/jberkel)
 @[joewalsh](https://github.com/joewalsh)
 @[josve05a](https://github.com/josve05a)
 @[julienbodet](https://github.com/julienbodet)
+## l
+@[logan-keller](https://github.com/logan-keller)
 ## m
+@[m1entus](https://github.com/m1entus)
 @[mazevedofs](https://github.com/mazevedofs)
 @[mcleinman](https://github.com/mcleinman)
+@[mdavison](https://github.com/mdavison)
 @[mdholloway](https://github.com/mdholloway)
 @[michalciurus](https://github.com/michalciurus)
 @[montehurd](https://github.com/montehurd)
