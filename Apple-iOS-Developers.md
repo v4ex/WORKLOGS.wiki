@@ -13,6 +13,8 @@
 @[Huddie](https://github.com/Huddie)
 ## I
 @[Iron-Ham](https://github.com/Iron-Ham)
+## L
+@[LucianoPAlmeida](https://github.com/LucianoPAlmeida)
 ## a
 @[amrox](https://github.com/amrox)
 ## b
