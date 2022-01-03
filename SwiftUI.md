@@ -6,7 +6,6 @@
 - https://developer.apple.com/documentation/swiftui/state-and-data-flow
 - https://developer.apple.com/documentation/swiftui/view-layout-and-presentation
 - https://www.hackingwithswift.com/100/swiftui
-- https://developer.apple.com/videos/play/wwdc2019/216/
 
 
 1. App
@@ -15,6 +14,8 @@
 4. Scene
 5. View
 
+
+- https://developer.apple.com/videos/play/wwdc2019/216/
 
 ![https://developer.apple.com/videos/play/wwdc2019/216/](https://user-images.githubusercontent.com/72472538/147899821-40083df8-0dea-458a-ba97-3640fa78c3c6.jpg)
 
