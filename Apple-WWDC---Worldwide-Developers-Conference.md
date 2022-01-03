@@ -13,7 +13,7 @@
 5. https://developer.apple.com/videos/play/wwdc2021/10018/ What's new in SwiftUI <sub>40:13</sub>
 6. https://developer.apple.com/videos/play/wwdc2021/10021/ Add rich graphics to your SwiftUI app <sub>23:55</sub>
 7. https://developer.apple.com/videos/play/wwdc2021/10022/ Demystify SwiftUI <sub>40:17</sub>
-
+8. https://developer.apple.com/videos/play/wwdc2021/10109/ What's new in Foundation <sub>37:35</sub>
 
 ## Cocoa and Cocoa Touch, Storyboard Interface Builder
 1. https://developer.apple.com/videos/play/wwdc2021/10196/ Build Interface with Style
