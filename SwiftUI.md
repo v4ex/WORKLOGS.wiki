@@ -15,6 +15,12 @@
 4. Scene
 5. View
 
+- https://developer.apple.com/videos/play/wwdc2019/216/
+
+![https://developer.apple.com/videos/play/wwdc2019/216/](https://user-images.githubusercontent.com/72472538/147899821-40083df8-0dea-458a-ba97-3640fa78c3c6.jpg)
+
+![https://developer.apple.com/videos/play/wwdc2019/216/](https://user-images.githubusercontent.com/72472538/147899824-9e11a805-f674-4dd5-ba3a-46a1928cc548.jpg)
+
 
 # 1. App
 - https://developer.apple.com/documentation/swiftui/app-structure-and-behavior
