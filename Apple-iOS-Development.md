@@ -1,7 +1,8 @@
-* https://github.com/v4ex/WORKLOGS/wiki/Apple-development
-* https://github.com/dkhamsing/open-source-ios-apps
-* https://developer.apple.com/xcode/swiftui/
-* https://developer.apple.com/design/
+- https://www.apple.com/ios/ios-15/
+- https://github.com/v4ex/WORKLOGS/wiki/Apple-development
+- https://github.com/dkhamsing/open-source-ios-apps
+- https://developer.apple.com/xcode/swiftui/
+- https://developer.apple.com/design/
   - https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/
   - https://developer.apple.com/design/resources/
   - https://developer.apple.com/sf-symbols/
