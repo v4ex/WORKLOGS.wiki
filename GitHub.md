@@ -55,26 +55,6 @@ Host github.com
 ```
 
 ```zsh
-% brew install gpg-agent
-```
-
-```zsh
-% echo "use-agent" > ~/.gnupg/gpg.conf
-
-% cat > ~/.gnupg/gpg-agent.conf << EOF
-use-standard-socket
-enable-ssh-support
-default-cache-ttl 600
-max-cache-ttl 7200
-pinentry-program /usr/local/bin/pinentry-curses
-EOF
-
-% killall gpg-agent
-```
-
-### GUI Passphrase Input
-
-```zsh
 % brew install gpg-agent pinentry-mac
 ```
 
@@ -91,3 +71,14 @@ EOF
 
 % killall gpg-agent
 ```
+
+### TouchID
+- https://stackoverflow.com/questions/16432071/how-to-fix-homebrew-permissions
+- https://golangrepo.com/repo/jorgelbg-pinentry-touchid-go-security
+
+```zsh
+% sudo chown -R "$USER":admin /usr/local/Homebrew/Library/Taps
+```
+
+`pinentry-program /usr/local/bin/pinentry-touchid`
+
