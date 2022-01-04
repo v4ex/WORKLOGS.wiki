@@ -15,7 +15,7 @@ https://stackoverflow.com/questions/37495745/how-can-i-get-the-number-of-collabo
 Host github.com
 	Port 22
 		User git
-			IdentityFile C:\Users\sunli\.ssh\dev@xuwei.li\github.com_ed25519
+			IdentityFile ~/.ssh/<Email Address>/<Private Key>
 			IdentitiesOnly yes
 			TCPKeepAlive yes
 ```
