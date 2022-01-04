@@ -52,3 +52,21 @@ Host github.com
 ```zsh
 % gpg --import <Private Key>
 ```
+
+```zsh
+% brew install gpg-agent pinentry-mac
+```
+
+```zsh
+% echo "use-agent" > ~/.gnupg/gpg.conf
+
+% cat > ~/.gnupg/gpg-agent.conf << EOF
+use-standard-socket
+enable-ssh-support
+default-cache-ttl 600
+max-cache-ttl 7200
+pinentry-program /usr/local/bin/pinentry-mac
+EOF
+
+% killall gpg-agent
+```
