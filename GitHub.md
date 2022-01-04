@@ -10,14 +10,32 @@ https://stackoverflow.com/questions/37495745/how-can-i-get-the-number-of-collabo
 
 # SSH
 
-`~/.ssh/config`
+## `~/.ssh/config`
 ```
 Host github.com
 	Port 22
 		User git
-			IdentityFile ~/.ssh/<Email Address>/<Private Key>
+			IdentityFile ~/.ssh/<Email>/<Private Key>
 			IdentitiesOnly yes
 			TCPKeepAlive yes
+```
+
+## `../<Repository>/.git/config`
+```
+[core]
+	sshCommand = ssh -i ~/.ssh/<Email>/<Private Key>
+[user]
+	name = <Name>
+	email = <Email>
+	signiingkey = <GPG Secret Key ID>
+[commit]
+	gpgSign = true
+[tag]
+	gpgSign = true
+```
+
+```zsh
+% gpg -K
 ```
 
 
