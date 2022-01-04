@@ -1,4 +1,5 @@
 - https://www.apple.com/ios/
+- https://developer.apple.com/ios/
 - https://github.com/v4ex/WORKLOGS/wiki/Apple-development
 - https://github.com/dkhamsing/open-source-ios-apps
 - https://developer.apple.com/xcode/swiftui/
