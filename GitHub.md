@@ -6,3 +6,12 @@ https://github.com/django/.github
 https://stackoverflow.com/questions/37495745/how-can-i-get-the-number-of-collaborators-in-someone-elses-github-repository
 
 `https://github.com/<owner>/<repo>/issues/show_menu_content?partial=issues/filters/authors_content`
+
+
+# GPG
+- https://docs.releng.linuxfoundation.org/en/latest/gpg.html
+- https://makandracards.com/makandra-orga/37763-gpg-extract-private-key-and-import-on-different-machine
+
+```zsh
+% gpg --import <Private Key>
+```
