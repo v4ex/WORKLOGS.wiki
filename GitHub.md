@@ -78,6 +78,8 @@ EOF
 
 ```zsh
 % sudo chown -R "$USER":admin /usr/local/Homebrew/Library/Taps
+% brew tap jorgelbg/tap
+% brew install pinentry-touchid
 ```
 
 `pinentry-program /usr/local/bin/pinentry-touchid`
