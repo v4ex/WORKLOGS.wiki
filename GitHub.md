@@ -48,7 +48,7 @@ Host github.com
 ## GPG
 - https://docs.releng.linuxfoundation.org/en/latest/gpg.html
 - https://makandracards.com/makandra-orga/37763-gpg-extract-private-key-and-import-on-different-machine
-- https://superuser.com/questions/520980/how-to-force-gpg-to-use-console-mode-pinentry-to-prompt-for-passwords
+- https://superuser.com/questions/502575/gpg2-on-mac-how-to-enter-passphrase-on-terminal-instead-of-getting-a-gui-prompt
 
 ```zsh
 % gpg --import <Private Key>
@@ -66,13 +66,13 @@ use-standard-socket
 enable-ssh-support
 default-cache-ttl 600
 max-cache-ttl 7200
-pinentry-program /usr/local/bin/pinentry-tty
+pinentry-program /usr/local/bin/pinentry-curses
 EOF
 
 % killall gpg-agent
 ```
 
-### UI Passphrase Input
+### GUI Passphrase Input
 
 ```zsh
 % brew install gpg-agent pinentry-mac
