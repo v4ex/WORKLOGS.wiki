@@ -1,5 +1,9 @@
 https://github.com/django/.github
 
+# macOS Shortcuts
+1. Tab indent in Editor `Control + Option + Tab`
+
+
 # Hack
 
 ## 1. List Collaborators
@@ -8,9 +12,11 @@ https://stackoverflow.com/questions/37495745/how-can-i-get-the-number-of-collabo
 `https://github.com/<owner>/<repo>/issues/show_menu_content?partial=issues/filters/authors_content`
 
 
-# SSH
+# Sign Commit
 
-## `~/.ssh/config`
+## SSH
+
+### `~/.ssh/config`
 ```
 Host github.com
 	Port 22
@@ -20,7 +26,7 @@ Host github.com
 			TCPKeepAlive yes
 ```
 
-## `../<Repository>/.git/config`
+### `../<Repository>/.git/config`
 ```
 [core]
 	sshCommand = ssh -i ~/.ssh/<Email>/<Private Key>
@@ -39,7 +45,7 @@ Host github.com
 ```
 
 
-# GPG
+## GPG
 - https://docs.releng.linuxfoundation.org/en/latest/gpg.html
 - https://makandracards.com/makandra-orga/37763-gpg-extract-private-key-and-import-on-different-machine
 
