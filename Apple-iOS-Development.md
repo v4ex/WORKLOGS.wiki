@@ -16,7 +16,7 @@
 
 
 # Apple iOS Newsletters
-* 1. https://indiedevmonday.com
-* 2. https://ios-goodies.com
-* 3. https://iosdevweekly.com
-* 4. https://swiftweeklybrief.com
+1. https://indiedevmonday.com
+2. https://ios-goodies.com
+3. https://iosdevweekly.com
+4. https://swiftweeklybrief.com
