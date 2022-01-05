@@ -105,7 +105,7 @@ Display app-specific data on the clock face.
 ## 7. **CloudKit** <sub>[1](https://developer.apple.com/documentation/cloudkit) [2](https://developer.apple.com/icloud/cloudkit/)</sub>
 Store structured app and user data in iCloud containers that all users of your app can share.
 
-## 8. **Combine** <sub>[1](https://developer.apple.com/documentation/Combine)</sub>
+## 8. **Combine** <sub>[1](https://developer.apple.com/documentation/Combine) [2](https://heckj.github.io/swiftui-notes/)</sub>
 Customize handling of asynchronous events by combining event-processing operators.
 
 ## 9. **Compression** <sub>[1](https://developer.apple.com/documentation/compression)</sub>
