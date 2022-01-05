@@ -39,9 +39,16 @@ A type that represents the structure and behavior of an app.
 * 3.2. [@Binding](https://developer.apple.com/documentation/swiftui/binding)
 * 3.3. [@EnvironmentObject](https://developer.apple.com/documentation/swiftui/environmentobject)
 * 3.4. [@FocusState](https://developer.apple.com/documentation/swiftui/focusstate)
-* 3.5. [@SceneStorage](https://developer.apple.com/documentation/swiftui/scenestorage)
-* 3.6. [@State](https://developer.apple.com/documentation/swiftui/state)
-* 3.7. [@StateObject](https://developer.apple.com/documentation/swiftui/stateobject/)
+* 3.5. [@ObservedObject](https://developer.apple.com/documentation/swiftui/observedobject)
+* 3.6. [@SceneStorage](https://developer.apple.com/documentation/swiftui/scenestorage)
+* 3.7. [@State](https://developer.apple.com/documentation/swiftui/state)
+* 3.8. [@StateObject](https://developer.apple.com/documentation/swiftui/stateobject/)
+
+## 3.3. @EnvironmentObject
+## 3.5. @ObservedObject
+## 3.7. @State
+## 3.8. @StateObject
+- https://www.hackingwithswift.com/quick-start/swiftui/whats-the-difference-between-observedobject-state-and-environmentobject
 
 
 # 4. Scene
