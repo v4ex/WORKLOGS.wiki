@@ -1,5 +1,5 @@
-- https://github.com/v4ex/WORKLOGS/wiki/Swift-Glossary
-https://github.com/v4ex/WORKLOGS/wiki/Swift-Types
+- https://github.com/v4ex/WORKLOGS/wiki/Apple-Swift-Glossary
+https://github.com/v4ex/WORKLOGS/wiki/Apple-Swift-Types
 - https://www.swift.org/
 - https://www.swift.org/documentation/api-design-guidelines/
 - https://github.com/apple/swift
