@@ -44,12 +44,11 @@ A type that represents the structure and behavior of an app.
 * 3.7. [@State](https://developer.apple.com/documentation/swiftui/state)
 * 3.8. [@StateObject](https://developer.apple.com/documentation/swiftui/stateobject/)
 
-## 3.3. @EnvironmentObject
-## 3.5. @ObservedObject
-## 3.7. @State
-## 3.8. @StateObject
+## 3.101. FAQ
+### 3.101.1. Difference between @EnvironmentObject, @ObservedObject, @State, and @StateObject
 - https://www.hackingwithswift.com/quick-start/swiftui/whats-the-difference-between-observedobject-state-and-environmentobject
-
+### 3.101.2. Difference between @Binding and @State with $
+- https://dev.to/thetealpickle/swiftui-state-and-binding-23j5
 
 # 4. Scene
 https://developer.apple.com/documentation/swiftui/scene
