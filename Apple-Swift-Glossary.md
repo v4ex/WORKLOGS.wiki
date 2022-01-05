@@ -1,4 +1,4 @@
-- https://github.com/v4ex/WORKLOGS/wiki/Swift
+- https://github.com/v4ex/WORKLOGS/wiki/Apple-Swift
 - https://www.hackingwithswift.com/glossary
 
 
