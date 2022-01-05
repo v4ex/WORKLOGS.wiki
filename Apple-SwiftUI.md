@@ -6,6 +6,7 @@
 - https://developer.apple.com/documentation/swiftui/state-and-data-flow
 - https://developer.apple.com/documentation/swiftui/view-layout-and-presentation
 - https://www.hackingwithswift.com/100/swiftui
+- https://www.hackingwithswift.com/quick-start/swiftui
 
 
 1. App
