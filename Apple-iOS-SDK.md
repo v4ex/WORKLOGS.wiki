@@ -138,7 +138,7 @@ Persist or cache data on a single device, or sync data to multiple devices with 
 ## 18. **Core Foundation** <sub>[1](https://developer.apple.com/documentation/corefoundation) [2](https://developer.apple.com/library/archive/documentation/CoreFoundation/Conceptual/CFDesignConcepts/CFDesignConcepts.html)</sub>
 Access low-level functions, primitive data types, and various collection types that are bridged seamlessly with the Foundation framework.
 
-## 19. **Core Graphics** <sub>[1](https://developer.apple.com/documentation/coregraphics) [2](https://developer.apple.com/library/archive/documentation/GraphicsImaging/Conceptual/drawingwithquartz2d/Introduction/Introduction.html)</sub>
+## 19. **Core Graphics** <sub>[1](https://developer.apple.com/documentation/coregraphics) [2](https://developer.apple.com/library/archive/documentation/GraphicsImaging/Conceptual/drawingwithquartz2d/Introduction/Introduction.html) [3](https://www.raywenderlich.com/8003281-core-graphics-tutorial-getting-started)</sub>
 Harness the power of Quartz technology to perform lightweight 2D rendering with high-fidelity output. Handle path-based drawing, antialiased rendering, gradients, images, color management, PDF documents, and more.
 
 ## 20. **Core Haptics** <sub>[1](https://developer.apple.com/documentation/corehaptics)</sub>
