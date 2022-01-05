@@ -11,6 +11,12 @@
   - https://developer.apple.com/fonts/
 
 
-# iOS SDK
-- https://github.com/v4ex/WORKLOGS/wiki/Apple-iOS-SDK
+# Apple iOS SDK
+* https://github.com/v4ex/WORKLOGS/wiki/Apple-iOS-SDK
 
+
+# Apple iOS Newsletters
+* 1. https://indiedevmonday.com
+* 2. https://ios-goodies.com
+* 3. https://iosdevweekly.com
+* 4. https://swiftweeklybrief.com
