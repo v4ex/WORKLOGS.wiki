@@ -34,7 +34,7 @@
 2. *@NSCopying* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID590)</sub>
 3. *@NSManaged* <sub>[1](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#ID591)</sub>
 ### @P
-1. *@Published*
+1. [*@Published*](https://developer.apple.com/documentation/combine/published/)
 ### @S
 1. *@State*
 2. *@StateObject*
