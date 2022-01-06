@@ -1,5 +1,7 @@
 - https://www.sachinrekhi.com/top-10-deliverables-of-product-managers
 - https://www.youtube.com/watch?v=huTSPanUlQM
+- https://www.productplan.com/downloads/
+
 
 Product managers drive the **vision**, **strategy**, **design**, and **execution** of their product.
 
