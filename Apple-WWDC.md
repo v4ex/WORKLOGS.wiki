@@ -1,5 +1,7 @@
 - https://developer.apple.com/wwdc21/
 - https://raw.githubusercontent.com/azzoor/WWDCTV/master/WWDC/videos.json
+- https://www.wwdcnotes.com/
+
 
 # Apple WWDC - Worldwide Developers Conference
 1. https://developer.apple.com/videos/wwdc2019/
