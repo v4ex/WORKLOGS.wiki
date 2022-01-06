@@ -12,7 +12,7 @@ Persist or cache data on a single device, or sync data to multiple devices with 
 # WWDC
 ## WWDC19
 1. https://developer.apple.com/videos/play/wwdc2019/230/ Making Apps with Core Data <sub>33:10</sub>
-1.1. https://www.wwdcnotes.com/notes/wwdc19/230/
+  * 1.1. https://www.wwdcnotes.com/notes/wwdc19/230/
 ## WWDC20
 - https://developer.apple.com/videos/play/wwdc2020/10017/
 ## WWDC21
