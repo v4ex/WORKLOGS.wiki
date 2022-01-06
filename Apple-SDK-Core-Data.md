@@ -16,10 +16,15 @@ Define your app’s object structure with a data model file: `*.xcdatamodeld`.
 - https://developer.apple.com/documentation/coredata/setting_up_a_core_data_stack
 
 Set up the classes that manage and persist your app’s objects:
-* NSManagedObjectModel https://developer.apple.com/documentation/coredata/nsmanagedobjectmodel
-* NSManagedObjectContext https://developer.apple.com/documentation/coredata/nsmanagedobjectcontext
-* NSPersistentStoreCoordinator https://developer.apple.com/documentation/coredata/nspersistentstorecoordinator
-* NSPersistentContainer https://developer.apple.com/documentation/coredata/nspersistentcontainer
+* [NSManagedObjectModel](https://developer.apple.com/documentation/coredata/nsmanagedobjectmodel)
+  - [NSEntityDescription](https://developer.apple.com/documentation/coredata/nsentitydescription)
+  - [NSPropertyDescription](https://developer.apple.com/documentation/coredata/nspropertydescription)
+  - [NSAttributeDescription](https://developer.apple.com/documentation/coredata/nsattributedescription)
+  - [NSDerivedAttributeDescription](https://developer.apple.com/documentation/coredata/nsderivedattributedescription)
+  - [NSRelationshipDescription](https://developer.apple.com/documentation/coredata/nsrelationshipdescription)
+* [NSManagedObjectContext](https://developer.apple.com/documentation/coredata/nsmanagedobjectcontext)
+* [NSPersistentStoreCoordinator](https://developer.apple.com/documentation/coredata/nspersistentstorecoordinator)
+* [NSPersistentContainer](https://developer.apple.com/documentation/coredata/nspersistentcontainer)
 
 
 # Resources
