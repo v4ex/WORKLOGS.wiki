@@ -9,14 +9,23 @@
 3. https://developer.apple.com/wwdc21/
 
 
-## Swift
+# Directory
+
+## C
+
+### Cocoa and Cocoa Touch, Storyboard Interface Builder
+1. https://developer.apple.com/videos/play/wwdc2021/10196/ Build Interface with Style
+
+## Core Data
+1. https://developer.apple.com/videos/play/wwdc2019/230/ Making Apps with Core Data <sub>33:10</sub>
+
+
+## S
+
+### Swift
 1. https://developer.apple.com/videos/play/wwdc2019/103/ Platforms State of the Union <sub>1:57:18</sub>
 2. https://developer.apple.com/videos/play/wwdc2021/10017/ Bring Core Data concurrency to Swift and SwiftUI <sub>27:03</sub>
 3. https://developer.apple.com/videos/play/wwdc2021/10109/ What's new in Foundation <sub>37:35</sub>
-
-
-
-## User Interface
 
 ### SwiftUI
 1. https://developer.apple.com/videos/play/wwdc2019/103/ Platforms State of the Union <sub>1:57:18</sub>
@@ -30,5 +39,3 @@
 9. https://developer.apple.com/videos/play/wwdc2021/10022/ Demystify SwiftUI <sub>40:17</sub>
 10. https://developer.apple.com/videos/play/wwdc2021/10109/ What's new in Foundation <sub>37:35</sub>
 
-### Cocoa and Cocoa Touch, Storyboard Interface Builder
-1. https://developer.apple.com/videos/play/wwdc2021/10196/ Build Interface with Style
