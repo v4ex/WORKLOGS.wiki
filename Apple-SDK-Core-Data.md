@@ -1,14 +1,25 @@
 - https://developer.apple.com/documentation/coredata
-
 - https://www.objc.io/issues/4-core-data/full-core-data-application/
 
 
-
-
 # Core Data
+- https://developer.apple.com/documentation/coredata
+
 Persist or cache data on a single device, or sync data to multiple devices with CloudKit.
 
+## 1. Creating a Core Data Model
+- https://developer.apple.com/documentation/coredata/creating_a_core_data_model
 
+Define your app’s object structure with a data model file: `*.xcdatamodeld`.
+
+## 2. Setting up a Core Data Stack
+- https://developer.apple.com/documentation/coredata/setting_up_a_core_data_stack
+
+Set up the classes that manage and persist your app’s objects:
+* NSManagedObjectModel https://developer.apple.com/documentation/coredata/nsmanagedobjectmodel
+* NSManagedObjectContext https://developer.apple.com/documentation/coredata/nsmanagedobjectcontext
+* NSPersistentStoreCoordinator https://developer.apple.com/documentation/coredata/nspersistentstorecoordinator
+* NSPersistentContainer https://developer.apple.com/documentation/coredata/nspersistentcontainer
 
 
 # Resources
