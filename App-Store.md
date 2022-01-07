@@ -1,0 +1,15 @@
+- http://www.appstore.com/
+- https://www.apple.com/app-store/
+- https://en.wikipedia.org/wiki/App_store
+- https://en.wikipedia.org/wiki/App_Store_(iOS/iPadOS)
+- https://en.wikipedia.org/wiki/Mac_App_Store
+- https://twitter.com/AppStore
+- https://www.facebook.com/AppStore/
+
+
+# App Store Publishers
+
+## A
+- https://apple.com
+- https://aiby.com/
+
