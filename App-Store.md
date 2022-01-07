@@ -1,5 +1,6 @@
 - http://www.appstore.com/
 - https://www.apple.com/app-store/
+- https://www.apple.com/app-store/developing-for-the-app-store/
 - https://www.apple.com/newsroom/
 - https://en.wikipedia.org/wiki/App_store
 - https://en.wikipedia.org/wiki/App_Store_(iOS/iPadOS)
