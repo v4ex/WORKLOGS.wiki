@@ -1,8 +1,19 @@
+- https://en.wikipedia.org/wiki/Product_manager
+- https://en.wikipedia.org/wiki/Product_management
+
+A product manager is a professional role that is responsible for the development of products for an organization, known as the practice of product management.
+
+A product manager considers numerous factors such as intended customer or user of a product, the products offered by the competition, and how well the product fits with the company's business model. The scope of a product manager varies greatly, some may manage one or more product lines and others (especially in large companies) may manage small components or features of a product.
+
+
+
+# Become a Product Manager
+- https://hbr.org/2017/12/what-it-takes-to-become-a-great-product-manager
+
+
+# Deliverables of Product Manager
 - https://www.sachinrekhi.com/top-10-deliverables-of-product-managers
 - https://www.youtube.com/watch?v=huTSPanUlQM
-- https://www.productplan.com/downloads/
-- https://www.productplan.com/books/beginners-guide-to-a-product-launch/
-
 
 Product managers drive the **vision**, **strategy**, **design**, and **execution** of their product.
 
@@ -18,6 +29,11 @@ Product managers drive the **vision**, **strategy**, **design**, and **execution
 8. Execution: Team OKRs
 9. Execution: Decision Rationales
 10. Execution: Product Wins
+
+
+# Launch Product
+- https://www.productplan.com/books/beginners-guide-to-a-product-launch/
+- https://www.productplan.com/downloads/
 
 
 
