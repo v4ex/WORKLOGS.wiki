@@ -9,6 +9,10 @@
 - https://www.facebook.com/AppStore/
 
 
+# App Business Models
+- https://developer.apple.com/app-store/business-models/
+
+
 # App Store Publishers
 
 ## A
