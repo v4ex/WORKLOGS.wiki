@@ -9,6 +9,7 @@ A product manager considers numerous factors such as intended customer or user o
 
 # Become a Product Manager
 - https://hbr.org/2017/12/what-it-takes-to-become-a-great-product-manager
+- https://www.aha.io/roadmapping/guide/product-management/what-is-the-role-of-a-product-manager
 
 
 # Deliverables of Product Manager
