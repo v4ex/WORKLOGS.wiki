@@ -12,8 +12,8 @@
 # App Store Publishers
 
 ## A
-[apple.com](apple.com)
-[aiby.com](aiby.com)
+[apple.com](https://apple.com)
+[aiby.com](https://aiby.com)
 
 ## M
-[masterclass.com](masterclass.com)
+[masterclass.com](https://masterclass.com)
