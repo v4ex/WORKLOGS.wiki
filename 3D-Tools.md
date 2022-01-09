@@ -27,5 +27,6 @@
 - https://www.vectary.com/    Vectary
 ## X
 - https://core-design.com/community_xps.html     XnaPosingStudio (XPS), XNALara
+  * http://johnzero7.github.io/XNALaraMesh/downloads/
 ## Z
 - https://pixologic.com/    Z Brush
