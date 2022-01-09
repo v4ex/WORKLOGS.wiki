@@ -25,7 +25,7 @@
 ## U
 - https://www.unrealengine.com/    Unreal Engine
 - https://graphics.pixar.com/usd/release/index.html
-  * https://www.autodesk.com/developer-network/platform-technologies/fbx-sdk-2020-2-1
+  * https://developer.apple.com/support/fbx-sdk
 ## V
 - https://www.vectary.com/    Vectary
 ## X
