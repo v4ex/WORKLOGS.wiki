@@ -11,6 +11,8 @@
   * https://github.com/robmcrosby/BlenderUSDZ
 ## C
 - https://www.maxon.net/en/cinema-4d    Cinema 4D
+## D
+- https://www.daz3d.com/    Daz 3D
 ## H
 - https://www.sidefx.com/     Houdini
 ## M
