@@ -8,6 +8,7 @@
 - https://www.autodesk.com/products/maya/    Autodesk Maya
 ## B
 - https://www.blender.org/    Blender
+  * https://github.com/robmcrosby/BlenderUSDZ
 ## C
 - https://www.maxon.net/en/cinema-4d    Cinema 4D
 ## H
