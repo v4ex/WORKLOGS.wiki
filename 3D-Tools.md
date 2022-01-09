@@ -24,7 +24,8 @@
 - https://www.tiltbrush.com/    Tilt Brush
 ## U
 - https://www.unrealengine.com/    Unreal Engine
-- https://graphics.pixar.com/usd/release/index.html
+- https://graphics.pixar.com/usd/release/index.html    Universal Scene Descriptor (USD)
+  * https://www.marxentlabs.com/usdz-files/
   * https://developer.apple.com/support/fbx-sdk
 ## V
 - https://www.vectary.com/    Vectary
