@@ -26,6 +26,7 @@
 - https://www.unrealengine.com/    Unreal Engine
 - https://graphics.pixar.com/usd/release/index.html    Universal Scene Descriptor (USD)
   * https://www.marxentlabs.com/usdz-files/
+  * https://developer.apple.com/download/all/?q=USDPython
   * https://developer.apple.com/support/fbx-sdk
 ## V
 - https://www.vectary.com/    Vectary
