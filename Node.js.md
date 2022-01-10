@@ -12,9 +12,9 @@
 
 # Run
 ```bash
->_ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
->_ nvm install 16
->_ npm i -g pm2
->_ pm2 start npm --name "my_app_name" -- start
->_ pm2 save
+# curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+# nvm install 16
+# npm i -g pm2
+# pm2 start npm --name "my_app_name" -- start
+# pm2 save
 ```
