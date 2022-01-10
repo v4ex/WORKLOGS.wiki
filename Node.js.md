@@ -16,6 +16,8 @@
 # nvm install 17
 # ufw allow <Port>
 # npm i -g pm2
+# cd <Project path>
+# npm i
 # pm2 start npm --name "<Name>" -- start
 # pm2 save
 ```
