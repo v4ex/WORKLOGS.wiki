@@ -5,7 +5,9 @@
 
 
 # Server Management
-* https://www.npmjs.com/package/pm2
+- https://www.npmjs.com/package/pm2
+- https://www.npmjs.com/package/serve
+- https://www.npmjs.com/package/nodemon
 
 
 # Run
