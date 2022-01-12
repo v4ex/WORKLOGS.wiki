@@ -7,4 +7,5 @@
 ## C
 1. Canvas <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/)</sub>
 ## G
-1. Guide <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-guides)</sub>
+1. Grid <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-grids)</sub>
+2. Guide <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-guides)</sub>
