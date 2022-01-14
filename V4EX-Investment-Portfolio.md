@@ -5,5 +5,5 @@
 4. 1x COUR - Coursera, Inc.
 
 
-# Candidates
+# Variables
 1. DDD - 3D Systems Corporation
