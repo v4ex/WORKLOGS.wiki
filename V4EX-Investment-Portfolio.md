@@ -4,6 +4,5 @@
 3. 2x ADSK - Autodesk, Inc.
 4. 1x COUR - Coursera, Inc.
 
-
-# Variables
+## Variables
 1. DDD - 3D Systems Corporation
