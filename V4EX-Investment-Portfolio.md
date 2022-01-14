@@ -1,4 +1,4 @@
-1. 4x AAPL - Apple Inc.
-2. 2x TSM - Taiwan Semiconductor Manufacturing Company Limited
-3. 1x ADSK - Autodesk, Inc.
-
+1. 8x AAPL - Apple Inc.
+2. 4x TSM - Taiwan Semiconductor Manufacturing Company Limited
+3. 2x ADSK - Autodesk, Inc.
+4. 1x DDD - 3D Systems Corporation
