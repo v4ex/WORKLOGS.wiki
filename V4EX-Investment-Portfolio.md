@@ -11,4 +11,4 @@ This combination helps mankind conquer the universe.
 8. 1x COUR - Coursera, Inc.
 
 
-PS: 3D printing can replace (though is not necessarily) all agriculture related industries, therefore no food company included in this portfolio.
+PS: 3D printing can replace (though not necessarily) all agriculture related industries, therefore no food company included in this portfolio.
