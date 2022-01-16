@@ -20,4 +20,4 @@
 1. `Version` follows Semantic Versioning 2.0.0
 2. `Build number` utilize `x.y`
   - x represents incremental reserved serial number, e.g. 1 -> 2 -> 3 -> 4
-  - y represents the time difference away from last App Store release in milliseconds
+  - y represents the `git rev-parse --short` which is 7 letters
