@@ -20,3 +20,7 @@
   * 4 days (which includes Sunday)
   * 3 days
 
+# Sprint
+1. Sprint Period
+2. Sprint Goal / Single Object
+3. Backlog Items
