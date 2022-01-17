@@ -4,6 +4,20 @@
 2. Sprint backlog
 3. Product increment
 
+- https://www.atlassian.com/agile/project-management/epics-stories-themes
+
+4. Initiative: Collection of epics for a common goal
+5. Epic: A big user story that needs to be broken down.
+5. Story: Functionality or feature expressed as a user goal.
+6. Subtask: 
+
+For example, an Authentication system.
+- Initiative: Add a complete authentication solution to the App.
+- Epics & Stories:
+  * E1. Create a Web interface for user login.
+    - E1.S1. A standalone login form as main content in a page.
+  * E2. Create an HTTP Basic Authentication API for user to acquire access token.
+
 
 ## 1. Product backlog
 - https://www.atlassian.com/agile/scrum/backlogs
