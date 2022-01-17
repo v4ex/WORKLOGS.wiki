@@ -1,5 +1,4 @@
 - https://scrumguides.org/scrum-guide.html#the-sprint
-- https://www.atlassian.com/agile/scrum/sprint-planning
 
 1. Turn ideas into value.
 2. Fixed length events.
@@ -8,4 +7,10 @@
 5. The Sprint Goal is the single objective for the Sprint.
 
 
+- https://www.atlassian.com/agile/scrum/sprint-planning
 
+1. **The What** Sprint Goal, Backlog items
+2. The How
+3. The Who
+4. The Inputs
+5. The Outputs
