@@ -21,6 +21,8 @@
   * 3 days
 
 # Sprint
+**Use "Start Sprint-n" for Issue Title**
+
 1. Sprint Period
 2. Sprint Goal / Single Object
 3. Backlog Items
