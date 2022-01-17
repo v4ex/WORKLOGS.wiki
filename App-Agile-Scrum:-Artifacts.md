@@ -8,7 +8,7 @@
 
 **Add these 6 labels to GitHub Issues**
 
-4. Release notes: A (reverse engineering) technical document for the launch project version. `#d93f0b`
+4. Release notes: A (reverse engineering) technical document for the launch project version. `#8250df`
 5. Initiative: Collection of epics for a common goal. `#5319e7`
 6. Epic: A big user story that needs to be broken down. `#BB44AA` [1](https://www.atlassian.com/agile/project-management/epics)
 7. Story: Functionality or feature expressed as a user goal. `#1B8F33`
