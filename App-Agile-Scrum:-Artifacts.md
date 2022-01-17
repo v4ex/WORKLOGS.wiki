@@ -17,6 +17,8 @@ For example, an Authentication system.
   * E1. Create a Web interface for user login: A standalone login form as main content in a page.
   * E2. Create a Web interface for user login: A login button component to popup login form modal for user to login.
   * E3. Create an HTTP Basic Authentication API for user to acquire access token.
+- Stories
+  * 
 
 
 ## 1. Product backlog
