@@ -14,3 +14,9 @@
 3. The Who
 4. **The Inputs** A list of stuff
 5. The Outputs
+
+# One week 2 Sprints
+- Full week working schedule (7 days)
+  * 4 days (which includes Sunday)
+  * 3 days
+
