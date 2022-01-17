@@ -6,10 +6,13 @@
 
 - https://www.atlassian.com/agile/project-management/epics-stories-themes
 
-4. Initiative: Collection of epics for a common goal
-5. Epic: A big user story that needs to be broken down. [1](https://www.atlassian.com/agile/project-management/epics)
-5. Story: Functionality or feature expressed as a user goal.
-6. Subtask: 
+4. Initiative: Collection of epics for a common goal. `#5319e7`
+5. Epic: A big user story that needs to be broken down. `#BB44AA` [1](https://www.atlassian.com/agile/project-management/epics)
+5. Story: Functionality or feature expressed as a user goal. `#1B8F33`
+6. Substory: A part of a functionality or feature. ``
+7. Task: A small, distinct piece of work. `#276DFA`
+8. Subtask: A part of a task. ``
+
 
 For example, an Authentication system.
 - Initiative: Add a complete authentication solution to the App.
