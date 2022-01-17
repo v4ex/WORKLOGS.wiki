@@ -7,7 +7,7 @@
 - https://www.atlassian.com/agile/project-management/epics-stories-themes
 
 4. Initiative: Collection of epics for a common goal
-5. Epic: A big user story that needs to be broken down.
+5. Epic: A big user story that needs to be broken down. [1](https://www.atlassian.com/agile/project-management/epics)
 5. Story: Functionality or feature expressed as a user goal.
 6. Subtask: 
 
