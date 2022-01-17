@@ -14,9 +14,9 @@
 For example, an Authentication system.
 - Initiative: Add a complete authentication solution to the App.
 - Epics & Stories:
-  * E1. Create a Web interface for user login.
-    - E1.S1. A standalone login form as main content in a page.
-  * E2. Create an HTTP Basic Authentication API for user to acquire access token.
+  * E1. Create a Web interface for user login: A standalone login form as main content in a page.
+  * E2. Create a Web interface for user login: A login button component to popup login form modal for user to login.
+  * E3. Create an HTTP Basic Authentication API for user to acquire access token.
 
 
 ## 1. Product backlog
