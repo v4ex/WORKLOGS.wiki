@@ -6,13 +6,14 @@
 
 - https://www.atlassian.com/agile/project-management/epics-stories-themes
 
-**Add these 5 labels to GitHub Issues**
+**Add these 6 labels to GitHub Issues**
 
-4. Initiative: Collection of epics for a common goal. `#5319e7`
-5. Epic: A big user story that needs to be broken down. `#BB44AA` [1](https://www.atlassian.com/agile/project-management/epics)
-6. Story: Functionality or feature expressed as a user goal. `#1B8F33`
-7. Substory: A part of a functionality or feature. `#499F44`
-8. Task: A small, distinct piece of work. `#276DFA`
+4. Release notes: A (reverse engineering) technical document for the launch project version. `#d93f0b`
+5. Initiative: Collection of epics for a common goal. `#5319e7`
+6. Epic: A big user story that needs to be broken down. `#BB44AA` [1](https://www.atlassian.com/agile/project-management/epics)
+7. Story: Functionality or feature expressed as a user goal. `#1B8F33`
+8. Substory: A part of a functionality or feature. `#499F44`
+9. Task: A small, distinct piece of work. `#276DFA`
 
 
 For example, an Authentication system.
