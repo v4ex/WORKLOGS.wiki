@@ -17,3 +17,8 @@ $ git reset --hard HEAD~1
 
 ## Get Detail Error Trace
 `$ GIT_TRACE=1 git`
+
+
+## .gitignore
+- https://github.com/github/gitignore
+
