@@ -22,8 +22,14 @@
 # pm2 save
 ```
 
-`~/.profile`
+- https://stackoverflow.com/questions/49997987/where-is-the-profile-file-on-mac
+
 ```zsh
+% echo $SHELL
+% source ~/.zshrc
+```
+
+```
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 ```
