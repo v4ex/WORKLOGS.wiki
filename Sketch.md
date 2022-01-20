@@ -13,3 +13,5 @@
 2. Guide <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-guides)</sub>
 ## P
 1. Page <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-pages)</sub>
+## S
+1. Symbol
