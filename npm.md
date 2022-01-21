@@ -15,3 +15,9 @@
 # HTTP Server
 * https://www.npmjs.com/package/http-server
 * https://www.npmjs.com/package/serve
+
+
+# `npm` CLI
+## `npm list`
+- https://www.javascripttutorial.net/nodejs-tutorial/npm-list/
+
