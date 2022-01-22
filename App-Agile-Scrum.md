@@ -1,6 +1,8 @@
 - https://www.atlassian.com/agile
 - https://scrumguides.org/
 - [V4EX Apple iOS App Agile Scrum Team](https://github.com/orgs/v4ex/projects/9/views/1?groupedBy%5BcolumnId%5D=800442&visibleFields=%5B%22Title%22%2C%22Assignees%22%2C800507%2C800442%5D)
+- [App Agile Scrum: Artifacts](https://github.com/v4ex/WORKLOGS/wiki/App-Agile-Scrum:-Artifacts)
+- [App Agile Scrum: Sprint](https://github.com/v4ex/WORKLOGS/wiki/App-Agile-Scrum:-Sprint)
 
 
 # Agile
