@@ -16,8 +16,13 @@
 5. The Outputs
 
 # Sprint Templates
-1. Fixed Datetime Sprint
-2. Fixed Achievement Sprint
+1. Fixed Achievement Sprint
+2. Fixed Datetime Sprint
+
+## 1. Fixed Achievement Sprint
+1. Sprint Period: Set Sprint Goal to be achievable within the Sprint Period.
+2. Sprint Goal / Single Object
+3. Backlog Items
 
 
 ## One week 2 Sprints
