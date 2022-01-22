@@ -20,7 +20,7 @@
 2. Fixed Datetime Sprint
 
 ## 1. Fixed Achievement Sprint
-1. Sprint Period: Set Sprint Goal to be achievable within the Sprint Period.
+1. Sprint Period Suggestion: Set Sprint Goal to be achievable within the Sprint Period.
 2. Sprint Goal / Single Object
 3. Backlog Items
 
