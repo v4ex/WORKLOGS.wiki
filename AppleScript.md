@@ -1,0 +1,1 @@
+- https://support.apple.com/guide/script-editor/access-scripts-using-the-script-menu-scpedt27975/mac
