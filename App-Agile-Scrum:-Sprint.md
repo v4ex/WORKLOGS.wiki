@@ -25,7 +25,7 @@
 3. Backlog Items
 
 ### 1.1. Fixed Achievement Sprint: 48 Hours
-1. Sprint Period Limit Suggestion: 48 Hours, From UTC+12 00:00:00 to UTC-12 23:59:59
+1. Sprint Period Limit Suggestion: 48 Hours, From UTC+8 00:00:00 to UTC-8 23:59:59
 2. Sprint Goal / Single Object
 3. Backlog Items
 
