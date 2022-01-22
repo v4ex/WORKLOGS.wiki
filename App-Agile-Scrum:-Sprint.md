@@ -20,7 +20,12 @@
 2. Fixed Datetime Sprint
 
 ## 1. Fixed Achievement Sprint
-1. Sprint Period Suggestion: Set Sprint Goal to be achievable within the Sprint Period.
+1. Sprint Period Limit Suggestion: Set Sprint Goal to be achievable within the Sprint Period.
+2. Sprint Goal / Single Object
+3. Backlog Items
+
+### 1.1. Fixed Achievement Sprint: 48 Hours
+1. Sprint Period Limit Suggestion: 48 Hours, From UTC+12 00:00:00 to UTC-12 23:59:59
 2. Sprint Goal / Single Object
 3. Backlog Items
 
