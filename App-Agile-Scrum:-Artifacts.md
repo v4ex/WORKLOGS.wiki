@@ -21,8 +21,8 @@ There is always one increment for each sprint and an increment is decided during
 
 ## **Add these 6 labels to GitHub Issues**
 
-1. Release notes: A (progressive / reverse engineering) technical document for the launch project version. `#8250df`
-2. Initiative: Collection of epics for a common goal. `#5319e7`
+1. Release notes: A (progressive / reverse engineering) technical document for the launch project version. `#8250DF`
+2. Initiative: Collection of epics for a common goal. `#5319E7`
 3. Epic: A big user story that needs to be broken down. `#BB44AA` [1](https://www.atlassian.com/agile/project-management/epics)
 4. Story: Functionality or feature expressed as a user goal. `#1B8F33`
 5. Substory: A part of a functionality or feature. `#499F44`
