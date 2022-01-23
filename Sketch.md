@@ -5,7 +5,7 @@
 # Sketch Glossary
 
 ## A
-1. Artboard <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-artboards)</sub>
+1. Artboard <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-artboards) [A]()</sub>
 ## C
 1. Canvas <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/)</sub>
 ## G
@@ -15,3 +15,9 @@
 1. Page <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-pages)</sub>
 ## S
 1. Symbol
+
+
+# Sketch Experts
+# K
+[Christian Krammer](https://chris-krammer.medium.com/about)
+
