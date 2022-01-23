@@ -1,9 +1,9 @@
 - https://www.sketch.com
 - https://www.sketch.com/docs/
 
-# Sketch Directory
+# Sketch App Directory
 
-## Sketch Glossary
+## Sketch App Glossary
 - https://www.sketch.com/docs/glossary/
 
 ### A
@@ -21,7 +21,7 @@
 1. Symbol
 
 
-## Sketch Experts
+## Sketch App Experts
 - https://medium.com/search/users?q=sketch
 
 ### K
