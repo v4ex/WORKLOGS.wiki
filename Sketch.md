@@ -2,23 +2,26 @@
 - https://www.sketch.com/docs/
 - https://www.sketch.com/docs/glossary/
 
-# Sketch Glossary
+# Sketch Directory
 
-## A
+## Sketch Glossary
+### A
 1. Artboard <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-artboards) [A]()</sub>
-## C
+### C
 1. Canvas <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/)</sub>
-## G
+### G
 1. Grid <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-grids)</sub>
 2. Guide <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-guides)</sub>
-## P
+### P
 1. Page <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-pages)</sub>
-## S
+### S
 1. Symbol
 
 
-# Sketch Experts
-# K
+## Sketch Experts
+- https://medium.com/search/users?q=sketch
+
+### K
 [Christian Krammer](https://chris-krammer.medium.com/about)
-# N
+### N
 [Peter Nowell](https://pnowell.com/)
