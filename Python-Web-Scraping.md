@@ -1,0 +1,14 @@
+
+# HTTP Clients
+1. https://github.com/psf/requests
+
+
+# Parsers
+- https://medium.com/analytics-vidhya/scrapy-vs-selenium-vs-beautiful-soup-for-web-scraping-24008b6c87b8
+
+1. https://beautiful-soup-4.readthedocs.io
+2. https://www.selenium.dev
+  - 2.1. https://github.com/SeleniumHQ
+  - 2.2. https://github.com/SeleniumHQ/selenium
+3. https://scrapy.org
+  - 1.1. https://github.com/scrapy/scrapy
