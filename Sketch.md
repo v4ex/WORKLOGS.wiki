@@ -13,6 +13,8 @@
 ### G
 1. Grid <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-grids)</sub>
 2. Guide <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-guides)</sub>
+### H
+1. Hotspot
 ### P
 1. Page <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-pages)</sub>
 ### S
