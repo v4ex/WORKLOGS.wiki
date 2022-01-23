@@ -6,7 +6,7 @@
 
 ## Sketch Glossary
 ### A
-1. Artboard <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-artboards) [A]()</sub>
+1. Artboard <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-artboards) [A](https://www.learnsketch.com/tutorials/artboards)</sub>
 ### C
 1. Canvas <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/)</sub>
 ### G
