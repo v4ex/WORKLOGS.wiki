@@ -1,10 +1,11 @@
 - https://www.sketch.com
 - https://www.sketch.com/docs/
-- https://www.sketch.com/docs/glossary/
 
 # Sketch Directory
 
 ## Sketch Glossary
+- https://www.sketch.com/docs/glossary/
+
 ### A
 1. Artboard <sub>[1](https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-artboards) [A](https://www.learnsketch.com/tutorials/artboards)</sub>
 ### C
@@ -24,4 +25,6 @@
 ### K
 [Christian Krammer](https://chris-krammer.medium.com/about)
 ### N
-[Peter Nowell](https://pnowell.com/)
+[Peter Nowell](https://pnowell.com)
+### T
+[Joseph Angelo Todaro](https://www.jatodaro.com)
