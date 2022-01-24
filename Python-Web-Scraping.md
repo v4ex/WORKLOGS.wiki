@@ -12,3 +12,10 @@
   - 2.2. https://github.com/SeleniumHQ/selenium
 3. https://scrapy.org
   - 1.1. https://github.com/scrapy/scrapy
+
+
+# API Wrappers
+## I
+1. IMDB
+- 1.1. https://github.com/alberanid/imdbpy
+
