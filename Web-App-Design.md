@@ -27,6 +27,10 @@ UI stands for User Interface. UI is the part of the web application which a user
 - https://www.w3schools.com/tags/default.asp
 
 
+## CSS
+- https://css-tricks.com/almanac/
+
+
 ## React UI Components
 1. https://ant.design
 2. https://atlassian.design
