@@ -13,8 +13,9 @@
 3. https://scrapy.org
   - 1.1. https://github.com/scrapy/scrapy
 
+# Wrapper Directory
 
-# API Wrappers
+# HTTP Wrappers
 ## I
 1. IMDB
 - 1.1. https://github.com/alberanid/imdbpy
