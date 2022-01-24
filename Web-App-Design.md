@@ -7,6 +7,12 @@ UI stands for User Interface. UI is the part of the web application which a user
 2. Usability
 3. Creativity
 
+## Good Design, Usability, and Creativity
+1. UI is clean
+2. Layout is Efficient
+3. Navigation is Simple
+
+
 ## Layout
 1. Structure
 2. Position of Primary Components
