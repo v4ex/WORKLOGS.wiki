@@ -35,7 +35,7 @@ UI stands for User Interface. UI is the part of the web application which a user
 5. https://react-bootstrap.github.io
 
 
-## Combination of Bootstrap, React, and Sketch
+## Combination of Bootstrap, React, and Sketch App
 1. https://getbootstrap.com
 2. https://reactjs.org
 3. https://react-bootstrap.github.io
