@@ -11,7 +11,7 @@ UI stands for User Interface. UI is the part of the web application which a user
 1. UI is clean, not cluttered
 2. Layout is Efficient
 3. Navigation is Simple
-4. App should be calming and users love to use
+4. Unlike Game, App UI should be calming and users love to use for long hours
 
 
 ## Layout
