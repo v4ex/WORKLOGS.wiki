@@ -15,6 +15,7 @@ UI stands for User Interface. UI is the part of the web application which a user
 5. Screen/Feature is clearly explained.
 6. Expressive fonts
 7. Happy illustrations
+8. Inspire users
 
 
 ## Layout
