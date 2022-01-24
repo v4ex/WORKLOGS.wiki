@@ -10,8 +10,11 @@ UI stands for User Interface. UI is the part of the web application which a user
 ## Good Design, Usability, and Creativity
 1. UI is clean, not cluttered
 2. Layout is Efficient
-3. Navigation is Simple
-4. Users should feel comfortable, in control, and love to use for long hours.
+3. Navigation is beautiful to look at and simple to use.
+4. Users feel comfortable, in control, and love to use for long hours.
+5. Screen/Feature is clearly explained.
+6. Expressive fonts
+7. Happy illustrations
 
 
 ## Layout
