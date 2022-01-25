@@ -15,7 +15,12 @@
 
 # Wrapper Directory
 
-## HTTP Wrappers
+## Python API Wrappers
+### W
+1. https://github.com/goldsmith/Wikipedia
+
+
+## Python HTTP Wrappers
 ### I
 1. IMDB
 - 1.1. https://github.com/alberanid/imdbpy
