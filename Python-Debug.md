@@ -1,4 +1,4 @@
-# Detailed dir()
+# Enhanced dir()
 - https://stackoverflow.com/questions/26818007/python-dir-how-can-i-differentiate-between-functions-method-and-simple-att/26818223
 
 ```python
