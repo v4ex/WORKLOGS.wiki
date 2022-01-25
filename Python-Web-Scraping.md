@@ -17,7 +17,9 @@
 
 ## Python API Wrappers
 ### W
-1. https://github.com/goldsmith/Wikipedia
+1. Wikipedia
+  - 1.1. https://github.com/goldsmith/Wikipedia
+  - 1.2. https://github.com/martin-majlis/Wikipedia-API
 
 
 ## Python HTTP Wrappers
