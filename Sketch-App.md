@@ -7,26 +7,26 @@
 - https://www.sketch.com/docs/glossary/
 
 ### A
-1. Artboard
-  - 1.1. https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-artboards
-  - 1.2. https://www.learnsketch.com/tutorials/artboards
+1. **Artboard**
+  - 1. https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-artboards
+  - 2. https://www.learnsketch.com/tutorials/artboards
 ### C
-1. Canvas
-  - 1.1. https://www.sketch.com/docs/designing/the-interface/the-canvas/
+1. **Canvas**
+  - 1. https://www.sketch.com/docs/designing/the-interface/the-canvas/
 ### G
-1. Grid
-  - 1.1. https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-grids
-2. Guide
-  - 1.1. https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-guides
+1. **Grid**
+  - 1. https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-grids
+2. **Guide**
+  - 1. https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-create-guides
 ### H
-1. Hotspot
+1. **Hotspot**
 ### P
-1. Page
-  - 1.1. https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-pages
+1. **Page**
+  - 1. https://www.sketch.com/docs/designing/the-interface/the-canvas/#how-to-use-pages
 ### S
-1. Smart Layout
-  - 1.1. https://sketch.com/features/smart-layout
-2. Symbol
+1. **Smart Layout**
+  - 1. https://sketch.com/features/smart-layout
+2. **Symbol**
 
 
 ## Sketch App Experts
