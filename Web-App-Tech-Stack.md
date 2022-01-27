@@ -3,6 +3,7 @@
   - 1.2. Iterate [Sprint](https://github.com/v4ex/WORKLOGS/wiki/App-Agile-Scrum:-Sprint) to achieve final goal.
 2. [Cloudflare](https://cloudflare.com) as primary infrastructure provider. 
   - 2.1. [Cloudflare Pages](https://pages.dev) for hosting Next.js Web App.
+  - 2.2. [Cloudflare Workers](https://workers.dev) assists, backup, and serves Web App.
 3. [Next.js](https://nextjs.org) as primary Web App framework.
   - 3.1. [JavaScript](https://en.wikipedia.org/wiki/JavaScript), [TypeScript](https://www.typescriptlang.org) as Web App primary programming language.
   - 3.2. Next.js App depends on React.js.
