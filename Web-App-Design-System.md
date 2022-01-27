@@ -11,6 +11,12 @@
 - https://baseweb.design <sub>Uber</sub>
 ### C
 - https://carbondesignsystem.com/ <sub>IBM</sub>
+### D
+- https://designsystem.digital.gov/
+### H
+- https://style.helpscout.com
+### L
+- https://www.lightningdesignsystem.com
 ### M
 - https://ux.mailchimp.com/
 - https://microsoft.com/design/
