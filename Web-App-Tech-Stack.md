@@ -9,6 +9,7 @@
   - 3.2. Next.js App depends on React.js.
 4. [React.js](https://reactjs.org) as primary Web App UI framework.
 5. [Bootstrap](https://getbootstrap.com) as primary Web App Design System.
+  - 5.1. [U.S. Web Design System (USWDS)](https://designsystem.digital.gov) as complement.
 6. [Node.js](https://nodejs.org) as primary Web App runtime environment.
 7. [git](https://git-scm.com) as primary Version Control System.
 8. [GitHub](https://github.com) as primary Source Code Hosting and Issue Tracking System.
