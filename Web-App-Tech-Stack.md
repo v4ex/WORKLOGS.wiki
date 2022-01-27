@@ -2,14 +2,15 @@
   - 1.1. Utilize [Artifacts](https://github.com/v4ex/WORKLOGS/wiki/App-Agile-Scrum:-Artifacts) to integrate with GitHub.
   - 1.2. Iterate [Sprint](https://github.com/v4ex/WORKLOGS/wiki/App-Agile-Scrum:-Sprint) to achieve final goal.
 2. [Cloudflare](https://cloudflare.com) as primary infrastructure provider. 
-  - 2.1. [Cloudflare Pages](https://pages.dev) for hosting Next.js Web app.
+  - 2.1. [Cloudflare Pages](https://pages.dev) for hosting Next.js Web App.
 3. [Next.js](https://nextjs.org) as primary Web App framework.
   - 3.1. [JavaScript](https://en.wikipedia.org/wiki/JavaScript), [TypeScript](https://www.typescriptlang.org) as Web App primary programming language.
-  - 3.2. Next.js App depends on [React.js](https://reactjs.org).
-4. [Node.js](https://nodejs.org) as primary App runtime environment.
-5. [git](https://git-scm.com) as primary Version Control System.
-6. [GitHub](https://github.com) as primary Source Code Hosting and Issue Tracking System.
-7. [Python](https://python.org) on local machine to collect editorial materials.
-8. [Sketch Mac App](https://www.sketch.com) as primary Design Software.
-9. [Visual Studio Code](https://code.visualstudio.com) as primary IDE.
-10. [macOS](https://macos.apple.com) as primary development Operating System.
+  - 3.2. Next.js App depends on React.js.
+4. [React.js](https://reactjs.org) as primary Web App UI framework.
+5. [Node.js](https://nodejs.org) as primary Web App runtime environment.
+6. [git](https://git-scm.com) as primary Version Control System.
+7. [GitHub](https://github.com) as primary Source Code Hosting and Issue Tracking System.
+8. [Python](https://python.org) on local machine to collect editorial materials.
+9. [Sketch Mac App](https://www.sketch.com) as primary Design Software.
+10. [Visual Studio Code](https://code.visualstudio.com) as primary IDE.
+11. [macOS](https://macos.apple.com) as primary development Operating System.
