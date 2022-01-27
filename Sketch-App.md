@@ -1,5 +1,6 @@
 - https://www.sketch.com
 - https://www.sketch.com/docs/
+- https://www.sketch.com/extensions/plugins/
 - https://dribbble.com/sketch
 - https://dribbble.com/tags/free_sketch_file
 - https://www.sketchappsources.com/
