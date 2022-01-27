@@ -5,9 +5,13 @@
 - https://uxdesign.cc/10-great-design-systems-and-how-to-learn-and-steal-from-them-4b9c6f168fa6
 
 ### A
+- https://developer.apple.com/design/
 - https://atlassian.design
+### B
+- https://baseweb.design <sub>Uber</sub>
 ### C
 - https://carbondesignsystem.com/
 ### M
 - https://ux.mailchimp.com/
+- https://microsoft.com/design/
 - https://material.io/
