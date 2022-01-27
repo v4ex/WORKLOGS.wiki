@@ -27,3 +27,10 @@
 - https://polaris.shopify.com
 
 ## Web App Components
+### A
+- **Accordion** An accordion is a list of headers that hide or reveal additional content when selected.
+  - https://designsystem.digital.gov/components/overview/
+  - https://getbootstrap.com/docs/5.1/components/accordion/
+  - **Collapse** in Ant.Design
+    - https://ant.design/components/collapse/
+
