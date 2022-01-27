@@ -14,4 +14,4 @@
 ### M
 - https://ux.mailchimp.com/
 - https://microsoft.com/design/
-- https://material.io/
+- https://material.io/ <sub>Google</sub>
