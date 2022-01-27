@@ -7,10 +7,11 @@
   - 3.1. [JavaScript](https://en.wikipedia.org/wiki/JavaScript), [TypeScript](https://www.typescriptlang.org) as Web App primary programming language.
   - 3.2. Next.js App depends on React.js.
 4. [React.js](https://reactjs.org) as primary Web App UI framework.
-5. [Node.js](https://nodejs.org) as primary Web App runtime environment.
-6. [git](https://git-scm.com) as primary Version Control System.
-7. [GitHub](https://github.com) as primary Source Code Hosting and Issue Tracking System.
-8. [Python](https://python.org) on local machine to collect editorial materials.
-9. [Sketch Mac App](https://www.sketch.com) as primary Design Software.
-10. [Visual Studio Code](https://code.visualstudio.com) as primary IDE.
-11. [macOS](https://macos.apple.com) as primary development Operating System.
+5. [Bootstrap](https://getbootstrap.com) as primary Web App Design System.
+6. [Node.js](https://nodejs.org) as primary Web App runtime environment.
+7. [git](https://git-scm.com) as primary Version Control System.
+8. [GitHub](https://github.com) as primary Source Code Hosting and Issue Tracking System.
+9. [Python](https://python.org) on local machine to collect editorial materials.
+10. [Sketch Mac App](https://www.sketch.com) as primary Web App Design Software.
+11. [Visual Studio Code](https://code.visualstudio.com) as primary Web App IDE.
+12. [macOS](https://macos.apple.com) as primary Web App development Operating System.
