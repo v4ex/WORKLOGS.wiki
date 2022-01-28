@@ -29,4 +29,6 @@ Host custom-host-name
 	Port 22
 		User <Username>
 			IdentityFile ~/.ssh/<Path to the private key>
+			IdentitiesOnly yes
+			TCPKeepAlive yes
 ```
