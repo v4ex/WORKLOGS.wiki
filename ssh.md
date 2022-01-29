@@ -22,13 +22,17 @@ Host myother realname2.example.org
     IdentityFile ~/.ssh/realname2_rsa  # different private key for realname2
     User remoteusername
 ```
-or
+
+### or
 ```zsh
 Host custom-host-name
-	HostName <IP Address>
-	Port 22
-		User <Username>
-			IdentityFile ~/.ssh/<Path to the private key>
-			IdentitiesOnly yes
-			TCPKeepAlive yes
+    HostName <IP Address>
+    Port 22
+        User <Username>
+        IdentityFile ~/.ssh/<Path to the private key>
+        IdentitiesOnly yes
+        TCPKeepAlive yes
 ```
+
+## Keepalive
+- https://unix.stackexchange.com/questions/200239/how-can-i-keep-my-ssh-sessions-from-freezing
