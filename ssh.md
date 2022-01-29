@@ -37,13 +37,13 @@ Host custom-host-name
 ## Keepalive
 - https://unix.stackexchange.com/questions/200239/how-can-i-keep-my-ssh-sessions-from-freezing
 
-`~/.ssh/config`
+`~/.ssh/config` on Client
 ```
 Host *
     ServerAliveInterval 100
 ```
 
-`/etc/ssh/sshd_config`
+`/etc/ssh/sshd_config` on Server
 ```
 TCPKeepAlive yes
 ...
