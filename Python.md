@@ -24,3 +24,6 @@ $ jupyter notebook --notebook-dir={DIRECTORY_TO_BE_LOADED}
 $ jupyter lab --notebook-dir={DIRECTORY_TO_BE_LOADED}
 ```
 
+# Inspire
+- https://py.xuwei.li
+  - https://py.xuwei.li/awesome
