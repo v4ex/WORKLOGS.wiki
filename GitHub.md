@@ -84,3 +84,6 @@ EOF
 
 `pinentry-program /usr/local/bin/pinentry-touchid`
 
+
+# Inspire
+- https://github.xuwei.li
