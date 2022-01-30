@@ -15,7 +15,10 @@
 % ls -p1 | grep -v / | wc -l
 ```
 
-### Pipe `rm`
+## Delete all files but not directories
+- https://stackoverflow.com/questions/246215/how-can-i-generate-a-list-of-files-with-their-absolute-path-in-linux
 - https://stackoverflow.com/questions/20307299/linux-why-cant-i-pipe-find-result-to-rm
 
-by `xargs`
+```zsh
+% ls -p1 "$PWD/"**/* | grep -v / | xargs rm
+```
