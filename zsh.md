@@ -20,5 +20,5 @@
 - https://stackoverflow.com/questions/20307299/linux-why-cant-i-pipe-find-result-to-rm
 
 ```zsh
-% ls -1dp "$PWD/"**/* | grep -v / | xargs rm
+% ls -1dp "$PWD/"**/* | grep -v /$ | xargs rm
 ```
