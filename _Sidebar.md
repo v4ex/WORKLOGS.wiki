@@ -1,3 +1,4 @@
 - [V4EX Immortal](https://github.com/v4ex/WORKLOGS/wiki/V4EX-Immortal)
+- [V4EX Infinity](https://github.com/v4ex/WORKLOGS/wiki/V4EX-Infinity)
 - [V4EX Investment Portfolio](https://github.com/v4ex/WORKLOGS/wiki/V4EX-Investment-Portfolio)
 - [v4exOS](https://github.com/v4ex/WORKLOGS/wiki/v4exOS)
