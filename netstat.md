@@ -5,7 +5,11 @@
 - https://stackoverflow.com/questions/3855127/find-and-kill-process-locking-port-3000-on-mac
 
 ```zsh
-% netstat -anpv tcp | grep <port>
+% lsof -i tcp:<Port>
+```
+
+```zsh
+% netstat -anpv tcp | grep <Port>
 ```
 
 ### Get The Process Name
@@ -14,3 +18,4 @@
 ```zsh
 % ps -p <PID> -o command
 ```
+
