@@ -8,16 +8,16 @@
 % netstat -anpv tcp | grep <Port>
 ```
 
+or
+
+```zsh
+% lsof -i tcp:<Port>
+```
+
 ### Get The Process Name
 - https://superuser.com/questions/632979/if-i-know-the-pid-number-of-a-process-how-can-i-get-its-name
 
 ```zsh
 % ps -p <PID> -o command
-```
-
-or
-
-```zsh
-% lsof -i tcp:<Port>
 ```
 
