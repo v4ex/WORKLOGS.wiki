@@ -5,10 +5,6 @@
 - https://stackoverflow.com/questions/3855127/find-and-kill-process-locking-port-3000-on-mac
 
 ```zsh
-% lsof -i tcp:<Port>
-```
-
-```zsh
 % netstat -anpv tcp | grep <Port>
 ```
 
@@ -17,5 +13,11 @@
 
 ```zsh
 % ps -p <PID> -o command
+```
+
+or
+
+```zsh
+% lsof -i tcp:<Port>
 ```
 
