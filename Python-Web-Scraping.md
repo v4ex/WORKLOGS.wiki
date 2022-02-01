@@ -3,6 +3,16 @@
 # HTTP Clients
 1. https://github.com/psf/requests
 
+# Packages
+- https://github.com/YoongiKim/AutoCrawler/blob/master/requirements.txt
+
+1. https://pypi.org/project/certifi/
+2. https://pypi.org/project/chardet/
+3. https://pypi.org/project/idna/
+4. https://pypi.org/project/requests/
+5. https://pypi.org/project/selenium/
+6. https://pypi.org/project/webdriver-manager/
+
 
 # Parsers
 - https://medium.com/analytics-vidhya/scrapy-vs-selenium-vs-beautiful-soup-for-web-scraping-24008b6c87b8
