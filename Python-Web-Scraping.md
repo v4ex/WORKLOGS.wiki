@@ -1,4 +1,5 @@
 - https://www.geeksforgeeks.org/web-scraping-from-wikipedia-using-python-a-complete-guide/
+- https://pypi.org/project/setuptools/
 
 # HTTP Clients
 1. https://github.com/psf/requests
@@ -12,6 +13,10 @@
 4. https://pypi.org/project/requests/
 5. https://pypi.org/project/selenium/
 6. https://pypi.org/project/webdriver-manager/
+
+- https://github.com/cocrawler/cocrawler/blob/main/setup.py
+1. https://pypi.org/project/aiohttp/
+2. https://pypi.org/project/uvloop/
 
 
 # Parsers
