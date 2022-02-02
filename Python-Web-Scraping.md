@@ -48,3 +48,7 @@
 1. IMDB
 - 1.1. https://github.com/alberanid/imdbpy
 
+
+# CLI
+- https://en.wikipedia.org/wiki/CURL
+- https://en.wikipedia.org/wiki/Wget
