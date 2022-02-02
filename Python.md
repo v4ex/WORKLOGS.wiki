@@ -1,5 +1,6 @@
 - https://www.python.org/
-- https://docs.python.org/3/library/index.html
+- https://docs.python.org/3/library/index.html The Python Standard Library
+- https://docs.python.org/3/library/functions.html Built-in Functions
 
 
 # Documents
