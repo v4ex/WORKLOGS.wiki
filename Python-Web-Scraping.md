@@ -5,7 +5,7 @@
 1. https://github.com/psf/requests
 
 # Packages
-- https://github.com/YoongiKim/AutoCrawler/blob/master/requirements.txt
+## https://github.com/YoongiKim/AutoCrawler/blob/master/requirements.txt
 
 1. https://pypi.org/project/certifi/
 2. https://pypi.org/project/chardet/
@@ -14,9 +14,11 @@
 5. https://pypi.org/project/selenium/
 6. https://pypi.org/project/webdriver-manager/
 
-- https://github.com/cocrawler/cocrawler/blob/main/setup.py
-1. https://pypi.org/project/aiohttp/
-2. https://pypi.org/project/uvloop/
+## https://github.com/cocrawler/cocrawler/blob/main/setup.py
+1. https://pypi.org/project/aiohttp/ Async http client/server framework (asyncio)
+2. https://pypi.org/project/uvloop/ Fast implementation of asyncio event loop on top of libuv
+3. https://pypi.org/project/yarl/ Yet another URL library
+
 
 
 # Parsers
