@@ -15,9 +15,10 @@
 6. https://pypi.org/project/webdriver-manager/
 
 ## https://github.com/cocrawler/cocrawler/blob/main/setup.py
-1. https://pypi.org/project/aiohttp/ Async http client/server framework (asyncio)
-2. https://pypi.org/project/uvloop/ Fast implementation of asyncio event loop on top of libuv
-3. https://pypi.org/project/yarl/ Yet another URL library
+- https://pypi.org/project/aiodns/ Simple DNS resolver for asyncio
+- https://pypi.org/project/aiohttp/ Async http client/server framework (asyncio)
+- https://pypi.org/project/uvloop/ Fast implementation of asyncio event loop on top of libuv
+- https://pypi.org/project/yarl/ Yet another URL library
 
 
 
