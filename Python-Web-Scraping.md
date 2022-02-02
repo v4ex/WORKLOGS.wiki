@@ -51,4 +51,6 @@
 
 # CLI
 - https://en.wikipedia.org/wiki/CURL
+  - https://curl.se
+  - https://curl.se/docs/manpage.html
 - https://en.wikipedia.org/wiki/Wget
