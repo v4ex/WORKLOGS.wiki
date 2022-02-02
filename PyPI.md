@@ -1,1 +1,4 @@
-https://pypi.org/
+- https://pypi.org/
+- https://snyk.io/advisor/python
+- https://pypi.org/project/pypi_rankings/
+  - https://github.com/wiggin15/pypi_rankings
