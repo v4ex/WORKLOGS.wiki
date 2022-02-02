@@ -17,6 +17,8 @@
 ## https://github.com/cocrawler/cocrawler/blob/main/setup.py
 - https://pypi.org/project/aiodns/ Simple DNS resolver for asyncio
 - https://pypi.org/project/aiohttp/ Async http client/server framework (asyncio)
+- https://pypi.org/project/cchardet/ cChardet is high speed universal character encoding detector.
+- https://pypi.org/project/PyYAML/ YAML parser and emitter for Python
 - https://pypi.org/project/uvloop/ Fast implementation of asyncio event loop on top of libuv
 - https://pypi.org/project/yarl/ Yet another URL library
 
