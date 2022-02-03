@@ -1,5 +1,6 @@
-* https://www.cloudflare.com
-* https://github.com/cloudflare
+- https://www.cloudflare.com
+  - https://support.cloudflare.com
+- https://github.com/cloudflare
 
 # Communities
 * https://www.reddit.com/r/CloudFlare/
