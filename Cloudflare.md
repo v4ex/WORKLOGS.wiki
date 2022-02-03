@@ -10,6 +10,9 @@
 - https://community.cloudflare.com/t/redirect-www-example-com-to-example-com/78347
 - https://community.cloudflare.com/t/redirect-example-com-to-www-example-com/78348
 
+## Dummy IPs
+`192.0.2.0/24`
+
 # Cloudflare Pages
 - https://developers.cloudflare.com/pages/
 
